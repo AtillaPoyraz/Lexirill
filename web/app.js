@@ -101,7 +101,7 @@ function persist() {
     .then(() =>
       native
         ? call("save", { data, widgets })
-        : localStorage.setItem("vocabloop15", data),
+        : localStorage.setItem("lexirill-v1", data),
     );
   serial.catch((e) => toast("Save failed. " + e.message));
   return serial;
@@ -142,7 +142,7 @@ function render() {
   $("nav").innerHTML = ["Today", "Library", "Review", "Settings"]
     .map((t) => action(t, icon(t) + t, t === tab ? "active" : ""))
     .join("");
-  let html = `<header><h1>${tab === "Today" ? "Lexirill" : tab}</h1>${tab !== "Settings" ? '<button class="round" aria-label="Add word" data-a="add">' + icon("add") + "</button>" : ""}</header>`;
+  let html = `<header><h1>${tab === "Today" ? '<img width="34" height="34" src="mark.svg" alt=""> Lexirill' : tab}</h1>${tab !== "Settings" ? '<button class="round" aria-label="Add word" data-a="add">' + icon("add") + "</button>" : ""}</header>`;
   if (tab === "Today") {
     current = get(pick(snapshot, slot(p))?.id);
     html += current
@@ -173,7 +173,7 @@ function render() {
   <label>Daily goal<input type="number" id="dailyGoal" min="1" max="100" value="${p.dailyGoal}"></label></section>
   <details open><summary>Widgets</summary>${select("Change word every", "rotationInterval", Object.fromEntries([105, 110, 115, 130, 1, 3, 6, 12, 24].map((v) => [v, interval(duration({ rotationInterval: v }))])), p.rotationInterval)}<label class="row">Prioritize due words<input type="checkbox" id="prioritizeDue" ${p.prioritizeDue ? "checked" : ""}></label>${action("sync", "Refresh widgets")}<p class="hint">Add Word and Example side by side on the iPhone Lock Screen. On Android, add the Home Screen widget. Timing depends on your device.</p></details>
   <details><summary>Data & audio</summary>${action("export", "Export JSON")}${action("import", "Restore JSON")}<input hidden id="file" type="file" accept=".json,application/json">${action("test", "Test pronunciation")}</details>
-  <details><summary>About & privacy</summary><p>Lexirill 1.5.1 · Open source · No ads or account. Your library stays on this device unless you export it. Widgets can display words while locked.</p><p>Online lookup sends your query to Free Dictionary API. Translation uses Apple Translation or Google ML Kit on device. Models may download and platform diagnostics may apply.</p><p>MIT license · Includes adapted WordNet 3.0 entries. No official IELTS affiliation.</p><pre id="license"></pre></details>`;
+  <details><summary>About & privacy</summary><p>Lexirill 1.0.0 · Open source · No ads or account. Your library stays on this device unless you export it. Widgets can display words while locked.</p><p>Online lookup sends your query to Free Dictionary API. Translation uses Apple Translation or Google ML Kit on device. Models may download and platform diagnostics may apply.</p><p>MIT license · Includes adapted WordNet 3.0 entries. No official IELTS affiliation.</p><pre id="license"></pre></details>`;
   }
   main.innerHTML = html;
   if (tab === "Library") results();
@@ -593,7 +593,7 @@ window.goBack = () => {
   return true;
 };
 async function boot() {
-  const raw = native ? await call("load") : localStorage.getItem("vocabloop15");
+  const raw = native ? await call("load") : localStorage.getItem("lexirill-v1");
   d = prepare(raw ? JSON.parse(raw) : fresh(), window.catalog);
   p = d.preferences;
   await persist();

@@ -73,7 +73,7 @@ final class Host: NSObject, ObservableObject, WKScriptMessageHandler, WKNavigati
         flushLink()
     }
     func open(_ url:URL) {
-        guard url.scheme=="vocabloop" else {return}
+        guard url.scheme=="lexirill" else {return}
         if url.host=="add" {pendingWord="add"}
         else if url.host=="word", UUID(uuidString:url.lastPathComponent) != nil {pendingWord=url.lastPathComponent}
         flushLink()
@@ -93,11 +93,10 @@ final class Host: NSObject, ObservableObject, WKScriptMessageHandler, WKNavigati
         let text=m["text"] as? String ?? ""
         do {
             let folder=try SharedStorage.folder()
-            let file=folder.appendingPathComponent("vocabulary-v15.json")
+            let file=folder.appendingPathComponent("lexirill.json")
             switch m["op"] as? String {
             case "load":
-                let old=folder.appendingPathComponent("vocabulary-v1.json")
-                let url=FileManager.default.fileExists(atPath:file.path) ? file : old
+                let url=file
                 if FileManager.default.fileExists(atPath:url.path){reply(id,try String(contentsOf:url,encoding:.utf8))}else{reply(id,"")}
             case "save":
                 guard let data=m["data"] as? String,let widgets=m["widgets"] as? String else {throw CocoaError(.fileWriteUnknown)}

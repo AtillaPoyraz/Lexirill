@@ -22,10 +22,10 @@
 	<array>
 		<dict>
 			<key>CFBundleURLName</key>
-			<string>com.atillapoyraz.vocabloop</string>
+			<string>com.atillapoyraz.lexirill</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>vocabloop</string>
+				<string>lexirill</string>
 			</array>
 		</dict>
 	</array>
@@ -45,6 +45,6 @@
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
 	<key>LexirillAppGroup</key>
-	<string>$(VOCABLOOP_APP_GROUP)</string>
+	<string>$(LEXIRILL_APP_GROUP)</string>
 </dict>
 </plist>

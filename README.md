@@ -25,7 +25,7 @@ Search for **feasible**, save it, then choose **My vocabulary** in Settings. Ope
 | On-device translation | Apple Translation | Google ML Kit |
 | Personal cards, daily review and JSON backup | Yes | Yes |
 
-**Version 1.5.1** is a source release for testing. The Android debug build and shared browser tests have passed locally. See the [device checklist](ios/Tests/Device.md) for remaining verification, including iOS builds and widget timing.
+**Version 1.0.0** is a source release for testing. The Android debug build and shared browser tests have passed locally. See the [device checklist](ios/Tests/Device.md) for remaining verification, including iOS builds and widget timing.
 
 ## Help shape Lexirill
 
@@ -45,7 +45,7 @@ Keep the repository intact. Both projects package the same **web/** directory. I
 
 ### Android
 
-Use Android Studio with JDK 17, Android SDK 35 and Build Tools 35.0.0. Open **android/** or run the following from the root.
+Use Android Studio with JDK 17, Android SDK 36 and Build Tools 35.0.0. Open **android/** or run the following from the root.
 
     cd android
     bash gradlew assembleDebug
@@ -54,13 +54,13 @@ The test APK is at android/app/build/outputs/apk/debug/app-debug.apk. Use Androi
 
 ### iPhone
 
-Open **ios/Lexirill.xcodeproj** with Xcode 16+ and choose Lexirill. The deployment target is iOS 18. Select a signing team for both targets, set the app and nested widget bundle identifiers, enable the same App Group for both and match the project setting VOCABLOOP_APP_GROUP. The checked-in project is ready for signing configuration. Regenerating it with Python resets manual signing settings.
+Open **ios/Lexirill.xcodeproj** with Xcode 16+ and choose Lexirill. The deployment target is iOS 18. Select a signing team for both targets, set the app and nested widget bundle identifiers, enable the same App Group for both and match the project setting LEXIRILL_APP_GROUP. The checked-in project is ready for signing configuration. Regenerating it with Python resets manual signing settings.
 
 Apple Translation provides supported language pairs. Use a physical device for translation and widget checks. Add Word and Example side by side on the Lock Screen. Word also supports small, medium and large Home Screen sizes.
 
-### Upgrading and backup
+### Backups
 
-Export JSON before upgrading. Use the original team, bundle IDs and App Group for an in-place iOS upgrade. On first launch the app reads vocabulary-v1.json if vocabulary-v15.json is absent. New writes use the latter. The earlier file is not updated. For a new installation or a different platform, use Settings → Data & audio → Restore JSON. Restore replaces the current library after confirmation. A 1.5 backup can include multiple languages and is intended for 1.5. There is no cloud sync.
+Use Settings → Data & audio → Export JSON before changing devices or reinstalling. Restore JSON replaces the current library and review history after confirmation. There is no cloud sync.
 
 ## Verification
 

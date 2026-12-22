@@ -60,7 +60,7 @@ project_settings={
     'CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER':'YES','COPY_PHASE_STRIP':'NO',
     'IPHONEOS_DEPLOYMENT_TARGET':'18.0','SDKROOT':'iphoneos','SUPPORTED_PLATFORMS':'iphoneos iphonesimulator',
     'SWIFT_VERSION':'5.0','TARGETED_DEVICE_FAMILY':'1',
-    'VOCABLOOP_APP_GROUP':'group.com.atillapoyraz.vocabloop',
+    'LEXIRILL_APP_GROUP':'group.com.atillapoyraz.lexirill',
     'SWIFT_EMIT_LOC_STRINGS':'YES','ENABLE_USER_SCRIPT_SANDBOXING':'YES',
 }
 configlists={}
@@ -79,8 +79,8 @@ for target in ['project','app','widget']:
             settings={
                 'CODE_SIGN_STYLE':'Automatic','DEVELOPMENT_TEAM':'','CODE_SIGN_ENTITLEMENTS':folder+'/'+folder+'.entitlements',
                 'INFOPLIST_FILE':folder+'/Info.plist','GENERATE_INFOPLIST_FILE':'NO',
-                'PRODUCT_BUNDLE_IDENTIFIER':'com.atillapoyraz.vocabloop' if app else 'com.atillapoyraz.vocabloop.widget',
-                'PRODUCT_NAME':'$(TARGET_NAME)','CURRENT_PROJECT_VERSION':'7','MARKETING_VERSION':'1.5.1',
+                'PRODUCT_BUNDLE_IDENTIFIER':'com.atillapoyraz.lexirill' if app else 'com.atillapoyraz.lexirill.widget',
+                'PRODUCT_NAME':'$(TARGET_NAME)','CURRENT_PROJECT_VERSION':'8','MARKETING_VERSION':'1.0.0',
                 'LD_RUNPATH_SEARCH_PATHS':['$(inherited)','@executable_path/Frameworks'] + ([] if app else ['@executable_path/../../Frameworks']),
                 'APPLICATION_EXTENSION_API_ONLY':'NO' if app else 'YES',
                 'SKIP_INSTALL':'NO' if app else 'YES',

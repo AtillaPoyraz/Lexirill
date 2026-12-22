@@ -1,4 +1,4 @@
-package com.atillapoyraz.vocabloop;
+package com.atillapoyraz.lexirill;
 import android.app.Activity;
 import android.content.*;
 import android.net.Uri;

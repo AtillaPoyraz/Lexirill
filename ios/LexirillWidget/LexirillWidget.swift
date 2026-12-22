@@ -42,8 +42,8 @@ struct VocabWidgetView: View {
     let entry: VocabEntry
 
     private var link: URL? {
-        if let word = entry.word { return URL(string: "vocabloop://word/\(word.id)") }
-        return URL(string: "vocabloop://add")
+        if let word = entry.word { return URL(string: "lexirill://word/\(word.id)") }
+        return URL(string: "lexirill://add")
     }
 
     private var emptyMessage: String {
@@ -97,7 +97,7 @@ struct VocabWidgetView: View {
     private var largeCard: some View {
         VStack(alignment: .leading, spacing: 6) {
             HStack {
-                Label("Lexirill", systemImage: "books.vertical.fill")
+                Label { Text("Lexirill") } icon: { Image("BrandMark").resizable().scaledToFit().frame(width: 19, height: 19) }
                     .font(.caption.weight(.bold))
                     .foregroundStyle(Color(red: 0.79, green: 0.94, blue: 0.48))
                     .widgetAccentable()
@@ -155,7 +155,7 @@ struct VocabWidgetView: View {
     private func homeCard(showExample: Bool) -> some View {
         VStack(alignment: .leading, spacing: 6) {
             HStack {
-                Label("Lexirill", systemImage: "books.vertical.fill")
+                Label { Text("Lexirill") } icon: { Image("BrandMark").resizable().scaledToFit().frame(width: 19, height: 19) }
                     .font(.caption2.weight(.bold))
                     .foregroundStyle(Color(red: 0.79, green: 0.94, blue: 0.48))
                     .widgetAccentable()
@@ -204,8 +204,8 @@ struct LexirillExampleView: View {
     let entry: VocabEntry
 
     private var link: URL? {
-        if let word = entry.word { return URL(string: "vocabloop://word/\(word.id)") }
-        return URL(string: "vocabloop://add")
+        if let word = entry.word { return URL(string: "lexirill://word/\(word.id)") }
+        return URL(string: "lexirill://add")
     }
 
     var body: some View {

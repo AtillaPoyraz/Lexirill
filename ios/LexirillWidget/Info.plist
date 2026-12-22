@@ -26,6 +26,6 @@
 		<string>com.apple.widgetkit-extension</string>
 	</dict>
 	<key>LexirillAppGroup</key>
-	<string>$(VOCABLOOP_APP_GROUP)</string>
+	<string>$(LEXIRILL_APP_GROUP)</string>
 </dict>
 </plist>

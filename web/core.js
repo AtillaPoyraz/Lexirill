@@ -1,4 +1,4 @@
-// Shared learning model. Dates on disk use ISO 8601 for 1.4 interoperability.
+// Shared learning model. Dates on disk use ISO 8601.
 const norm = (s) =>
   s
     .trim()

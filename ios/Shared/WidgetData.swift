@@ -1,8 +1,8 @@
 import Foundation
 
 enum SharedStorage {
-    static let widgetKind = "VocabLoopWordWidget"
-    static let exampleWidgetKind = "VocabLoopExampleWidget"
+    static let widgetKind = "LexirillWordWidget"
+    static let exampleWidgetKind = "LexirillExampleWidget"
     static func folder() throws -> URL {
         guard let group = Bundle.main.object(forInfoDictionaryKey:"LexirillAppGroup") as? String,
               let url = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: group)
