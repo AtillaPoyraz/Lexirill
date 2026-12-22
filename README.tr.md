@@ -21,3 +21,11 @@ Android 8 ve üzeri, güncel Android System WebView ve İngilizce bir ses paketi
 
 Widget değişim aralığını Settings → Widgets bölümünden ayarla. Beş dakika seçeneği var. Pil ve işletim sistemi kısıtlamaları nedeniyle ekrandaki değişim gecikebilir. Gerekirse Refresh widgets seçeneğini kullan.
 
+
+## Lexirill’e destek ol
+
+IELTS’e hazırlanırken sık unuttuğum kelimeleri telefonuma her baktığımda görebilmek için Lexirill’i geliştirdim. Uygulamayı ücretsiz kullanabilirsin. Projeye yıldız vererek, hata bildirerek veya bir kelimenin tanımını iyileştirerek katkıda bulunabilirsin.
+
+Bir kahve ısmarlamak istersen desteğin widget’ları daha fazla cihazda test etmeme yardımcı olur.
+
+[![Bana bir kahve ısmarla](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/atillapoyraz)
