@@ -51,6 +51,10 @@ Version 1.0.0 is available here as source code. Keep the shared `web/` directory
 
 Ideas under consideration include dark mode, custom collections, learning statistics, more widget themes, community word packs and adjustable review intervals. [Suggest a feature](https://github.com/AtillaPoyraz/Lexirill/issues/new/choose) and tell us how you would use it.
 
+## Help and feedback
+
+Read the [support guide](https://atillapoyraz.github.io/Lexirill/support.html) or email [lexirill.app@gmail.com](mailto:lexirill.app@gmail.com) for help or privacy questions.
+
 ## Contributing
 
 Found an awkward definition? Send the word, your suggested meaning and an original example. For a widget issue, include your device, OS version and what you expected to see.

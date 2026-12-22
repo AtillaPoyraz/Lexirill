@@ -22,6 +22,10 @@ Android 8 ve üzeri, güncel Android System WebView ve İngilizce bir ses paketi
 Widget değişim aralığını Settings → Widgets bölümünden ayarla. Beş dakika seçeneği var. Pil ve işletim sistemi kısıtlamaları nedeniyle ekrandaki değişim gecikebilir. Gerekirse Refresh widgets seçeneğini kullan.
 
 
+## Yardım ve iletişim
+
+Teknik destek ve gizlilik soruları için [lexirill.app@gmail.com](mailto:lexirill.app@gmail.com) adresine yazabilirsin. [Yardım sayfasında](https://atillapoyraz.github.io/Lexirill/support.html) widget, çeviri ve ses ayarlarıyla ilgili yanıtları bulabilirsin.
+
 ## Lexirill’e destek ol
 
 IELTS’e hazırlanırken sık unuttuğum kelimeleri telefonuma her baktığımda görebilmek için Lexirill’i geliştirdim. Uygulamayı ücretsiz kullanabilirsin. Projeye yıldız vererek, hata bildirerek veya bir kelimenin tanımını iyileştirerek katkıda bulunabilirsin.
