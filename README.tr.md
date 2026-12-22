@@ -3,7 +3,7 @@
 ## iPhone
 
 1. Ana klasörü olduğu gibi tut. Mac’te ios/Lexirill.xcodeproj dosyasını Xcode 16 veya üstünde aç.
-2. Lexirill ve LexirillWidget için Signing & Capabilities altında takımını seç. Her iki hedefin kimliklerini ve ortak App Group değerini kontrol et. Proje ayarlarındaki LEXIRILL_APP_GROUP da aynı olmalı.
+2. Lexirill ve LexirillWidget için Signing & Capabilities altında takımını seç. Her iki hedefte App Groups altında `group.com.atillapoyraz.lexirill` seçili olmalı. Farklı bir grup kullanırsan iki Info.plist dosyasındaki LexirillAppGroup alanını ve iki entitlements dosyasını da güncelle.
 3. Lexirill şemasını ve iOS 18 veya üzeri iPhone’unu seçip Run’a bas. Bir kez açtıktan sonra kilit ekranına Word ve Example bileşenlerini yan yana ekle.
 4. Ses kontrolü için Settings → Data & audio → Test pronunciation seçeneğini kullan.
 

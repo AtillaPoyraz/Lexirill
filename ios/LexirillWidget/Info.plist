@@ -26,6 +26,6 @@
 		<string>com.apple.widgetkit-extension</string>
 	</dict>
 	<key>LexirillAppGroup</key>
-	<string>$(LEXIRILL_APP_GROUP)</string>
+	<string>group.com.atillapoyraz.lexirill</string>
 </dict>
 </plist>

@@ -56,7 +56,7 @@ The test APK is at android/app/build/outputs/apk/debug/app-debug.apk. Use Androi
 
 ### iPhone
 
-Open **ios/Lexirill.xcodeproj** with Xcode 16+ and choose Lexirill. The deployment target is iOS 18. Select a signing team for both targets, set the app and nested widget bundle identifiers, enable the same App Group for both and match the project setting LEXIRILL_APP_GROUP. The checked-in project is ready for signing configuration. Regenerating it with Python resets manual signing settings.
+Open **ios/Lexirill.xcodeproj** with Xcode 16+ and choose Lexirill. The deployment target is iOS 18. Select a signing team for both targets, set the app and nested widget bundle identifiers, and select `group.com.atillapoyraz.lexirill` in App Groups for both targets. If using a different group, update both Info.plist files (LexirillAppGroup) and both entitlements files to match. The checked-in project is ready for signing configuration. Regenerating it with Python resets manual signing settings.
 
 Apple Translation provides supported language pairs. Use a physical device for translation and widget checks. Add Word and Example side by side on the Lock Screen. Word also supports small, medium and large Home Screen sizes.
 

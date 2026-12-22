@@ -60,7 +60,6 @@ project_settings={
     'CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER':'YES','COPY_PHASE_STRIP':'NO',
     'IPHONEOS_DEPLOYMENT_TARGET':'18.0','SDKROOT':'iphoneos','SUPPORTED_PLATFORMS':'iphoneos iphonesimulator',
     'SWIFT_VERSION':'5.0','TARGETED_DEVICE_FAMILY':'1',
-    'LEXIRILL_APP_GROUP':'group.com.atillapoyraz.lexirill',
     'SWIFT_EMIT_LOC_STRINGS':'YES','ENABLE_USER_SCRIPT_SANDBOXING':'YES',
 }
 configlists={}

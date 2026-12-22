@@ -45,6 +45,6 @@
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
 	<key>LexirillAppGroup</key>
-	<string>$(LEXIRILL_APP_GROUP)</string>
+	<string>group.com.atillapoyraz.lexirill</string>
 </dict>
 </plist>
