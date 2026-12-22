@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 364" width="1120" height="364" font-family="Arial,sans-serif">
+<rect width="1120" height="364" rx="30" fill="#102f35"/>
+<g fill="none" stroke="#366058" stroke-width="2">
+<path id="s" d="M-20 369Q340 285 538 338T968 95T1160 140"/>
+<use href="#s" y="14"/><use href="#s" y="28"/><use href="#s" y="42"/><use href="#s" y="56"/><use href="#s" y="70"/>
+</g>
+<g fill="#d1f19c"><rect x="64" y="66" width="10" height="42" rx="4"/><rect x="79" y="54" width="10" height="54" rx="4"/><rect x="94" y="62" width="10" height="47" rx="4" transform="rotate(-12 94 62)"/>
+<text x="132" y="94" font-size="19" letter-spacing="3" font-weight="bold">OPEN SOURCE · iOS + ANDROID</text></g>
+<text x="60" y="214" font-weight="bold" fill="white" font-size="103" letter-spacing="-6">Lexirill</text>
+<text x="65" y="270" font-size="28" fill="#dce8e5">Learn a little with every glance.</text>
+<g transform="translate(612 66)"><rect width="448" height="231" fill="#f6f8ef" rx="28"/>
+<g fill="#153f39"><text x="32" y="46" font-size="14" letter-spacing="2" font-weight="bold">ACADEMIC ENGLISH</text>
+<text x="30" y="105" font-size="48" font-weight="bold">feasible</text>
+<text x="32" y="148" font-size="21">Possible and practical to carry out.</text>
+<text x="32" y="192" font-size="19" font-style="italic">Is this plan feasible by Friday?</text>
+<path d="M388 31h20v27l-10-7-10 7Z" fill="#98ca68"/></g></g></svg>
