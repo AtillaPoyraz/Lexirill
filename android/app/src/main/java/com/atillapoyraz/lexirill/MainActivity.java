@@ -3,6 +3,8 @@ import android.app.Activity;
 import android.content.*;
 import android.net.Uri;
 import android.os.Bundle;
+import android.os.Build;
+import android.widget.FrameLayout;
 import android.speech.tts.TextToSpeech;
 import android.view.*;
 import android.webkit.*;
@@ -25,10 +27,35 @@ public class MainActivity extends Activity {
     static final String HOME="https://appassets.androidplatform.net/assets/index.html";
     @Override public void onCreate(Bundle state){
         super.onCreate(state);
-        web=new WebView(this);setContentView(web);
-        web.setOnApplyWindowInsetsListener((v,insets)->{
-            v.setPadding(insets.getSystemWindowInsetLeft(),insets.getSystemWindowInsetTop(),insets.getSystemWindowInsetRight(),insets.getSystemWindowInsetBottom());return insets.consumeSystemWindowInsets();
-        });
+        // Keep the entire browser viewport, including fixed controls, inside the safe area.
+        FrameLayout viewport = new FrameLayout(this);
+        viewport.setBackgroundColor(0xFFF5F6F2);
+        web = new WebView(this);
+        viewport.addView(web, FrameLayout.LayoutParams.MATCH_PARENT,
+                FrameLayout.LayoutParams.MATCH_PARENT);
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            getWindow().setDecorFitsSystemWindows(false);
+            if (Build.VERSION.SDK_INT < 35) {
+                getWindow().setStatusBarColor(android.graphics.Color.TRANSPARENT);
+                getWindow().setNavigationBarColor(android.graphics.Color.TRANSPARENT);
+            }
+            viewport.setOnApplyWindowInsetsListener((view, insets) -> {
+                android.graphics.Insets safe = insets.getInsets(
+                        WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout()
+                        | WindowInsets.Type.ime());
+                view.setPadding(safe.left, safe.top, safe.right, safe.bottom);
+                return WindowInsets.CONSUMED;
+            });
+        }
+        // On Android 8–10 the default window layout already fits the system bars.
+        setContentView(viewport);
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            WindowInsetsController controller = getWindow().getInsetsController();
+            int lightBars = WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS
+                    | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
+            if (controller != null) controller.setSystemBarsAppearance(lightBars, lightBars);
+            viewport.requestApplyInsets();
+        }
         voice=new TextToSpeech(this,status->{if(status==TextToSpeech.SUCCESS){
             speakingReady=voice.setLanguage(Locale.UK)>=0||voice.setLanguage(Locale.US)>=0;
             voice.setSpeechRate(.86f);
