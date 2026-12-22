@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lexirill · Android beta</title>
+<meta name="description" content="Try Lexirill on Android in two steps. Lexirill Android kapalı testine iki adımda katıl.">
+<meta property="og:title" content="Lexirill · Android beta">
+<meta property="og:image" content="https://atillapoyraz.github.io/Lexirill/brand/play-feature.png">
+<link rel="icon" href="brand/play-icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:900px;padding:0 5% 32px;box-sizing:content-box;background:#f6f7f3;color:#103238;font:1rem/1.52 system-ui,sans-serif}
+header,footer,nav,.logo,.action{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{padding:24px 0}
+a{color:#12644e;text-underline-offset:4px}
+.logo{font-size:25px;letter-spacing:-1px;font-weight:800;text-decoration:none;color:inherit}
+img{border-radius:10px}
+nav{border-radius:30px;background:#e4ebe3;gap:0;padding:4px}
+nav a{padding:7px 14px;border-radius:24px;text-decoration:none;font-weight:700;font-size:14px}
+html[lang=en] [lang=tr],html[lang=tr] [lang=en]{display:none}
+html[lang=en] [hreflang=en],html[lang=tr] [hreflang=tr]{background:white;color:#103238}
+.hero{background:linear-gradient(115deg,#183f45,#0b2a31);color:white;border-radius:26px;padding:clamp(22px,4vw,44px)}
+small{letter-spacing:2px;color:#d2f59a;font-weight:750}
+h1{font-size:clamp(30px,5vw,51px);letter-spacing:-.045em;line-height:1.08;margin:15px 0}
+p{margin:0;color:#48635e}
+.hero p{color:#dcebe6;max-width:61ch}
+ol{padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 22px}
+li{background:white;border:1px solid #d6e1d9;border-radius:22px;padding:24px;display:flex;flex-direction:column}
+h2{font-size:21px;line-height:1.25;letter-spacing:-.03em;margin:0 0 12px}
+b{color:#167158;padding-right:9px;font-variant-numeric:tabular-nums}
+li p{margin-bottom:22px}
+.action{margin-top:auto;padding:14px 18px;background:#103238;color:#d2f59a;font-weight:700;text-decoration:none;border-radius:14px}
+.action:after{content:"↗";font-size:19px}
+.action:hover{background:#166853;color:white}
+footer{margin-top:24px;padding-top:18px;border-top:1px solid #d6e1d9;flex-wrap:wrap;font-size:14px}
+@media(max-width:700px){ol{grid-template-columns:1fr;gap:12px}li{padding:19px}header{padding:17px 0}li p{margin-bottom:15px}}
+</style>
+<script>
+const lang = new URLSearchParams(location.search).get('lang');
+document.documentElement.lang = ['tr','en'].includes(lang) ? lang : navigator.language.startsWith('tr') ? 'tr' : 'en';
+</script>
+</head>
+<body>
+<header>
+<a class="logo" href="./"><img src="brand/play-icon.png" width="40" height="40" alt="">Lexirill</a>
+<nav aria-label="Language / Dil"><a href="?lang=tr" hreflang="tr" aria-label="Türkçe">TR</a><a href="?lang=en" hreflang="en" aria-label="English">EN</a></nav>
+</header>
+<main>
+<section class="hero">
+<small>ANDROID BETA</small>
+<h1><span lang="tr">Lexirill’i Android’de dene</span><span lang="en">Try Lexirill on Android</span></h1>
+<p lang="tr">Her iki adımda da telefonunda Google Play için kullandığın hesapla oturum aç. Lütfen 14 gün boyunca testte kal ve deneyimini bizimle paylaş.</p>
+<p lang="en">Use the same Google account you use for Google Play on your phone in both steps. Please stay enrolled for 14 days and share your feedback.</p>
+</section>
+<ol>
+<li>
+<h2><b>01</b> <span lang="tr">Test grubuna katıl</span><span lang="en">Join the test group</span></h2>
+<p lang="tr">Google Grupları’nda “Gruba katıl”ı seç. Üyeliğini onayladıktan sonra bu sayfaya dön.</p>
+<p lang="en">Select “Join group” in Google Groups. Confirm your membership, then come back here.</p>
+<a class="action" target="_blank" rel="noopener" href="https://groups.google.com/g/lexirill-beta"><span lang="tr">Grubu aç</span><span lang="en">Open Google Groups</span></a>
+</li>
+<li>
+<h2><b>02</b> <span lang="tr">Google Play’de teste katıl</span><span lang="en">Join the test on Google Play</span></h2>
+<p lang="tr">“Test kullanıcısı ol” seçeneğiyle kaydını tamamla. Ardından indirme bağlantısıyla Lexirill’i yükle.</p>
+<p lang="en">Choose “Become a tester” to enroll. Then follow the download link to install Lexirill.</p>
+<a class="action" target="_blank" rel="noopener" href="https://play.google.com/apps/testing/com.atillapoyraz.lexirill"><span lang="tr">Teste katıl</span><span lang="en">Join the test</span></a>
+</li>
+</ol>
+<p lang="tr">Teste katıldın mı? <a href="https://play.google.com/store/apps/details?id=com.atillapoyraz.lexirill">Lexirill’i indir</a>, bir kelime kaydet ve ana ekranına widget ekle. Nelerin iyi çalıştığını veya nerede takıldığını bize yaz.</p>
+<p lang="en">Already enrolled? <a href="https://play.google.com/store/apps/details?id=com.atillapoyraz.lexirill">Download Lexirill</a>, save a word and add the widget to your home screen. Tell us what worked or where you got stuck.</p>
+</main>
+<footer><a href="mailto:lexirill.app@gmail.com?subject=Lexirill%20Android%20beta">lexirill.app@gmail.com</a><a href="privacy.html"><span lang="tr">Gizlilik</span><span lang="en">Privacy</span></a><a href="https://github.com/AtillaPoyraz/Lexirill">GitHub</a></footer>
+</body>
+</html>
