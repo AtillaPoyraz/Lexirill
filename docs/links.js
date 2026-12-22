@@ -2,7 +2,6 @@
 const listings = {
   apple: "",
   google: "",
-  coffee: "",
 };
 for (const [key, label, allowed] of [
   [
@@ -14,11 +13,6 @@ for (const [key, label, allowed] of [
     "google",
     "Google Play",
     /^https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.atillapoyraz\.lexirill(?:&.*)?$/,
-  ],
-  [
-    "coffee",
-    "Buy me a coffee",
-    /^https:\/\/(?:www\.)?buymeacoffee\.com\/[a-zA-Z0-9_-]+\/?$/,
   ],
 ]) {
   if (!allowed.test(listings[key])) continue;

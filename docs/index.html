@@ -171,6 +171,28 @@
           padding: 12px 15px;
         }
       }
+      .support-project {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 28px 0;
+        border-bottom: 1px solid #cbd5cb;
+        gap: 18px;
+      }
+      .support-project b { font-size: 20px; }
+      .support-project > div:first-child { max-width: 32rem; }
+      .coffee-fallback {
+        display: inline-block;
+        background: #ffdd00;
+        color: #000;
+        font-weight: 700;
+        padding: 14px 22px;
+        border-radius: 12px;
+        text-decoration: none;
+      }
+      .coffee .bmc-btn-container ~ .coffee-fallback { display: none; }
+      .coffee .bmc-btn { box-sizing: border-box; max-width: 88vw; }
     </style>
   </head>
   <body>
@@ -231,6 +253,16 @@
           choose how soon to see that word again.
         </div>
       </aside>
+      <div class="support-project">
+        <div>
+          <b>Help keep Lexirill free</b>
+          <div>Your support helps me improve the widgets and test on more devices.</div>
+        </div>
+        <div class="coffee">
+          <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="atillapoyraz" data-color="#FFDD00" data-emoji="" data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff"></script>
+          <a class="coffee-fallback" href="https://buymeacoffee.com/atillapoyraz">☕ Buy me a coffee</a>
+        </div>
+      </div>
       <footer>
         Lexirill · 1.0.0 · Source release
         <a href="privacy.html">Privacy</a
@@ -240,7 +272,7 @@
           href="https://github.com/AtillaPoyraz/Lexirill/blob/main/README.tr.md"
           >Türkçe kurulum</a
         >
-        <a href="support.html">Support</a><a id="coffee" hidden></a>
+        <a href="support.html">Support</a>
       </footer>
     </main>
     <script>

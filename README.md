@@ -8,6 +8,8 @@ Save a word you came across today. See it again when you check your phone. When 
 
 [Try five cards online](https://atillapoyraz.github.io/Lexirill/) · [Build for iPhone](#iphone) · [Build for Android](#android) · [Türkçe kurulum](README.tr.md) · [Contribute](CONTRIBUTING.md)
 
+[☕ Buy me a coffee](https://buymeacoffee.com/atillapoyraz) · Optional support helps me improve the widgets and test on more devices.
+
 ## Try it in a browser
 
 Run the following from the repository root and open [the local preview](http://localhost:8080/).
