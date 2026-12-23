@@ -95,3 +95,12 @@ I built Lexirill while preparing for IELTS. I wanted to see the words I kept for
 If Lexirill helps you learn, a coffee helps me test widgets on more devices. You can also star the project, report a bug or improve a definition. Lexirill is free to use with or without a contribution.
 
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/atillapoyraz)
+
+## What's new in v1.1.0
+
+- Direct word translations.
+- Improved vocabulary rotation with fewer repetitions.
+- Refined definitions and example sentences.
+- Improved language display modes and widget consistency.
+
+See the [Changelog](CHANGELOG.md) for details.

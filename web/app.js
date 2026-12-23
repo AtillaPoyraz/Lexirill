@@ -125,7 +125,7 @@ function hero(w, show = true) {
   return `<section class="hero"><div class="row"><small>${esc(decks[w.collection] || "My vocabulary")}</small>${symbol("audio", "audio", "Listen")}</div><h2>${esc(w.term)}</h2><div class="hint">${esc([w.partOfSpeech, w.phonetic].filter(Boolean).join(" · "))}</div>
  ${
    show
-     ? `<p class="meaning" dir="auto">${esc(meaning(w, p))}</p>${p.meaningLanguage !== "english" && !t ? '<div class="hint">English fallback · translation pending</div>' : ""}${w.engines?.[p.target] === "Google" && p.meaningLanguage !== "english" ? '<div class="hint">Translated by Google</div>' : ""}
+     ? `${visibleDirectTranslation(w, p) && visibleDirectTranslation(w, p) !== w.term ? `<p class="direct-term" dir="auto">${esc(visibleDirectTranslation(w, p))}</p>` : ""}${p.meaningLanguage === "both" && t && w.englishMeaning ? `<p class="meaning" dir="auto">${esc(w.englishMeaning)}</p><p class="meaning translated-definition" dir="auto">${esc(t)}</p>` : `<p class="meaning" dir="auto">${esc(meaning(w, p))}</p>`}${p.meaningLanguage !== "english" && !t ? '<div class="hint">English fallback · translation pending</div>' : ""}${(w.engines?.[p.target] === "Google" && p.meaningLanguage !== "english") || (p.meaningLanguage !== "english" && w.termEngines?.[p.target] === "Google") ? '<div class="hint">Translated by Google</div>' : ""}
  ${w.example ? `<blockquote>${esc(w.example)}</blockquote>` : ""}${tab === "Review" && w.synonyms ? `<p class="hint">${esc(w.synonyms)}</p>` : ""}`
      : '<p class="hint">Can you recall the meaning?</p>'
  }
@@ -217,7 +217,7 @@ function results() {
     words
       .map(
         (w) =>
-          `<div class="row entry" data-id="${esc(w.id)}">${action("edit", "<b>" + esc(w.term) + '</b><small dir="auto">' + esc(meaning(w, p)) + "</small>" + (w.engines?.[p.target] === "Google" && p.meaningLanguage !== "english" ? "<small>Translated by Google</small>" : ""))}${symbol("star", "star", "Favorite", w.favorite)}${symbol("save", "save", library(w) ? "Saved word" : "Save word", library(w))}</div>`,
+          `<div class="row entry" data-id="${esc(w.id)}">${action("edit", "<b>" + esc(w.term) + '</b><small dir="auto">' + esc(meaning(w, p)) + "</small>" + ((w.engines?.[p.target] === "Google" && p.meaningLanguage !== "english") || (p.meaningLanguage !== "english" && w.termEngines?.[p.target] === "Google") ? "<small>Translated by Google</small>" : ""))}${symbol("star", "star", "Favorite", w.favorite)}${symbol("save", "save", library(w) ? "Saved word" : "Save word", library(w))}</div>`,
       )
       .join("") +
     (!words.length ? action("add", "Add word", "primary") : "");
@@ -242,7 +242,8 @@ function edit(w) {
  ${field("term", "English word or phrase")}<div class="row wrap">${action("offline", "Find offline")}${action("online", "Search online")}${symbol("listen", "audio", "Listen")}</div>
  <small>Online search sends this term to Free Dictionary API.</small><p id="message" role="status"></p>
  <label>English definition<textarea id="englishMeaning" rows="3">${esc(draft.englishMeaning)}</textarea></label>
- ${field("translation", esc(nameOf(p.target)), trans(draft, p.target))}${action("single", "Translate definition")}
+ ${field("directTranslation", "Word translation · " + esc(nameOf(p.target)), directTranslation(draft, p.target))}${action("singleTerm", "Translate word")}
+ ${field("translation", "Definition · " + esc(nameOf(p.target)), trans(draft, p.target))}${action("single", "Translate definition")}
  <small id="credit">${draft.engines?.[p.target] === "Google" ? "Translated by Google" : ""}</small>
  <details><summary>More details</summary>${field("example", "English example")}${field("synonyms", "Synonyms")}${field("phonetic", "Pronunciation")}${field("partOfSpeech", "Part of speech")}${field("source", "Source")}<p class="hint" id="attribution">${esc(draft.lookupAttribution)}</p>${w ? '<p class="hint">Reviews · ' + w.reviewCount + " · Next " + new Date(w.nextReview).toLocaleString() + "</p>" : ""}</details>
  <label class="row">Favorite<input type="checkbox" id="favorite" ${draft.favorite ? "checked" : ""}></label>
@@ -268,7 +269,7 @@ async function prepareBatch() {
   }
   if (!native) return toast("On-device translation needs the mobile app.");
   const todo = d.words.filter(
-    (w) => included(w, p.deckMode) && !trans(w, p.target) && w.englishMeaning,
+    (w) => included(w, p.deckMode) && ((!trans(w, p.target) && w.englishMeaning) || !directTranslation(w, p.target)),
   );
   if (!todo.length) return toast("No missing definitions in this collection.");
   if (
@@ -289,10 +290,17 @@ async function prepareBatch() {
       $("#status").textContent = done + " / " + todo.length + " · " + w.term;
       const target = p.target,
         original = w.englishMeaning;
-      const v = await translate(original);
-      if (target !== p.target || stop) break;
-      if (!trans(w, target) && original === w.englishMeaning)
-        setTranslation(w, v, window.LoopAndroid ? "Google" : "Apple");
+      const engine = window.LoopAndroid ? "Google" : "Apple";
+      if (!directTranslation(w, target)) {
+        const term = w.term, v = await translate(term);
+        if (target !== p.target || stop) break;
+        if (term === w.term && v.trim()) { w.termTranslations = {...w.termTranslations, [target]: v}; w.termEngines = {...w.termEngines, [target]: engine}; }
+      }
+      if (!trans(w, target) && original) {
+        const v = await translate(original);
+        if (target !== p.target || stop) break;
+        if (original === w.englishMeaning) setTranslation(w, v, engine);
+      }
       done++;
       if (done % 20 === 0) await persist();
     }
@@ -392,6 +400,15 @@ async function run(a, w) {
     return;
   }
   if (a === "translate") return prepareBatch();
+  if (a === "singleTerm") {
+    const original = draft, target = p.target, term = $("#term").value.trim(), before = $("#directTranslation").value;
+    const val = await translate(term);
+    if (!modal.open || draft !== original || target !== p.target || term !== $("#term").value.trim() || before !== $("#directTranslation").value) return;
+    $("#directTranslation").value = val;
+    draft.termTranslations = {...draft.termTranslations, [target]: val};
+    draft.termEngines = {...draft.termEngines, [target]: window.LoopAndroid ? "Google" : "Apple"};
+    return;
+  }
   if (a === "single") {
     const original = draft,
       source = $("#englishMeaning").value.trim() || $("#term").value.trim(),
@@ -485,6 +502,9 @@ async function run(a, w) {
           delete draft.engines[lang];
         }
       }
+    const direct = $("#directTranslation").value.trim();
+    if (term !== draft.term) { draft.termTranslations = {}; draft.termEngines = {}; }
+    if (direct !== directTranslation(draft, p.target)) { draft.termTranslations = {...draft.termTranslations, [p.target]: direct}; draft.termEngines = {...draft.termEngines, [p.target]: ""}; }
     if (tr !== trans(draft, p.target)) setTranslation(draft, tr, "");
     for (const k of [
       "term",

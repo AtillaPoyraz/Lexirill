@@ -15,6 +15,7 @@ assert.equal(prepare(d,bank).words.length,1000);
 assert.equal(p.meaningLanguage,'english');
 w.inMyLibrary=true;
 assert.equal(queue(d)[0],w);
+p.prioritizeDue=true;
 assert.equal(pick(plan(d),0).id,w.id);
 assert.notEqual(pick(plan(d),1).id,w.id);
 p.deckMode='personal';
@@ -22,6 +23,9 @@ p.target='ja';p.meaningLanguage='translated';
 assert.equal(meaning(w,p),w.englishMeaning);
 w.translations={ja:'例'};
 assert.equal(pick(plan(d),7).definition,'例');
+w.termTranslations={ja:"単語"};
+assert.equal(pick(plan(d),7).directTranslation,"単語");
+assert.equal(prepare(d,bank).words[0].termTranslations.ja,"単語");
 p.meaningLanguage='both';
 assert.equal(meaning(w,p),w.englishMeaning+' · 例');
 for (const v of [105,110,115,130,1,3,6,12,24]){
@@ -54,3 +58,42 @@ assert.throws(()=>prepare({},bank));
 assert.throws(()=>prepare({...legacy,words:[custom,custom]},bank));
 assert.throws(()=>prepare({...legacy,preferences:{dailyGoal:0}},bank));
 console.log('Passed 1000 cards, legacy import of '+old.length+' entries, history, rotation, language fallback, scheduling and invalid backups.');
+const revised=bank.filter(w=>w.editorialRevision===1);
+assert.equal(revised.length,56);
+for(const b of revised){
+ const legacy=fresh();
+ legacy.words=[{...b,...b.previousEditorialFields,editorialRevision:undefined,termTranslations:undefined,nextReview:new Date(0).toISOString(),reviewCount:3,intervalDays:6,favorite:true}];
+ const updated=prepare(legacy,bank).words[0];
+ assert.equal(updated.englishMeaning,b.englishMeaning);
+ assert.equal(updated.reviewCount,3);assert.equal(updated.favorite,true);
+ assert.equal(updated.termTranslations.tr,b.termTranslations.tr);
+ legacy.words[0].englishMeaning='Personal definition';
+ assert.equal(prepare(legacy,bank).words[0].englishMeaning,'Personal definition');
+}
+console.log('Passed 56 editorial migrations and custom-definition preservation.');
+const climate=bank.find(w=>w.term==='climate');
+const oldClimate={...climate,englishMeaning:climate.turkishEditorial.previousEnglish,turkishMeaning:'Bazı yerlerdeki hava durumu uzun bir süre boyunca ortalamalandı.',translations:{tr:'Bazı yerlerdeki hava durumu uzun bir süre boyunca ortalamalandı.'},engines:{tr:'Apple'},termTranslations:{tr:'Iklim'},termEngines:{tr:'Apple'},nextReview:new Date(0).toISOString(),reviewCount:4,intervalDays:6,favorite:true};
+const climateBackup={...fresh(),words:[oldClimate]};
+const fixed=prepare(climateBackup,bank).words[0];
+assert.equal(fixed.translations.tr,climate.turkishEditorial.definition);
+assert.equal(fixed.termTranslations.tr,'İklim');assert.equal(fixed.reviewCount,4);assert.equal(fixed.favorite,true);
+const manual=prepare({...climateBackup,words:[{...oldClimate,translations:{tr:'Kendi tanımım'},engines:{tr:''}}]},bank).words[0];assert.equal(manual.translations.tr,'Kendi tanımım');
+assert.equal(prepare({...fresh(),words:[fixed]},bank).words[0].translations.tr,fixed.translations.tr);
+console.log('Passed Turkish cached translation migration and manual translation preservation.');
+
+const shuffled=prepare(fresh(),bank);
+const projected=plan(shuffled);
+assert.equal(projected.pools.length,1);
+assert.equal(new Set(Array.from({length:1000},(_,i)=>pick(projected,i).id)).size,1000);
+assert.equal(JSON.stringify(projected),JSON.stringify(plan(prepare(shuffled,bank))));
+console.log('Passed stable non-repeating slot order for 1000 cards.');
+
+const modes=prepare(fresh(),bank);
+const human=modes.words.find(w=>w.term.toLowerCase()==='climate');
+human.termTranslations={tr:'İklim',de:'Klima'};
+for(const target of ['tr','de']) for(const mode of ['english','translated','both']) {
+ modes.preferences.target=target; modes.preferences.meaningLanguage=mode;
+ const card=plan(modes).pools.flat().find(w=>w.id===human.id);
+ assert.equal(card.directTranslation,mode==='english'?'':human.termTranslations[target]);
+}
+console.log('Passed direct translation visibility in all three modes for Turkish and German.');

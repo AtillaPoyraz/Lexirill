@@ -48,3 +48,12 @@ IELTS’e hazırlanırken sık unuttuğum kelimeleri telefonuma her baktığımd
 Bir kahve ısmarlamak istersen desteğin widget’ları daha fazla cihazda test etmeme yardımcı olur.
 
 [![Bana bir kahve ısmarla](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/atillapoyraz)
+
+## v1.1.0 Yenilikleri
+
+- Doğrudan kelime çevirileri.
+- Tekrarları azaltan geliştirilmiş kelime sıralaması.
+- İyileştirilmiş kelime tanımları ve örnek cümleler.
+- Geliştirilmiş dil gösterim modları ve widget uyumluluğu.
+
+Ayrıntılar için [sürüm geçmişine](CHANGELOG.md) bakabilirsiniz.

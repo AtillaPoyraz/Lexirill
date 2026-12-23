@@ -9,7 +9,7 @@ const defaults = {
   meaningLanguage: "english",
   target: "tr",
   rotationInterval: 115,
-  prioritizeDue: true,
+  prioritizeDue: false,
   dailyGoal: 10,
   deckMode: "mixed",
 };
@@ -88,7 +88,7 @@ function prepare(raw, bank) {
     )
       throw Error("Empty definition");
     if (
-      [w.translations, w.engines].some(
+      [w.translations, w.engines, w.termTranslations, w.termEngines].some(
         (m) =>
           m != null &&
           (typeof m !== "object" ||
@@ -108,6 +108,50 @@ function prepare(raw, bank) {
     if (w) {
       w.inMyLibrary = library(w);
       w.collection = b.collection;
+      if (b.editorialRevision && !w.editorialRevision) {
+        const previous = b.previousEditorialFields;
+        const unchanged = previous && Object.keys(previous).every(k => (w[k] || "") === previous[k]);
+        if (unchanged) {
+          for (const k of Object.keys(previous)) w[k] = b[k];
+          w.translations = {};
+          w.engines = {};
+          w.termTranslations = {...b.termTranslations, ...w.termTranslations};
+        }
+        w.editorialRevision = b.editorialRevision;
+      }
+      if (b.turkishEditorial && !w.turkishEditorialApplied) {
+        const e = b.turkishEditorial;
+        if (w.englishMeaning === e.previousEnglish || w.englishMeaning === b.englishMeaning) {
+          w.englishMeaning = b.englishMeaning;
+          w.example = b.example;
+          w.partOfSpeech = b.partOfSpeech;
+          const cached = w.translations?.tr;
+          const machine = ["Apple", "Google"].includes(w.engines?.tr);
+          if (machine || (!cached && (!w.turkishMeaning || w.turkishMeaning === e.previousTurkish))) {
+            w.turkishMeaning = e.definition;
+            w.translations = {...w.translations, tr: e.definition};
+            w.engines = {...w.engines, tr: ""};
+          }
+          if (!w.termTranslations?.tr || ["Apple", "Google"].includes(w.termEngines?.tr)) {
+            w.termTranslations = {...w.termTranslations, tr: e.term};
+            w.termEngines = {...w.termEngines, tr: ""};
+          }
+        }
+        w.turkishEditorialApplied = true;
+      }
+      if (b.qualityRevision && !w.qualityRevision) {
+        const previous = b.qualityPrevious;
+        if (previous && Object.keys(previous).every(k => (w[k] || "") === previous[k])) {
+          for (const k of Object.keys(previous)) w[k] = b[k];
+          for (const lang of Object.keys(w.engines || {})) {
+            if (["Apple", "Google"].includes(w.engines[lang])) {
+              delete w.translations?.[lang];
+              delete w.engines[lang];
+            }
+          }
+        }
+        w.qualityRevision = b.qualityRevision;
+      }
       if (raw.catalogVersion !== 2) {
         w.englishMeaning ||= b.englishMeaning;
         w.turkishMeaning ||= b.turkishMeaning;
@@ -117,6 +161,7 @@ function prepare(raw, bank) {
     if (ids.has(b.id)) throw Error("Word ID conflict");
     d.words.push({
       ...b,
+      turkishEditorialApplied: !!b.turkishEditorial,
       source: b.source || "Lexirill",
       inMyLibrary: false,
       reviewCount: 0,
@@ -134,6 +179,12 @@ function trans(w, t) {
     (t.split("-")[0] === "tr" ? w.turkishMeaning : "") ||
     ""
   );
+}
+function directTranslation(w, target) {
+  return w.termTranslations?.[target] || (target.split("-")[0] === "en" ? w.term : "");
+}
+function visibleDirectTranslation(w, p) {
+  return p.meaningLanguage === "english" ? "" : directTranslation(w, p.target);
 }
 function meaning(w, p) {
   const e = w.englishMeaning,
@@ -182,29 +233,35 @@ function slot(p, now = Date.now()) {
   );
 }
 // Each native widget reads the same projected, ordered pools as Today.
+function stableRank(id) {
+  let h = 2166136261;
+  for (const c of id) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  return h >>> 0;
+}
 function plan(d, now = Date.now()) {
   const p = d.preferences;
   const candidates = d.words.filter(
     (w) => included(w, p.deckMode) && meaning(w, p),
   );
   const groups =
-    p.deckMode === "mixed"
+    p.deckMode === "mixed" && p.prioritizeDue
       ? [candidates.filter(library), candidates.filter((w) => !library(w))]
       : [candidates];
   const pools = groups
     .filter((g) => g.length)
     .map((g) => {
       const due = g.filter((w) => Date.parse(w.nextReview) <= now);
-      return (p.prioritizeDue && due.length ? due : g).map((w) => ({
+      return (p.prioritizeDue && due.length ? due : [...g].sort((a,b) => stableRank(a.id)-stableRank(b.id) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))).map((w) => ({
         id: w.id,
         term: w.term,
+        directTranslation: visibleDirectTranslation(w, p),
         definition: meaning(w, p),
         example: w.example || "",
         synonyms: w.synonyms || "",
         phonetic: w.phonetic || "",
         partOfSpeech: w.partOfSpeech || "",
         google: !!(
-          w.engines?.[p.target] === "Google" && p.meaningLanguage !== "english"
+          (w.engines?.[p.target] === "Google" && p.meaningLanguage !== "english") || (p.meaningLanguage !== "english" && w.termEngines?.[p.target] === "Google")
         ),
       }));
     });

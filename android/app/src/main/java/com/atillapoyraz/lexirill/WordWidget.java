@@ -29,7 +29,8 @@ public class WordWidget extends AppWidgetProvider {
             if(groups.length()>0){
                 JSONArray list=groups.getJSONArray((int)(index%groups.length()));
                 JSONObject w=list.getJSONObject((int)((index/groups.length())%list.length()));
-                view.setTextViewText(R.id.term,w.getString("term"));
+                String term=w.getString("term"), direct=w.optString("directTranslation", "");
+                view.setTextViewText(R.id.term,direct.isEmpty() || direct.equals(term) ? term : term+" · "+direct);
                 view.setTextViewText(R.id.definition,w.getString("definition"));
                 view.setTextViewText(R.id.example,(w.optBoolean("google")?"Translated by Google · ":"")+w.optString("example"));
                 launch.putExtra("word",w.getString("id"));

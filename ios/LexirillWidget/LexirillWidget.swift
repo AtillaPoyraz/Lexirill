@@ -55,7 +55,7 @@ struct VocabWidgetView: View {
             switch family {
             case .accessoryInline:
                 if let word = entry.word {
-                    Text("\(word.term) · \(word.definition)")
+                    Text("\(word.displayTerm) · \(word.definition)")
                 } else { Label(emptyMessage, systemImage: "book") }
             case .accessoryRectangular:
                 lockCard.padding(.horizontal, 2)
@@ -76,7 +76,7 @@ struct VocabWidgetView: View {
     private var lockCard: some View {
         VStack(alignment: .leading, spacing: 1) {
             if let word = entry.word {
-                Text(word.term)
+                Text(word.displayTerm)
                     .font(.system(size: 16, weight: .heavy, design: .rounded))
                     .widgetAccentable()
                     .lineLimit(1)
@@ -110,7 +110,7 @@ struct VocabWidgetView: View {
                 Text("CURRENT WORD")
                     .font(.caption2.weight(.semibold))
                     .tracking(1.1).foregroundStyle(.white.opacity(0.7))
-                Text(word.term)
+                Text(word.displayTerm)
                     .font(.system(size: 33, weight: .bold, design: .rounded))
                     .lineLimit(2).minimumScaleFactor(0.6)
                     .foregroundStyle(.white).widgetAccentable()
@@ -164,7 +164,7 @@ struct VocabWidgetView: View {
             }
             Spacer(minLength: 2)
             if let word = entry.word {
-                Text(word.term).font(.system(.title2, design: .rounded, weight: .bold))
+                Text(word.displayTerm).font(.system(.title2, design: .rounded, weight: .bold))
                     .lineLimit(1).minimumScaleFactor(0.65).foregroundStyle(.white)
                 if !word.phonetic.isBlank && showExample { Text(word.phonetic).font(.caption2).foregroundStyle(.white.opacity(0.7)).lineLimit(1) }
                 Text(word.definition)
@@ -217,7 +217,7 @@ struct LexirillExampleView: View {
                     Image(systemName: "text.quote")
                         .font(.system(size: 10, weight: .semibold))
                         .accessibilityHidden(true)
-                    Text(word.term)
+                    Text(word.displayTerm)
                         .font(.system(size: 12, weight: .bold, design: .rounded))
                         .lineLimit(1).minimumScaleFactor(0.72)
                 }

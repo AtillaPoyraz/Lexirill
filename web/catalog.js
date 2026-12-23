@@ -1783,11 +1783,22 @@ window.catalog=[
   "id": "95f8e664-1123-5080-8ebf-031969ad1d6d",
   "collection": "academic",
   "term": "ambiguous",
-  "englishMeaning": "Capable of being interpreted in more than one way.",
+  "englishMeaning": "Having more than one possible interpretation, so the intended meaning is uncertain.",
   "turkishMeaning": "Belirsiz, çok anlamlı",
   "example": "The ambiguous wording produced inconsistent responses.",
   "partOfSpeech": "adjective",
-  "synonyms": "unclear, equivocal"
+  "synonyms": "unclear, equivocal",
+  "termTranslations": {
+   "tr": "Belirsiz, çok anlamlı"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Capable of being interpreted in more than one way.",
+   "example": "The ambiguous wording produced inconsistent responses.",
+   "partOfSpeech": "adjective",
+   "synonyms": "unclear, equivocal",
+   "turkishMeaning": "Belirsiz, çok anlamlı"
+  }
  },
  {
   "id": "58da5923-b267-5229-8da6-dbcdca4adbfb",
@@ -2623,11 +2634,22 @@ window.catalog=[
   "id": "096037ff-072c-5a67-aa9c-9d388351b89a",
   "collection": "academic",
   "term": "feasible",
-  "englishMeaning": "Possible and practical to carry out with the available resources.",
-  "turkishMeaning": "Uygulanabilir, yapılabilir",
+  "englishMeaning": "Possible and practical to achieve with the available time, resources or circumstances.",
+  "turkishMeaning": "Uygulanabilir",
   "example": "The initial design was feasible within the budget.",
   "partOfSpeech": "adjective",
-  "synonyms": "viable, workable"
+  "synonyms": "viable, workable",
+  "termTranslations": {
+   "tr": "Uygulanabilir"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Possible and practical to carry out with the available resources.",
+   "example": "The initial design was feasible within the budget.",
+   "partOfSpeech": "adjective",
+   "synonyms": "viable, workable",
+   "turkishMeaning": "Uygulanabilir, yapılabilir"
+  }
  },
  {
   "id": "69272c6c-ed5e-5751-8505-74ddb2e26d76",
@@ -2943,11 +2965,28 @@ window.catalog=[
   "id": "74cc035c-fe6c-54d2-a021-183142e00e36",
   "collection": "academic",
   "term": "mitigate",
-  "englishMeaning": "To make a harmful effect or risk less serious.",
-  "turkishMeaning": "Hafifletmek, etkisini azaltmak",
-  "example": "Improved drainage can mitigate the effects of heavy rainfall.",
+  "englishMeaning": "To make a harmful effect, risk or difficult situation less severe without necessarily eliminating it.",
+  "turkishMeaning": "Bir riskin, zararın veya olumsuz etkinin şiddetini azaltmak.",
+  "example": "New measures can mitigate the risk of flooding.",
   "partOfSpeech": "verb",
-  "synonyms": "alleviate, reduce"
+  "synonyms": "alleviate, reduce",
+  "termTranslations": {
+   "tr": "Azaltmak, hafifletmek"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "To make a harmful effect or risk less serious.",
+   "example": "Improved drainage can mitigate the effects of heavy rainfall.",
+   "partOfSpeech": "verb",
+   "synonyms": "alleviate, reduce",
+   "turkishMeaning": "Hafifletmek, etkisini azaltmak"
+  },
+  "turkishEditorial": {
+   "term": "Azaltmak, hafifletmek",
+   "definition": "Bir riskin, zararın veya olumsuz etkinin şiddetini azaltmak.",
+   "previousEnglish": "To make a harmful effect, risk or difficult situation less severe without necessarily eliminating it.",
+   "previousTurkish": "Hafifletmek"
+  }
  },
  {
   "id": "01fb0b70-ee43-5d44-9db9-f584fe8cd750",
@@ -3333,11 +3372,28 @@ window.catalog=[
   "id": "f5e99d5e-65be-558c-9302-50b9709c30be",
   "collection": "academic",
   "term": "robust",
-  "englishMeaning": "Strong and reliable even when conditions change.",
-  "turkishMeaning": "Sağlam, dayanıklı",
+  "englishMeaning": "Strong, effective and reliable enough to withstand difficult conditions or unexpected changes.",
+  "turkishMeaning": "Zor koşullara veya beklenmedik değişimlere rağmen güvenilir biçimde işlevini sürdürebilen.",
   "example": "A robust method produces stable results under different assumptions.",
   "partOfSpeech": "adjective",
-  "synonyms": "resilient, reliable"
+  "synonyms": "resilient, reliable",
+  "termTranslations": {
+   "tr": "Sağlam, dayanıklı"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Strong and reliable even when conditions change.",
+   "example": "A robust method produces stable results under different assumptions.",
+   "partOfSpeech": "adjective",
+   "synonyms": "resilient, reliable",
+   "turkishMeaning": "Sağlam, dayanıklı"
+  },
+  "turkishEditorial": {
+   "term": "Sağlam, dayanıklı",
+   "definition": "Zor koşullara veya beklenmedik değişimlere rağmen güvenilir biçimde işlevini sürdürebilen.",
+   "previousEnglish": "Strong, effective and reliable enough to withstand difficult conditions or unexpected changes.",
+   "previousTurkish": "Sağlam, dayanıklı"
+  }
  },
  {
   "id": "4c34d433-e471-542d-a684-d2d44233a739",
@@ -3393,11 +3449,22 @@ window.catalog=[
   "id": "c749d6fa-8442-540e-a3f7-e672d3e1a75f",
   "collection": "academic",
   "term": "substantial",
-  "englishMeaning": "Considerable in size, importance, or amount.",
-  "turkishMeaning": "Kayda değer, büyük",
+  "englishMeaning": "Considerable in amount, size, importance or value.",
+  "turkishMeaning": "Kayda değer",
   "example": "The intervention produced a substantial improvement in accuracy.",
   "partOfSpeech": "adjective",
-  "synonyms": "considerable, meaningful"
+  "synonyms": "considerable, significant",
+  "termTranslations": {
+   "tr": "Kayda değer"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Considerable in size, importance, or amount.",
+   "example": "The intervention produced a substantial improvement in accuracy.",
+   "partOfSpeech": "adjective",
+   "synonyms": "considerable, meaningful",
+   "turkishMeaning": "Kayda değer, büyük"
+  }
  },
  {
   "id": "c8ec786e-3e64-5aef-8e9a-0058372634ea",
@@ -3571,14 +3638,23 @@ window.catalog=[
  },
  {
   "term": "home",
-  "englishMeaning": "Where you live at a particular time.",
-  "example": "Deliver the package to my home.",
+  "englishMeaning": "The place where a person lives.",
+  "example": "I went home after work.",
   "partOfSpeech": "noun",
   "synonyms": "place",
   "id": "29b745ea-820e-52f7-bc33-66e1c3360ff5",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Bir kişinin yaşadığı ve kendini ait hissettiği yer.",
+  "collection": "everyday",
+  "turkishEditorial": {
+   "term": "Ev",
+   "definition": "Bir kişinin yaşadığı ve kendini ait hissettiği yer.",
+   "previousEnglish": "Where you live at a particular time.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Ev"
+  }
  },
  {
   "term": "free",
@@ -3593,14 +3669,23 @@ window.catalog=[
  },
  {
   "term": "time",
-  "englishMeaning": "An instance or single occasion for some event.",
-  "example": "This time he succeeded.",
+  "englishMeaning": "The continuous passage of events, measured in seconds, minutes or hours.",
+  "example": "We need more time to finish the project.",
   "partOfSpeech": "noun",
   "synonyms": "clip",
   "id": "f67c854a-891b-5584-bea6-543fb4f23bea",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Olayların gerçekleştiği ve ölçülebilen süre.",
+  "collection": "everyday",
+  "turkishEditorial": {
+   "term": "Zaman",
+   "definition": "Olayların gerçekleştiği ve ölçülebilen süre.",
+   "previousEnglish": "An instance or single occasion for some event.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Zaman"
+  }
  },
  {
   "term": "news",
@@ -3615,25 +3700,41 @@ window.catalog=[
  },
  {
   "term": "contact",
-  "englishMeaning": "Close interaction.",
-  "example": "They kept in daily contact.",
+  "englishMeaning": "Communication or interaction with another person, especially when maintained over time.",
+  "example": "Please keep in contact after you move.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "communication, connection",
   "id": "e8880398-3279-5809-9828-7e5ffbc9d146",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Close interaction.",
+   "example": "They kept in daily contact.",
+   "partOfSpeech": "noun",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "help",
-  "englishMeaning": "The activity of contributing to the fulfillment of a need or furtherance of an effort or purpose.",
-  "example": "Offered his help in unloading.",
-  "partOfSpeech": "noun",
+  "englishMeaning": "To make it easier for someone to do something.",
+  "example": "Can you help me carry this box?",
+  "partOfSpeech": "verb",
   "synonyms": "aid, assist, assistance",
   "id": "735a7d60-d304-51fc-967e-854755ddb1e1",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Birinin işini kolaylaştırmak veya bir sorunu çözmesine destek olmak.",
+  "collection": "everyday",
+  "turkishEditorial": {
+   "term": "Yardım etmek",
+   "definition": "Birinin işini kolaylaştırmak veya bir sorunu çözmesine destek olmak.",
+   "previousEnglish": "The activity of contributing to the fulfillment of a need or furtherance of an effort or purpose.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Yardım etmek"
+  }
  },
  {
   "term": "view",
@@ -3681,14 +3782,25 @@ window.catalog=[
  },
  {
   "term": "people",
-  "englishMeaning": "Fill with people.",
-  "example": "Stalin wanted to people the empty steppes.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "Human beings considered individually or as a group.",
+  "example": "Many people use public transport every day.",
+  "partOfSpeech": "noun",
+  "synonyms": "persons, individuals",
   "id": "7ec298a1-1953-505c-8094-40ff5494ce35",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "İnsanlar",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "İnsanlar"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Fill with people.",
+   "example": "Stalin wanted to people the empty steppes.",
+   "partOfSpeech": "verb",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "name",
@@ -3703,14 +3815,23 @@ window.catalog=[
  },
  {
   "term": "just",
-  "englishMeaning": "Used especially of what is legally or ethically right or proper or fitting.",
-  "example": "A just and lasting peace.",
-  "partOfSpeech": "adjective",
+  "englishMeaning": "Only; no more than what is stated.",
+  "example": "I just need five minutes.",
+  "partOfSpeech": "adverb",
   "synonyms": "",
   "id": "7128f092-4321-57c9-9a12-af26410c0dde",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Bir şeyin belirtilen miktar veya durumla sınırlı olduğunu ifade eder.",
+  "collection": "everyday",
+  "turkishEditorial": {
+   "term": "Sadece",
+   "definition": "Bir şeyin belirtilen miktar veya durumla sınırlı olduğunu ifade eder.",
+   "previousEnglish": "Used especially of what is legally or ethically right or proper or fitting.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Sadece"
+  }
  },
  {
   "term": "over",
@@ -3747,14 +3868,25 @@ window.catalog=[
  },
  {
   "term": "last",
-  "englishMeaning": "Immediately past.",
-  "example": "The last chapter we read.",
+  "englishMeaning": "Coming after all others in a sequence, or most recent in time.",
+  "example": "I missed the last bus home.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "final",
   "id": "478c3b18-b8d4-5682-9d6a-8bb20bba1e4e",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Son",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Son"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Immediately past.",
+   "example": "The last chapter we read.",
+   "partOfSpeech": "adjective",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "make",
@@ -3769,25 +3901,43 @@ window.catalog=[
  },
  {
   "term": "number",
-  "englishMeaning": "The property possessed by a sum or total or indefinite quantity of units or individuals.",
-  "example": "He had a number of chores to do.",
+  "englishMeaning": "A value used to count, measure or identify things.",
+  "example": "Write your phone number here.",
   "partOfSpeech": "noun",
   "synonyms": "figure",
   "id": "5a49fc43-d2a9-5669-97b9-18a451ccda3a",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Bir miktarı veya sıralamayı ifade eden matematiksel değer.",
+  "collection": "everyday",
+  "turkishEditorial": {
+   "term": "Sayı",
+   "definition": "Bir miktarı veya sıralamayı ifade eden matematiksel değer.",
+   "previousEnglish": "The property possessed by a sum or total or indefinite quantity of units or individuals.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Sayı"
+  }
  },
  {
   "term": "please",
-  "englishMeaning": "Give pleasure to or be pleasing to.",
-  "example": "These colors please the senses.",
-  "partOfSpeech": "verb",
+  "englishMeaning": "Used to make a request more polite.",
+  "example": "Please close the door.",
+  "partOfSpeech": "adverb",
   "synonyms": "delight",
   "id": "fe5e21ec-559e-57d9-b201-057585e44d15",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Bir isteği daha nazik biçimde dile getirmek için kullanılan sözcük.",
+  "collection": "everyday",
+  "turkishEditorial": {
+   "term": "Lütfen",
+   "definition": "Bir isteği daha nazik biçimde dile getirmek için kullanılan sözcük.",
+   "previousEnglish": "Give pleasure to or be pleasing to.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Lütfen"
+  }
  },
  {
   "term": "after",
@@ -3802,14 +3952,25 @@ window.catalog=[
  },
  {
   "term": "best",
-  "englishMeaning": "Get the better of.",
-  "example": "The goal was to best the competition.",
-  "partOfSpeech": "verb",
-  "synonyms": "outdo, outflank, trump",
+  "englishMeaning": "Of the highest quality or most suitable among the available choices.",
+  "example": "This is the best solution for our team.",
+  "partOfSpeech": "adjective",
+  "synonyms": "finest, optimal",
   "id": "7a674fbc-6b7e-5bf6-8844-119ee791bbbf",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "En iyi",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "En iyi"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Get the better of.",
+   "example": "The goal was to best the competition.",
+   "partOfSpeech": "verb",
+   "synonyms": "outdo, outflank, trump",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "good",
@@ -3824,14 +3985,23 @@ window.catalog=[
  },
  {
   "term": "well",
-  "englishMeaning": "Come up, as of a liquid.",
-  "example": "Tears well in her eyes.",
-  "partOfSpeech": "verb",
+  "englishMeaning": "In a good or satisfactory way.",
+  "example": "She speaks English well.",
+  "partOfSpeech": "adverb",
   "synonyms": "swell",
   "id": "1be468a0-2213-52e1-bf6a-463b2d8d1477",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Bir işi başarılı veya uygun biçimde yapmayı ifade eder.",
+  "collection": "everyday",
+  "turkishEditorial": {
+   "term": "İyi",
+   "definition": "Bir işi başarılı veya uygun biçimde yapmayı ifade eder.",
+   "previousEnglish": "Come up, as of a liquid.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "İyi"
+  }
  },
  {
   "term": "high",
@@ -3846,36 +4016,67 @@ window.catalog=[
  },
  {
   "term": "through",
-  "englishMeaning": "Having finished or arrived at completion.",
-  "example": "After the treatment, the patient is through except for follow-up.",
-  "partOfSpeech": "adjective",
+  "englishMeaning": "From one side or end of something to the other.",
+  "example": "We walked through the park.",
+  "partOfSpeech": "preposition",
   "synonyms": "done, through with",
   "id": "f52ac03b-99ac-54e3-8bf0-e7cfee89159b",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Bir yerin bir tarafından diğer tarafına geçişi ifade eder.",
+  "collection": "everyday",
+  "turkishEditorial": {
+   "term": "İçinden, boyunca",
+   "definition": "Bir yerin bir tarafından diğer tarafına geçişi ifade eder.",
+   "previousEnglish": "Having finished or arrived at completion.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "İçinden, boyunca"
+  }
  },
  {
   "term": "years",
-  "englishMeaning": "A late time of life.",
-  "example": "He's showing his years.",
+  "englishMeaning": "Periods of twelve months used to measure time.",
+  "example": "She lived abroad for three years.",
   "partOfSpeech": "noun",
-  "synonyms": "old age, age, eld",
+  "synonyms": "",
   "id": "10b5f11e-985c-5838-be63-3b712a64f20b",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Yıllar",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Yıllar"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "A late time of life.",
+   "example": "He's showing his years.",
+   "partOfSpeech": "noun",
+   "synonyms": "old age, age, eld",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "very",
-  "englishMeaning": "Precisely as stated.",
-  "example": "The very center of town.",
-  "partOfSpeech": "adjective",
-  "synonyms": "",
+  "englishMeaning": "Used to emphasize the degree or intensity of an adjective or adverb.",
+  "example": "The instructions were very clear.",
+  "partOfSpeech": "adverb",
+  "synonyms": "extremely",
   "id": "42bb16a2-b2e5-5fb3-8942-e42003707929",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Çok",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Çok"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Precisely as stated.",
+   "example": "The very center of town.",
+   "partOfSpeech": "adjective",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "company",
@@ -4000,14 +4201,25 @@ window.catalog=[
  },
  {
   "term": "must",
-  "englishMeaning": "Highly recommended.",
-  "example": "A book that is must reading.",
-  "partOfSpeech": "adjective",
-  "synonyms": "",
+  "englishMeaning": "Used to express a strong obligation, necessity or requirement.",
+  "example": "You must wear a seat belt.",
+  "partOfSpeech": "modal verb",
+  "synonyms": "have to",
   "id": "0e85f325-ae66-5b2f-9e01-c6fc60c58fd2",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Zorunda olmak",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Zorunda olmak"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Highly recommended.",
+   "example": "A book that is must reading.",
+   "partOfSpeech": "adjective",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "store",
@@ -4022,25 +4234,47 @@ window.catalog=[
  },
  {
   "term": "made",
-  "englishMeaning": "Produced by a manufacturing process.",
-  "example": "Bought some made goods at the local store; rope and nails.",
-  "partOfSpeech": "adjective",
-  "synonyms": "",
+  "englishMeaning": "Past tense and past participle of make, meaning to create or produce something.",
+  "example": "She made a cake for her family.",
+  "partOfSpeech": "verb",
+  "synonyms": "created, produced",
   "id": "4ec47221-4f47-5ac6-b6a8-0034171423fb",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Yaptı, yapılmış",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Yaptı, yapılmış"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Produced by a manufacturing process.",
+   "example": "Bought some made goods at the local store; rope and nails.",
+   "partOfSpeech": "adjective",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "details",
-  "englishMeaning": "True confidential information.",
-  "example": "After the trial he gave us the real details.",
+  "englishMeaning": "Individual facts or pieces of information about something.",
+  "example": "Please send me the details of the meeting.",
   "partOfSpeech": "noun",
-  "synonyms": "inside information",
+  "synonyms": "particulars, specifics",
   "id": "463013d8-ca09-569b-9baa-9be6a106b13c",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Ayrıntılar",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Ayrıntılar"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "True confidential information.",
+   "example": "After the trial he gave us the real details.",
+   "partOfSpeech": "noun",
+   "synonyms": "inside information",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "line",
@@ -4066,14 +4300,25 @@ window.catalog=[
  },
  {
   "term": "right",
-  "englishMeaning": "Make reparations or amends for.",
-  "example": "Right a wrongs done to the victims of the Holocaust.",
-  "partOfSpeech": "verb",
-  "synonyms": "compensate, redress, correct",
+  "englishMeaning": "Correct or appropriate according to facts, rules or circumstances.",
+  "example": "You chose the right answer.",
+  "partOfSpeech": "adjective",
+  "synonyms": "correct, accurate",
   "id": "18397f00-d22b-5894-972d-ee960501218a",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Doğru",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Doğru"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Make reparations or amends for.",
+   "example": "Right a wrongs done to the victims of the Holocaust.",
+   "partOfSpeech": "verb",
+   "synonyms": "compensate, redress, correct",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "type",
@@ -4088,14 +4333,23 @@ window.catalog=[
  },
  {
   "term": "local",
-  "englishMeaning": "Public transport consisting of a bus or train that stops at all stations or stops.",
-  "example": "The local seemed to take forever to get to New York.",
-  "partOfSpeech": "noun",
+  "englishMeaning": "Relating to a particular area or neighborhood.",
+  "example": "We bought fruit from a local market.",
+  "partOfSpeech": "adjective",
   "synonyms": "",
   "id": "81f894ba-3a4a-56bf-83b1-2f3218a394ac",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Belirli bir bölgeye veya yakın çevreye ait olan.",
+  "collection": "everyday",
+  "turkishEditorial": {
+   "term": "Yerel",
+   "definition": "Belirli bir bölgeye veya yakın çevreye ait olan.",
+   "previousEnglish": "Public transport consisting of a bus or train that stops at all stations or stops.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Yerel"
+  }
  },
  {
   "term": "office",
@@ -4121,25 +4375,47 @@ window.catalog=[
  },
  {
   "term": "between",
-  "englishMeaning": "In the interval.",
-  "example": "Dancing all the dances with little rest between.",
-  "partOfSpeech": "adverb",
-  "synonyms": "betwixt",
+  "englishMeaning": "In the space or interval separating two people, things or points.",
+  "example": "The shop is between the bank and the station.",
+  "partOfSpeech": "preposition",
+  "synonyms": "",
   "id": "b2763446-d5ac-56a3-8b3a-6f53e54ca321",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Arasında",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Arasında"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "In the interval.",
+   "example": "Dancing all the dances with little rest between.",
+   "partOfSpeech": "adverb",
+   "synonyms": "betwixt",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "family",
-  "englishMeaning": "A social unit living together.",
-  "example": "He moved his family to Virginia.",
+  "englishMeaning": "A group of people related by birth, marriage, adoption or close family ties.",
+  "example": "My family meets for dinner every Sunday.",
   "partOfSpeech": "noun",
-  "synonyms": "household, house, home",
+  "synonyms": "relatives",
   "id": "4f9839ad-9220-5d7d-b25e-125d0a92ebc3",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Aile",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Aile"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "A social unit living together.",
+   "example": "He moved his family to Virginia.",
+   "partOfSpeech": "noun",
+   "synonyms": "household, house, home",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "long",
@@ -4154,14 +4430,21 @@ window.catalog=[
  },
  {
   "term": "code",
-  "englishMeaning": "Attach a code to.",
-  "example": "Code the pieces with numbers so that you can identify them later.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "A system of symbols, rules or instructions used to represent information or control a computer.",
+  "example": "She wrote code for a mobile application.",
+  "partOfSpeech": "noun",
+  "synonyms": "instructions, system",
   "id": "072920a2-dfa0-55dd-bf99-09954a4a49d0",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Attach a code to.",
+   "example": "Code the pieces with numbers so that you can identify them later.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "even",
@@ -4198,14 +4481,25 @@ window.catalog=[
  },
  {
   "term": "much",
-  "englishMeaning": "A great amount or extent.",
-  "example": "They did much for humanity.",
-  "partOfSpeech": "noun",
-  "synonyms": "",
+  "englishMeaning": "A large amount of something that cannot normally be counted individually.",
+  "example": "We do not have much time left.",
+  "partOfSpeech": "determiner",
+  "synonyms": "a great deal of",
   "id": "af1956f2-628e-5f07-8073-8c687e1499fa",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Çok",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Çok"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "A great amount or extent.",
+   "example": "They did much for humanity.",
+   "partOfSpeech": "noun",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "open",
@@ -4220,36 +4514,65 @@ window.catalog=[
  },
  {
   "term": "today",
-  "englishMeaning": "The present time or age.",
-  "example": "The world of today.",
-  "partOfSpeech": "noun",
+  "englishMeaning": "On the current day, rather than yesterday or tomorrow.",
+  "example": "I have an appointment today.",
+  "partOfSpeech": "adverb",
   "synonyms": "",
   "id": "35f61016-a634-5f3a-942d-496ad95909bb",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Bugün",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Bugün"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "The present time or age.",
+   "example": "The world of today.",
+   "partOfSpeech": "noun",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "case",
-  "englishMeaning": "An occurrence of something.",
-  "example": "It was a case of bad judgment.",
+  "englishMeaning": "A particular situation, example or instance of something.",
+  "example": "In this case, we need more information.",
   "partOfSpeech": "noun",
-  "synonyms": "instance, example",
+  "synonyms": "instance, situation",
   "id": "4e3cb0b7-be7c-5545-9b2d-1d78d1736da4",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "An occurrence of something.",
+   "example": "It was a case of bad judgment.",
+   "partOfSpeech": "noun",
+   "synonyms": "instance, example"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "same",
-  "englishMeaning": "Same in identity.",
-  "example": "The same man I saw yesterday.",
+  "englishMeaning": "Identical to something else or unchanged from an earlier situation.",
+  "example": "We live on the same street.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "identical",
   "id": "aea24797-80d5-556a-9541-247a46c4dd5c",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Aynı",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Aynı"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Same in identity.",
+   "example": "The same man I saw yesterday.",
+   "partOfSpeech": "adjective",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "found",
@@ -4286,25 +4609,39 @@ window.catalog=[
  },
  {
   "term": "power",
-  "englishMeaning": "Possession of controlling influence.",
-  "example": "The power of his love saved her.",
+  "englishMeaning": "The ability to control events, influence people or make things happen.",
+  "example": "The manager has the power to approve the request.",
   "partOfSpeech": "noun",
-  "synonyms": "powerfulness",
+  "synonyms": "authority, influence",
   "id": "4c89b9e6-07c8-5a0e-8024-506172c251ef",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Possession of controlling influence.",
+   "example": "The power of his love saved her.",
+   "partOfSpeech": "noun",
+   "synonyms": "powerfulness"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "care",
-  "englishMeaning": "Feel concern or interest.",
-  "example": "I really care about my work.",
+  "englishMeaning": "To feel concern for someone or consider something important.",
+  "example": "She cares about the quality of her work.",
   "partOfSpeech": "verb",
-  "synonyms": "",
+  "synonyms": "value, be concerned",
   "id": "8d6fb098-12a5-5775-863e-a88710507868",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Feel concern or interest.",
+   "example": "I really care about my work.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "down",
@@ -4330,25 +4667,43 @@ window.catalog=[
  },
  {
   "term": "think",
-  "englishMeaning": "An instance of deliberate thinking.",
-  "example": "I need to give it a good think.",
-  "partOfSpeech": "noun",
-  "synonyms": "",
+  "englishMeaning": "To use your mind to consider ideas, solve problems or form an opinion.",
+  "example": "I need some time to think about your suggestion.",
+  "partOfSpeech": "verb",
+  "synonyms": "consider, reflect",
   "id": "8557e252-d57a-5ae1-82cc-d006ccf069ee",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Düşünmek",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Düşünmek"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "An instance of deliberate thinking.",
+   "example": "I need to give it a good think.",
+   "partOfSpeech": "noun",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "north",
-  "englishMeaning": "In a northern direction.",
-  "example": "They earn more up north.",
-  "partOfSpeech": "adverb",
-  "synonyms": "northerly, northwards, northward",
+  "englishMeaning": "The direction opposite south, toward the North Pole.",
+  "example": "The village lies to the north of the city.",
+  "partOfSpeech": "noun",
+  "synonyms": "northern direction",
   "id": "cfb1bfd0-12bd-579d-99b6-d78ec1d12a97",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "In a northern direction.",
+   "example": "They earn more up north.",
+   "partOfSpeech": "adverb",
+   "synonyms": "northerly, northwards, northward"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "personal",
@@ -4429,14 +4784,23 @@ window.catalog=[
  },
  {
   "term": "account",
-  "englishMeaning": "Be the sole or primary factor in the existence, acquisition, supply, or disposal of something.",
-  "example": "Passing grades account for half of the grades given in this exam.",
-  "partOfSpeech": "verb",
+  "englishMeaning": "A record of transactions or access held with a bank or service.",
+  "example": "I opened a bank account.",
+  "partOfSpeech": "noun",
   "synonyms": "",
   "id": "38d23c38-24bd-5558-b0b0-12965b183177",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Bir banka veya hizmet sağlayıcısıyla yapılan işlemlerin kayıt altında tutulduğu kişisel kayıt.",
+  "collection": "everyday",
+  "turkishEditorial": {
+   "term": "Hesap",
+   "definition": "Bir banka veya hizmet sağlayıcısıyla yapılan işlemlerin kayıt altında tutulduğu kişisel kayıt.",
+   "previousEnglish": "Be the sole or primary factor in the existence, acquisition, supply, or disposal of something.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Hesap"
+  }
  },
  {
   "term": "times",
@@ -4462,25 +4826,39 @@ window.catalog=[
  },
  {
   "term": "main",
-  "englishMeaning": "Most important element.",
-  "example": "The main doors were of solid glass.",
+  "englishMeaning": "Most important or central among several things.",
+  "example": "The main entrance is on the left.",
   "partOfSpeech": "adjective",
-  "synonyms": "chief, primary, principal",
+  "synonyms": "primary, principal",
   "id": "c4b48320-eeb7-5681-ad83-0bd922ea2991",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Most important element.",
+   "example": "The main doors were of solid glass.",
+   "partOfSpeech": "adjective",
+   "synonyms": "chief, primary, principal"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "call",
-  "englishMeaning": "A telephone connection.",
-  "example": "He placed a phone call to London.",
-  "partOfSpeech": "noun",
-  "synonyms": "phone call, telephone call",
+  "englishMeaning": "To contact someone by telephone or ask them to come.",
+  "example": "Please call me when you arrive.",
+  "partOfSpeech": "verb",
+  "synonyms": "phone, summon",
   "id": "91c3072d-99a0-5c77-bb06-88aad22593c9",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "A telephone connection.",
+   "example": "He placed a phone call to London.",
+   "partOfSpeech": "noun",
+   "synonyms": "phone call, telephone call"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "hours",
@@ -4792,14 +5170,21 @@ window.catalog=[
  },
  {
   "term": "park",
-  "englishMeaning": "Place temporarily.",
-  "example": "Park the car in the yard.",
+  "englishMeaning": "To leave a vehicle in a particular place for a period of time.",
+  "example": "You can park your car outside the building.",
   "partOfSpeech": "verb",
-  "synonyms": "",
+  "synonyms": "leave, station",
   "id": "7fb6f8f1-2ce3-5fc9-be10-60df132aff7c",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Place temporarily.",
+   "example": "Park the car in the yard.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "side",
@@ -4902,25 +5287,43 @@ window.catalog=[
  },
  {
   "term": "light",
-  "englishMeaning": "With few burdens.",
-  "example": "Experienced travellers travel light.",
-  "partOfSpeech": "adverb",
-  "synonyms": "lightly",
+  "englishMeaning": "Energy that makes objects visible to the human eye.",
+  "example": "Natural light filled the room.",
+  "partOfSpeech": "noun",
+  "synonyms": "illumination",
   "id": "207c54e8-e205-5edf-86ea-8fb8fddf9c22",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Işık",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Işık"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "With few burdens.",
+   "example": "Experienced travellers travel light.",
+   "partOfSpeech": "adverb",
+   "synonyms": "lightly",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "given",
-  "englishMeaning": "Acknowledged as a supposition.",
-  "example": "Given the engine's condition, it is a wonder that it started.",
+  "englishMeaning": "Specified or accepted as a fact for a particular purpose.",
+  "example": "Complete the task within the given time.",
   "partOfSpeech": "adjective",
-  "synonyms": "granted",
+  "synonyms": "specified, stated",
   "id": "a5df1243-9047-55ea-b0f1-25b46b53d5d7",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Acknowledged as a supposition.",
+   "example": "Given the engine's condition, it is a wonder that it started.",
+   "partOfSpeech": "adjective",
+   "synonyms": "granted"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "needs",
@@ -4968,14 +5371,25 @@ window.catalog=[
  },
  {
   "term": "space",
-  "englishMeaning": "Place at intervals.",
-  "example": "Space the interviews so that you have some time between the different candidates.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "An area or amount of room available for something to occupy.",
+  "example": "There is enough space for another chair.",
+  "partOfSpeech": "noun",
+  "synonyms": "room, area",
   "id": "7dffed91-708e-5a1f-bf39-d1fb2366ab20",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Alan, boşluk",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Alan, boşluk"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Place at intervals.",
+   "example": "Space the interviews so that you have some time between the different candidates.",
+   "partOfSpeech": "verb",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "hand",
@@ -5012,14 +5426,21 @@ window.catalog=[
  },
  {
   "term": "once",
-  "englishMeaning": "On one occasion.",
-  "example": "Once I ran into her.",
+  "englishMeaning": "On one occasion or at one point in time.",
+  "example": "I have visited Rome only once.",
   "partOfSpeech": "adverb",
-  "synonyms": "one time, in one case",
+  "synonyms": "on one occasion",
   "id": "999033dd-301c-527d-89b8-5416e7652dc5",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "On one occasion.",
+   "example": "Once I ran into her.",
+   "partOfSpeech": "adverb",
+   "synonyms": "one time, in one case"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "least",
@@ -5034,14 +5455,21 @@ window.catalog=[
  },
  {
   "term": "tell",
-  "englishMeaning": "Express in words.",
-  "example": "Tell me what is bothering you.",
+  "englishMeaning": "To communicate information or a story to someone in words.",
+  "example": "Please tell me what happened.",
   "partOfSpeech": "verb",
-  "synonyms": "state, say",
+  "synonyms": "inform, relate",
   "id": "39bb2881-59d6-5809-af49-ce9dc556ee5b",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Express in words.",
+   "example": "Tell me what is bothering you.",
+   "partOfSpeech": "verb",
+   "synonyms": "state, say"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "further",
@@ -5155,25 +5583,43 @@ window.catalog=[
  },
  {
   "term": "parts",
-  "englishMeaning": "The local environment.",
-  "example": "He hasn't been seen around these parts in years.",
+  "englishMeaning": "Individual pieces or sections that form a larger object or system.",
+  "example": "The mechanic replaced two damaged parts.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "components, pieces",
   "id": "c33cb0b7-d0b3-5dc0-9400-09264e820a8e",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Parçalar",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Parçalar"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "The local environment.",
+   "example": "He hasn't been seen around these parts in years.",
+   "partOfSpeech": "noun",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "early",
-  "englishMeaning": "During an early stage.",
-  "example": "Early on in her career.",
+  "englishMeaning": "Before the usual, expected or scheduled time.",
+  "example": "We arrived early to avoid the traffic.",
   "partOfSpeech": "adverb",
-  "synonyms": "early on",
+  "synonyms": "ahead of time",
   "id": "6ba7fa86-0f8d-593c-b1a0-8aa5a4b98faf",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "During an early stage.",
+   "example": "Early on in her career.",
+   "partOfSpeech": "adverb",
+   "synonyms": "early on"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "sound",
@@ -5221,14 +5667,21 @@ window.catalog=[
  },
  {
   "term": "finance",
-  "englishMeaning": "Obtain or provide money for.",
-  "example": "Can we finance the addition to our home?",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "The management of money, including saving, investing and funding activities.",
+  "example": "She works in the finance department.",
+  "partOfSpeech": "noun",
+  "synonyms": "financial management, funding",
   "id": "95966504-41d4-5640-9f96-3aa1855599cb",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Obtain or provide money for.",
+   "example": "Can we finance the addition to our home?",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "true",
@@ -5276,14 +5729,21 @@ window.catalog=[
  },
  {
   "term": "usually",
-  "englishMeaning": "Under normal conditions.",
-  "example": "Usually she was late.",
+  "englishMeaning": "On most occasions or in most circumstances.",
+  "example": "I usually walk to work.",
   "partOfSpeech": "adverb",
-  "synonyms": "normally, unremarkably, commonly",
+  "synonyms": "normally, generally",
   "id": "d8ed8318-e2ec-528e-ae04-51e08766f672",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Under normal conditions.",
+   "example": "Usually she was late.",
+   "partOfSpeech": "adverb",
+   "synonyms": "normally, unremarkably, commonly"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "edit",
@@ -5298,14 +5758,25 @@ window.catalog=[
  },
  {
   "term": "together",
-  "englishMeaning": "Mentally and emotionally stable.",
-  "example": "She's really together.",
-  "partOfSpeech": "adjective",
-  "synonyms": "",
+  "englishMeaning": "With another person or other people, or in the same place or group.",
+  "example": "We worked together to finish the project.",
+  "partOfSpeech": "adverb",
+  "synonyms": "jointly",
   "id": "40ac5799-64ec-5ff9-9ab8-9d7486571e0d",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Birlikte",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Birlikte"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Mentally and emotionally stable.",
+   "example": "She's really together.",
+   "partOfSpeech": "adjective",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "fast",
@@ -5342,25 +5813,43 @@ window.catalog=[
  },
  {
   "term": "watch",
-  "englishMeaning": "Look attentively.",
-  "example": "Watch a basketball game.",
+  "englishMeaning": "To look at someone or something attentively over a period of time.",
+  "example": "We watched the birds fly across the lake.",
   "partOfSpeech": "verb",
-  "synonyms": "",
+  "synonyms": "observe, view",
   "id": "5980d1b9-35ed-502d-a165-295c83ae067b",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Look attentively.",
+   "example": "Watch a basketball game.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "bank",
-  "englishMeaning": "Tip laterally.",
-  "example": "The pilot had to bank the aircraft.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "A financial institution that keeps money, provides accounts and lends money.",
+  "example": "She opened a savings account at the bank.",
+  "partOfSpeech": "noun",
+  "synonyms": "financial institution",
   "id": "398e7680-65f5-505f-b6a8-c7207aa6e972",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Banka",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Banka"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Tip laterally.",
+   "example": "The pilot had to bank the aircraft.",
+   "partOfSpeech": "verb",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "various",
@@ -5375,14 +5864,25 @@ window.catalog=[
  },
  {
   "term": "words",
-  "englishMeaning": "The words that are spoken.",
-  "example": "I listened to his words very closely.",
+  "englishMeaning": "Units of language that carry meaning and can be spoken or written.",
+  "example": "I learned ten new words today.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "terms",
   "id": "7283c1ca-73d4-5ab5-9226-2a3bb12736d2",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Kelimeler",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Kelimeler"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "The words that are spoken.",
+   "example": "I listened to his words very closely.",
+   "partOfSpeech": "noun",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "town",
@@ -5430,14 +5930,21 @@ window.catalog=[
  },
  {
   "term": "known",
-  "englishMeaning": "Apprehended with certainty.",
-  "example": "The limits of the known world.",
+  "englishMeaning": "Recognized or understood by people because information about it is available.",
+  "example": "The island is known for its beautiful beaches.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "recognized, familiar",
   "id": "3ef543e2-eed5-5136-a752-caff5591e9b6",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Apprehended with certainty.",
+   "example": "The limits of the known world.",
+   "partOfSpeech": "adjective",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "half",
@@ -5474,14 +5981,21 @@ window.catalog=[
  },
  {
   "term": "wireless",
-  "englishMeaning": "Having no wires.",
-  "example": "A wireless security system.",
+  "englishMeaning": "Using radio signals rather than physical cables to transmit information.",
+  "example": "The laptop connects to a wireless network.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "cordless",
   "id": "94b10f57-aacf-5130-94b1-ba4ebbc36c1a",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Having no wires.",
+   "example": "A wireless security system.",
+   "partOfSpeech": "adjective",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "whole",
@@ -5562,14 +6076,21 @@ window.catalog=[
  },
  {
   "term": "loss",
-  "englishMeaning": "Something that is lost.",
-  "example": "The car was a total loss.",
+  "englishMeaning": "The fact or process of no longer having something or someone.",
+  "example": "The company reported a loss of income.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "deprivation",
   "id": "39f5b7e0-6ddb-5378-8d3b-fb17bf769f3b",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Something that is lost.",
+   "example": "The car was a total loss.",
+   "partOfSpeech": "noun",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "face",
@@ -5584,14 +6105,21 @@ window.catalog=[
  },
  {
   "term": "higher",
-  "englishMeaning": "Advanced in complexity or elaboration.",
-  "example": "Higher mathematics.",
+  "englishMeaning": "Greater in height, amount, level or rank than something else.",
+  "example": "The new system operates at a higher temperature.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "greater, elevated",
   "id": "c73eb5ed-7e4f-59b7-9d89-e1121e513a5d",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Advanced in complexity or elaboration.",
+   "example": "Higher mathematics.",
+   "partOfSpeech": "adjective",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "effects",
@@ -5606,14 +6134,21 @@ window.catalog=[
  },
  {
   "term": "advertise",
-  "englishMeaning": "Call attention to.",
-  "example": "Please don't advertise the fact that he has AIDS.",
+  "englishMeaning": "To promote a product, service or event publicly in order to attract attention or customers.",
+  "example": "The company plans to advertise its new product online.",
   "partOfSpeech": "verb",
-  "synonyms": "publicize, advertize, publicise",
+  "synonyms": "promote, publicize",
   "id": "2f0e2e23-c242-56f8-a16b-ab51b05d7e82",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Call attention to.",
+   "example": "Please don't advertise the fact that he has AIDS.",
+   "partOfSpeech": "verb",
+   "synonyms": "publicize, advertize, publicise"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "near",
@@ -5672,14 +6207,21 @@ window.catalog=[
  },
  {
   "term": "copy",
-  "englishMeaning": "Copy down as is.",
-  "example": "The students were made to copy the alphabet over and over.",
+  "englishMeaning": "To reproduce something so that it matches the original.",
+  "example": "Please copy the file to your computer.",
   "partOfSpeech": "verb",
-  "synonyms": "",
+  "synonyms": "duplicate, reproduce",
   "id": "dbbe29ab-ca6f-5ce7-bd97-a8aaaa59fd8d",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Copy down as is.",
+   "example": "The students were made to copy the alphabet over and over.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "cash",
@@ -5694,14 +6236,21 @@ window.catalog=[
  },
  {
   "term": "stop",
-  "englishMeaning": "The event of something ending.",
-  "example": "It came to a stop at the bottom of the hill.",
-  "partOfSpeech": "noun",
-  "synonyms": "halt",
+  "englishMeaning": "To cease moving or doing something, or cause an activity to end.",
+  "example": "The bus will stop at the next station.",
+  "partOfSpeech": "verb",
+  "synonyms": "cease, halt",
   "id": "f54ce842-4df9-5bc7-bfeb-e24c5520aca4",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "The event of something ending.",
+   "example": "It came to a stop at the bottom of the hill.",
+   "partOfSpeech": "noun",
+   "synonyms": "halt"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "double",
@@ -5716,14 +6265,21 @@ window.catalog=[
  },
  {
   "term": "soon",
-  "englishMeaning": "In the near future.",
-  "example": "The doctor will soon be here.",
+  "englishMeaning": "Within a short time from now or from a particular event.",
+  "example": "The train will arrive soon.",
   "partOfSpeech": "adverb",
-  "synonyms": "shortly, presently, before long",
+  "synonyms": "shortly, before long",
   "id": "70dd1372-c898-5584-94a1-ccbf7fc01257",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "In the near future.",
+   "example": "The doctor will soon be here.",
+   "partOfSpeech": "adverb",
+   "synonyms": "shortly, presently, before long"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "tour",
@@ -5749,14 +6305,21 @@ window.catalog=[
  },
  {
   "term": "hope",
-  "englishMeaning": "Expect and wish.",
-  "example": "I hope she understands that she cannot expect a raise.",
+  "englishMeaning": "To want something to happen and believe that it may be possible.",
+  "example": "I hope you enjoy your trip.",
   "partOfSpeech": "verb",
-  "synonyms": "trust, desire",
+  "synonyms": "wish, desire",
   "id": "8a9a4575-ac46-5a42-b432-50e8ea3ba3e0",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Expect and wish.",
+   "example": "I hope she understands that she cannot expect a raise.",
+   "partOfSpeech": "verb",
+   "synonyms": "trust, desire"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "silver",
@@ -5782,14 +6345,21 @@ window.catalog=[
  },
  {
   "term": "mature",
-  "englishMeaning": "Characteristic of maturity.",
-  "example": "Mature for her age.",
+  "englishMeaning": "Fully developed physically, emotionally or in judgment.",
+  "example": "She showed a mature attitude during the discussion.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "developed, grown-up",
   "id": "8728a571-214b-579e-9c40-da239e947f82",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Characteristic of maturity.",
+   "example": "Mature for her age.",
+   "partOfSpeech": "adjective",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "certain",
@@ -5859,14 +6429,21 @@ window.catalog=[
  },
  {
   "term": "actually",
-  "englishMeaning": "In actual fact.",
-  "example": "To be nominally but not actually independent.",
+  "englishMeaning": "Used to indicate what is true or real, often in contrast to what was expected.",
+  "example": "The task was actually easier than I expected.",
   "partOfSpeech": "adverb",
-  "synonyms": "really",
+  "synonyms": "in fact, really",
   "id": "3a97be03-53f9-5449-b99c-67b3d8f4f66d",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "In actual fact.",
+   "example": "To be nominally but not actually independent.",
+   "partOfSpeech": "adverb",
+   "synonyms": "really"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "nice",
@@ -5892,25 +6469,39 @@ window.catalog=[
  },
  {
   "term": "lead",
-  "englishMeaning": "Take somebody somewhere.",
-  "example": "We lead him to our chief.",
+  "englishMeaning": "To guide people toward a place, goal or course of action.",
+  "example": "She will lead the team through the project.",
   "partOfSpeech": "verb",
-  "synonyms": "take, direct, conduct",
+  "synonyms": "guide, direct",
   "id": "e8e06495-e04a-5623-aaac-600c32cd548f",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Take somebody somewhere.",
+   "example": "We lead him to our chief.",
+   "partOfSpeech": "verb",
+   "synonyms": "take, direct, conduct"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "outside",
-  "englishMeaning": "Outside a building.",
-  "example": "In summer we play outside.",
+  "englishMeaning": "In or toward a place beyond the limits of a building or enclosed area.",
+  "example": "The children are playing outside.",
   "partOfSpeech": "adverb",
-  "synonyms": "outdoors, out of doors, alfresco",
+  "synonyms": "outdoors",
   "id": "c0e69cdf-dd34-5d74-9b4e-7ec28670b8bb",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Outside a building.",
+   "example": "In summer we play outside.",
+   "partOfSpeech": "adverb",
+   "synonyms": "outdoors, out of doors, alfresco"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "furniture",
@@ -5980,14 +6571,21 @@ window.catalog=[
  },
  {
   "term": "answer",
-  "englishMeaning": "React verbally.",
-  "example": "She didn't want to answer.",
+  "englishMeaning": "To respond to a question, request or statement.",
+  "example": "She answered all the questions clearly.",
   "partOfSpeech": "verb",
-  "synonyms": "reply, respond",
+  "synonyms": "respond, reply",
   "id": "0c3ef896-1d1a-5695-8d83-bdf03fc92fef",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "React verbally.",
+   "example": "She didn't want to answer.",
+   "partOfSpeech": "verb",
+   "synonyms": "reply, respond"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "voice",
@@ -6035,14 +6633,21 @@ window.catalog=[
  },
  {
   "term": "hold",
-  "englishMeaning": "The act of grasping.",
-  "example": "She kept a firm hold on the railing.",
-  "partOfSpeech": "noun",
-  "synonyms": "clasp, clench, clutch",
+  "englishMeaning": "To keep something in your hand or support it in a particular position.",
+  "example": "Please hold the door open for me.",
+  "partOfSpeech": "verb",
+  "synonyms": "grasp, support",
   "id": "476fb048-2fad-599a-a5f7-3913e69d2864",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "The act of grasping.",
+   "example": "She kept a firm hold on the railing.",
+   "partOfSpeech": "noun",
+   "synonyms": "clasp, clench, clutch"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "happy",
@@ -6090,14 +6695,21 @@ window.catalog=[
  },
  {
   "term": "simply",
-  "englishMeaning": "And nothing more.",
-  "example": "It is simply a matter of time.",
+  "englishMeaning": "In a straightforward way or without unnecessary complexity.",
+  "example": "Explain the process as simply as possible.",
   "partOfSpeech": "adverb",
-  "synonyms": "merely, just, only",
+  "synonyms": "plainly, clearly",
   "id": "2e1f79bb-947d-5f75-bd7f-6ab11e92ad40",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "And nothing more.",
+   "example": "It is simply a matter of time.",
+   "partOfSpeech": "adverb",
+   "synonyms": "merely, just, only"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "station",
@@ -6112,14 +6724,21 @@ window.catalog=[
  },
  {
   "term": "favorite",
-  "englishMeaning": "Appealing to the general public.",
-  "example": "A favorite tourist attraction.",
+  "englishMeaning": "Liked more than other people or things of the same kind.",
+  "example": "This is my favorite book.",
   "partOfSpeech": "adjective",
-  "synonyms": "favourite",
+  "synonyms": "preferred, best-loved",
   "id": "f26faf2a-64c7-5a49-9ba4-fa9759e48571",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Appealing to the general public.",
+   "example": "A favorite tourist attraction.",
+   "partOfSpeech": "adjective",
+   "synonyms": "favourite"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "understand",
@@ -6134,25 +6753,39 @@ window.catalog=[
  },
  {
   "term": "master",
-  "englishMeaning": "Most important element.",
-  "example": "The master bedroom.",
-  "partOfSpeech": "adjective",
-  "synonyms": "chief, main, primary",
+  "englishMeaning": "A person who has achieved a very high level of skill in a particular activity.",
+  "example": "He became a master of his craft.",
+  "partOfSpeech": "noun",
+  "synonyms": "expert, specialist",
   "id": "a27347b4-a137-5521-83d8-e2e51fe576d9",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Most important element.",
+   "example": "The master bedroom.",
+   "partOfSpeech": "adjective",
+   "synonyms": "chief, main, primary"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "recently",
-  "englishMeaning": "In the recent past.",
-  "example": "He was in Paris recently.",
+  "englishMeaning": "A short time before the present or a specified point in time.",
+  "example": "They recently moved to a new apartment.",
   "partOfSpeech": "adverb",
-  "synonyms": "late, lately, of late",
+  "synonyms": "lately",
   "id": "acf6a6ea-b031-5373-a8f4-ea8156b691e1",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "In the recent past.",
+   "example": "He was in Paris recently.",
+   "partOfSpeech": "adverb",
+   "synonyms": "late, lately, of late"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "worldwide",
@@ -6387,14 +7020,25 @@ window.catalog=[
  },
  {
   "term": "fitness",
-  "englishMeaning": "The quality of being suitable.",
-  "example": "They had to prove their fitness for the position.",
+  "englishMeaning": "The condition of being physically healthy and able to perform physical activity.",
+  "example": "Regular exercise improves physical fitness.",
   "partOfSpeech": "noun",
-  "synonyms": "fittingness",
+  "synonyms": "physical conditioning",
   "id": "86c85c31-cd01-5179-9947-a47e4dfe755f",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Fiziksel form",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Fiziksel form"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "The quality of being suitable.",
+   "example": "They had to prove their fitness for the position.",
+   "partOfSpeech": "noun",
+   "synonyms": "fittingness",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "opinion",
@@ -6475,14 +7119,21 @@ window.catalog=[
  },
  {
   "term": "panel",
-  "englishMeaning": "Decorate with panels.",
-  "example": "Panel the walls with wood.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "A flat section of a surface, or a group of people selected to discuss or judge something.",
+  "example": "A panel of experts reviewed the proposal.",
+  "partOfSpeech": "noun",
+  "synonyms": "committee, board",
   "id": "ad1d077b-cde0-51c9-828a-89277ef3cae9",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Decorate with panels.",
+   "example": "Panel the walls with wood.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "default",
@@ -6552,14 +7203,25 @@ window.catalog=[
  },
  {
   "term": "fish",
-  "englishMeaning": "Seek indirectly.",
-  "example": "Fish for compliments.",
-  "partOfSpeech": "verb",
-  "synonyms": "angle",
+  "englishMeaning": "An animal that lives in water and usually breathes through gills.",
+  "example": "We saw several fish in the lake.",
+  "partOfSpeech": "noun",
+  "synonyms": "",
   "id": "3d560a2c-99a7-5d9d-a919-ed8fc3d93f15",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Balık",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Balık"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Seek indirectly.",
+   "example": "Fish for compliments.",
+   "partOfSpeech": "verb",
+   "synonyms": "angle",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "membership",
@@ -6574,14 +7236,21 @@ window.catalog=[
  },
  {
   "term": "pack",
-  "englishMeaning": "Arrange in a container.",
-  "example": "Pack the books into the boxes.",
+  "englishMeaning": "To put items into a bag, box or other container for storage or transport.",
+  "example": "Remember to pack your passport.",
   "partOfSpeech": "verb",
-  "synonyms": "",
+  "synonyms": "load, fill",
   "id": "3b9d37a1-8b2c-5f71-b2eb-1e603239f24a",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Arrange in a container.",
+   "example": "Pack the books into the boxes.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "background",
@@ -6706,36 +7375,61 @@ window.catalog=[
  },
  {
   "term": "unknown",
-  "englishMeaning": "An unknown and unexplored region.",
-  "example": "They came like angels out the unknown.",
-  "partOfSpeech": "noun",
-  "synonyms": "unknown region, terra incognita",
+  "englishMeaning": "Not known, identified or understood.",
+  "example": "The cause of the failure remains unknown.",
+  "partOfSpeech": "adjective",
+  "synonyms": "unidentified, unfamiliar",
   "id": "1e066f27-5fb3-5bbf-8684-be26e2d3178c",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "An unknown and unexplored region.",
+   "example": "They came like angels out the unknown.",
+   "partOfSpeech": "noun",
+   "synonyms": "unknown region, terra incognita"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "poor",
-  "englishMeaning": "Deserving or inciting pity.",
-  "example": "Oh, you poor thing.",
+  "englishMeaning": "Having very little money or lacking the resources needed for a reasonable standard of living.",
+  "example": "The charity provides food for poor families.",
   "partOfSpeech": "adjective",
-  "synonyms": "hapless, miserable, misfortunate",
+  "synonyms": "impoverished, needy",
   "id": "1da4391d-107a-5754-96e3-87062bdcfa8f",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Deserving or inciting pity.",
+   "example": "Oh, you poor thing.",
+   "partOfSpeech": "adjective",
+   "synonyms": "hapless, miserable, misfortunate"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "eyes",
-  "englishMeaning": "Opinion or judgment.",
-  "example": "In the eyes of the law.",
+  "englishMeaning": "The organs of the body that allow a person or animal to see.",
+  "example": "Close your eyes for a moment.",
   "partOfSpeech": "noun",
   "synonyms": "",
   "id": "959a83c2-ec96-538f-b2e5-63e306e6fddd",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Gözler",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Gözler"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Opinion or judgment.",
+   "example": "In the eyes of the law.",
+   "partOfSpeech": "noun",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "farm",
@@ -6805,14 +7499,21 @@ window.catalog=[
  },
  {
   "term": "respective",
-  "englishMeaning": "Considered individually.",
-  "example": "The respective club members.",
+  "englishMeaning": "Belonging separately to each of the people or things already mentioned.",
+  "example": "The students returned to their respective classrooms.",
   "partOfSpeech": "adjective",
-  "synonyms": "several, various",
+  "synonyms": "individual, corresponding",
   "id": "7dfa61a4-894f-5f26-aabd-c3ead7efb83f",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Considered individually.",
+   "example": "The respective club members.",
+   "partOfSpeech": "adjective",
+   "synonyms": "several, various"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "monthly",
@@ -6838,25 +7539,39 @@ window.catalog=[
  },
  {
   "term": "path",
-  "englishMeaning": "A course of conduct.",
-  "example": "The path of virtue.",
+  "englishMeaning": "A route along which someone can walk or move, or a way of reaching a goal.",
+  "example": "We followed a narrow path through the forest.",
   "partOfSpeech": "noun",
-  "synonyms": "way, way of life",
+  "synonyms": "route, trail",
   "id": "43972621-023d-5fcd-9f38-b6425487299d",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "A course of conduct.",
+   "example": "The path of virtue.",
+   "partOfSpeech": "noun",
+   "synonyms": "way, way of life"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "chief",
-  "englishMeaning": "Most important element.",
-  "example": "The chief aim of living.",
+  "englishMeaning": "Most important or having the highest rank in a group.",
+  "example": "Safety is our chief concern.",
   "partOfSpeech": "adjective",
-  "synonyms": "main, primary, principal",
+  "synonyms": "principal, primary",
   "id": "57381277-e7e8-503b-871e-24f6655a15c3",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Most important element.",
+   "example": "The chief aim of living.",
+   "partOfSpeech": "adjective",
+   "synonyms": "main, primary, principal"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "heard",
@@ -6882,14 +7597,21 @@ window.catalog=[
  },
  {
   "term": "weekly",
-  "englishMeaning": "Without missing a week.",
-  "example": "She visited her aunt weekly.",
-  "partOfSpeech": "adverb",
-  "synonyms": "hebdomadally, every week, each week",
+  "englishMeaning": "Happening once a week or relating to a period of one week.",
+  "example": "We have a weekly team meeting.",
+  "partOfSpeech": "adjective",
+  "synonyms": "once-a-week",
   "id": "b86fb093-2325-59e6-b063-8ba5bacbcfa8",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Without missing a week.",
+   "example": "She visited her aunt weekly.",
+   "partOfSpeech": "adverb",
+   "synonyms": "hebdomadally, every week, each week"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "square",
@@ -6904,14 +7626,21 @@ window.catalog=[
  },
  {
   "term": "correct",
-  "englishMeaning": "Make right or correct.",
-  "example": "Correct the mistakes.",
+  "englishMeaning": "To change something that is wrong so that it becomes accurate.",
+  "example": "Please correct the spelling mistakes.",
   "partOfSpeech": "verb",
-  "synonyms": "rectify, right",
+  "synonyms": "rectify, fix",
   "id": "02b1b8cd-e8f7-5ce1-af37-90c20988202d",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Make right or correct.",
+   "example": "Correct the mistakes.",
+   "partOfSpeech": "verb",
+   "synonyms": "rectify, right"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "lots",
@@ -6937,25 +7666,43 @@ window.catalog=[
  },
  {
   "term": "firm",
-  "englishMeaning": "Become taut or tauter.",
-  "example": "Your muscles will firm when you exercise regularly.",
-  "partOfSpeech": "verb",
-  "synonyms": "tauten",
+  "englishMeaning": "A business organization that sells goods or provides professional services.",
+  "example": "She works for an engineering firm.",
+  "partOfSpeech": "noun",
+  "synonyms": "company, business",
   "id": "c800dec9-ab49-5abd-8980-8477ee98cda1",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Firma",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Firma"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Become taut or tauter.",
+   "example": "Your muscles will firm when you exercise regularly.",
+   "partOfSpeech": "verb",
+   "synonyms": "tauten",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "jump",
-  "englishMeaning": "A sudden and decisive increase.",
-  "example": "A jump in attendance.",
-  "partOfSpeech": "noun",
-  "synonyms": "leap",
+  "englishMeaning": "To push yourself off the ground using your legs, or move suddenly upward.",
+  "example": "The child tried to jump over the puddle.",
+  "partOfSpeech": "verb",
+  "synonyms": "leap, spring",
   "id": "aead3d97-0bbb-5f4d-a1be-7584b7105bf6",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "A sudden and decisive increase.",
+   "example": "A jump in attendance.",
+   "partOfSpeech": "noun",
+   "synonyms": "leap"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "fashion",
@@ -7003,25 +7750,39 @@ window.catalog=[
  },
  {
   "term": "listen",
-  "englishMeaning": "Hear with intention.",
-  "example": "Listen to the sound of this cello.",
+  "englishMeaning": "To pay attention to a sound or to what someone is saying.",
+  "example": "Listen carefully to the instructions.",
   "partOfSpeech": "verb",
-  "synonyms": "",
+  "synonyms": "pay attention",
   "id": "3ac9c8a0-8a9e-5442-be68-0125ac3012c6",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Hear with intention.",
+   "example": "Listen to the sound of this cello.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "accept",
-  "englishMeaning": "Consider or hold as true.",
-  "example": "Accept an argument.",
+  "englishMeaning": "To agree to receive something or recognize something as true or valid.",
+  "example": "She decided to accept the job offer.",
   "partOfSpeech": "verb",
-  "synonyms": "",
+  "synonyms": "receive, agree to",
   "id": "578325b7-5e75-5315-a760-d0ca07533e81",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Consider or hold as true.",
+   "example": "Accept an argument.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "automotive",
@@ -7124,14 +7885,25 @@ window.catalog=[
  },
  {
   "term": "minute",
-  "englishMeaning": "Infinitely or immeasurably small.",
-  "example": "Two minute whiplike threads of protoplasm.",
-  "partOfSpeech": "adjective",
-  "synonyms": "infinitesimal",
+  "englishMeaning": "A unit of time equal to sixty seconds.",
+  "example": "The train will arrive in five minutes.",
+  "partOfSpeech": "noun",
+  "synonyms": "",
   "id": "9efb465b-b2a5-5c63-842f-23166f983446",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Dakika",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Dakika"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Infinitely or immeasurably small.",
+   "example": "Two minute whiplike threads of protoplasm.",
+   "partOfSpeech": "adjective",
+   "synonyms": "infinitesimal",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "chair",
@@ -7146,36 +7918,61 @@ window.catalog=[
  },
  {
   "term": "fantasy",
-  "englishMeaning": "Imagination unrestricted by reality.",
-  "example": "A schoolgirl fantasy.",
+  "englishMeaning": "An imagined situation or story that is not based on reality.",
+  "example": "The novel takes place in a world of fantasy.",
   "partOfSpeech": "noun",
-  "synonyms": "phantasy",
+  "synonyms": "imagination, fiction",
   "id": "27012b47-7969-5e1c-b96b-09d7ffe290b2",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Imagination unrestricted by reality.",
+   "example": "A schoolgirl fantasy.",
+   "partOfSpeech": "noun",
+   "synonyms": "phantasy"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "letters",
-  "englishMeaning": "The literary culture.",
-  "example": "This book shows American letters at its best.",
+  "englishMeaning": "Written symbols used to represent sounds or form words in an alphabet.",
+  "example": "Write your name in capital letters.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "characters",
   "id": "ad8b1af8-340d-5604-9bb4-081037763e6c",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Harfler",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Harfler"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "The literary culture.",
+   "example": "This book shows American letters at its best.",
+   "partOfSpeech": "noun",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "install",
-  "englishMeaning": "Set up for use.",
-  "example": "Install the washer and dryer.",
+  "englishMeaning": "To put equipment or software in place and make it ready for use.",
+  "example": "You need to install the latest update.",
   "partOfSpeech": "verb",
-  "synonyms": "instal, put in, set up",
+  "synonyms": "set up",
   "id": "411d0dbc-9d78-55d1-a5ef-17718f3518fb",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Set up for use.",
+   "example": "Install the washer and dryer.",
+   "partOfSpeech": "verb",
+   "synonyms": "instal, put in, set up"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "foot",
@@ -7201,14 +7998,21 @@ window.catalog=[
  },
  {
   "term": "permission",
-  "englishMeaning": "Approval to do something.",
-  "example": "He asked permission to leave.",
+  "englishMeaning": "Official or personal approval allowing someone to do something.",
+  "example": "Ask for permission before entering the room.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "consent, authorization",
   "id": "5441e5f2-28ca-5c0c-a804-5d7f51bb7bea",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Approval to do something.",
+   "example": "He asked permission to leave.",
+   "partOfSpeech": "noun",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "wild",
@@ -7223,14 +8027,21 @@ window.catalog=[
  },
  {
   "term": "doctor",
-  "englishMeaning": "A licensed medical practitioner.",
-  "example": "I felt so bad I went to see my doctor.",
+  "englishMeaning": "A qualified medical professional who examines and treats patients.",
+  "example": "The doctor prescribed a treatment for her infection.",
   "partOfSpeech": "noun",
-  "synonyms": "doc, physician, MD",
+  "synonyms": "physician",
   "id": "874f490d-9aa8-5ebe-8ccd-e6dccb33a665",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "A licensed medical practitioner.",
+   "example": "I felt so bad I went to see my doctor.",
+   "partOfSpeech": "noun",
+   "synonyms": "doc, physician, MD"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "exercise",
@@ -7245,14 +8056,21 @@ window.catalog=[
  },
  {
   "term": "alone",
-  "englishMeaning": "Isolated from others.",
-  "example": "Could be alone in a crowded room.",
+  "englishMeaning": "Without other people present or accompanying someone.",
+  "example": "He was alone in the office.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "unaccompanied",
   "id": "46a566fb-5c31-5843-8b41-6d9ebe3637ed",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Isolated from others.",
+   "example": "Could be alone in a crowded room.",
+   "partOfSpeech": "adjective",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "fuel",
@@ -7289,14 +8107,25 @@ window.catalog=[
  },
  {
   "term": "fresh",
-  "englishMeaning": "Very recently.",
-  "example": "We are fresh out of tomatoes.",
-  "partOfSpeech": "adverb",
-  "synonyms": "newly, freshly, new",
+  "englishMeaning": "Recently produced, prepared or obtained and not stale or spoiled.",
+  "example": "We bought fresh bread this morning.",
+  "partOfSpeech": "adjective",
+  "synonyms": "newly made",
   "id": "c82949a8-4cb3-5e3e-b248-b86b284e2811",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Taze",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Taze"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Very recently.",
+   "example": "We are fresh out of tomatoes.",
+   "partOfSpeech": "adverb",
+   "synonyms": "newly, freshly, new",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "pick",
@@ -7333,14 +8162,21 @@ window.catalog=[
  },
  {
   "term": "platform",
-  "englishMeaning": "A raised horizontal surface.",
-  "example": "The speaker mounted the platform.",
+  "englishMeaning": "A raised surface used for standing, or a system that supports an activity or service.",
+  "example": "Passengers waited on the platform for the train.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "stage, raised surface",
   "id": "88b576e2-2717-5f78-8980-3a58170e54a4",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "A raised horizontal surface.",
+   "example": "The speaker mounted the platform.",
+   "partOfSpeech": "noun",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "load",
@@ -7388,14 +8224,21 @@ window.catalog=[
  },
  {
   "term": "rich",
-  "englishMeaning": "Possessing material wealth.",
-  "example": "Her father is extremely rich.",
+  "englishMeaning": "Having a large amount of money, property or other valuable resources.",
+  "example": "The rich businessman donated money to the hospital.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "wealthy, affluent",
   "id": "a383d963-764d-5c1b-b3f4-0d46bbfa875f",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Possessing material wealth.",
+   "example": "Her father is extremely rich.",
+   "partOfSpeech": "adjective",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "marine",
@@ -7410,14 +8253,21 @@ window.catalog=[
  },
  {
   "term": "affairs",
-  "englishMeaning": "Matters of personal concern.",
-  "example": "Get his affairs in order.",
+  "englishMeaning": "Matters or activities that concern a person, organization or country.",
+  "example": "She manages the financial affairs of the company.",
   "partOfSpeech": "noun",
-  "synonyms": "personal business, personal matters",
+  "synonyms": "matters, business",
   "id": "a7b61c76-1c61-5755-8ba9-c93a30cdc97a",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Matters of personal concern.",
+   "example": "Get his affairs in order.",
+   "partOfSpeech": "noun",
+   "synonyms": "personal business, personal matters"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "touch",
@@ -7465,14 +8315,25 @@ window.catalog=[
  },
  {
   "term": "corner",
-  "englishMeaning": "Gain control over.",
-  "example": "Corner the gold market.",
-  "partOfSpeech": "verb",
+  "englishMeaning": "The point or area where two edges, walls or streets meet.",
+  "example": "The cafe is on the corner of the street.",
+  "partOfSpeech": "noun",
   "synonyms": "",
   "id": "6bf1f82f-d627-5f0e-84e6-5aba8c5df811",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Köşe",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Köşe"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Gain control over.",
+   "example": "Corner the gold market.",
+   "partOfSpeech": "verb",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "quarter",
@@ -7487,25 +8348,43 @@ window.catalog=[
  },
  {
   "term": "leadership",
-  "englishMeaning": "The activity of leading.",
-  "example": "His leadership inspired the team.",
+  "englishMeaning": "The ability or responsibility to guide a group toward a shared goal.",
+  "example": "Her leadership helped the team overcome the crisis.",
   "partOfSpeech": "noun",
-  "synonyms": "leading",
+  "synonyms": "guidance, direction",
   "id": "6bc56bd1-3dd5-5782-8e55-4fd0620cd9e1",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "The activity of leading.",
+   "example": "His leadership inspired the team.",
+   "partOfSpeech": "noun",
+   "synonyms": "leading"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "breakfast",
-  "englishMeaning": "Eat an early morning meal.",
-  "example": "We breakfast at seven.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "The first meal of the day, usually eaten in the morning.",
+  "example": "We had breakfast before leaving for work.",
+  "partOfSpeech": "noun",
+  "synonyms": "morning meal",
   "id": "fbf7e2c1-1e1a-50f7-a101-4787042d51db",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Kahvaltı",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Kahvaltı"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Eat an early morning meal.",
+   "example": "We breakfast at seven.",
+   "partOfSpeech": "verb",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "faith",
@@ -7531,14 +8410,21 @@ window.catalog=[
  },
  {
   "term": "avenue",
-  "englishMeaning": "A line of approach.",
-  "example": "They explored every avenue they could think of.",
+  "englishMeaning": "A wide street, or a possible way of achieving a goal.",
+  "example": "We walked along a tree-lined avenue.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "street, boulevard",
   "id": "e8382dee-42ae-59e0-b340-a61c06552403",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "A line of approach.",
+   "example": "They explored every avenue they could think of.",
+   "partOfSpeech": "noun",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "domestic",
@@ -7586,14 +8472,21 @@ window.catalog=[
  },
  {
   "term": "produce",
-  "englishMeaning": "Bring forth or yield.",
-  "example": "The tree would not produce fruit.",
+  "englishMeaning": "To make, grow or create something, especially as a result of a process.",
+  "example": "The factory produces electric motors.",
   "partOfSpeech": "verb",
-  "synonyms": "bring forth",
+  "synonyms": "manufacture, create",
   "id": "4f297056-d278-5083-bcc9-cfeb19d7832b",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Bring forth or yield.",
+   "example": "The tree would not produce fruit.",
+   "partOfSpeech": "verb",
+   "synonyms": "bring forth"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "truth",
@@ -7608,14 +8501,21 @@ window.catalog=[
  },
  {
   "term": "failure",
-  "englishMeaning": "An act that fails.",
-  "example": "His failure to pass the test.",
+  "englishMeaning": "A lack of success in achieving an intended result or performing a function.",
+  "example": "The failure of the pump stopped production.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "breakdown, lack of success",
   "id": "05e1940f-23c0-5662-b44e-2c9dfaab3c33",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "An act that fails.",
+   "example": "His failure to pass the test.",
+   "partOfSpeech": "noun",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "camp",
@@ -7630,14 +8530,21 @@ window.catalog=[
  },
  {
   "term": "automatically",
-  "englishMeaning": "In a reflex manner.",
-  "example": "He answered automatically.",
+  "englishMeaning": "Without requiring deliberate human action or control.",
+  "example": "The lights turn off automatically at night.",
   "partOfSpeech": "adverb",
-  "synonyms": "",
+  "synonyms": "without intervention",
   "id": "8023d49a-16b2-5149-a319-1da807d807e8",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "In a reflex manner.",
+   "example": "He answered automatically.",
+   "partOfSpeech": "adverb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "native",
@@ -7674,14 +8581,21 @@ window.catalog=[
  },
  {
   "term": "wholesale",
-  "englishMeaning": "Ignoring distinctions.",
-  "example": "Wholesale destruction.",
+  "englishMeaning": "Relating to the sale of goods in large quantities, usually to businesses rather than individual customers.",
+  "example": "The shop buys its supplies at wholesale prices.",
   "partOfSpeech": "adjective",
-  "synonyms": "sweeping",
+  "synonyms": "bulk, trade",
   "id": "cec139e3-a302-5fac-a15f-7af4d0462279",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Ignoring distinctions.",
+   "example": "Wholesale destruction.",
+   "partOfSpeech": "adjective",
+   "synonyms": "sweeping"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "golden",
@@ -7696,14 +8610,21 @@ window.catalog=[
  },
  {
   "term": "funny",
-  "englishMeaning": "Arousing or provoking laughter.",
-  "example": "Funny stories that made everybody laugh.",
+  "englishMeaning": "Causing amusement or laughter.",
+  "example": "He told us a funny story.",
   "partOfSpeech": "adjective",
-  "synonyms": "amusing, comic, comical",
+  "synonyms": "amusing, humorous",
   "id": "54c72569-4f10-5625-adfa-9dc3c16724c7",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Arousing or provoking laughter.",
+   "example": "Funny stories that made everybody laugh.",
+   "partOfSpeech": "adjective",
+   "synonyms": "amusing, comic, comical"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "brother",
@@ -7718,14 +8639,21 @@ window.catalog=[
  },
  {
   "term": "portable",
-  "englishMeaning": "Easily or conveniently transported.",
-  "example": "A portable television set.",
+  "englishMeaning": "Designed to be easily carried or moved from one place to another.",
+  "example": "We bought a portable speaker for the trip.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "mobile, transportable",
   "id": "69ab01f5-a52d-5c08-8922-c204803e1ed0",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Easily or conveniently transported.",
+   "example": "A portable television set.",
+   "partOfSpeech": "adjective",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "electrical",
@@ -7751,14 +8679,21 @@ window.catalog=[
  },
  {
   "term": "delete",
-  "englishMeaning": "Remove or make invisible.",
-  "example": "Please delete my name from your list.",
+  "englishMeaning": "To remove written or digital information from a document or system.",
+  "example": "Delete the duplicate files from the folder.",
   "partOfSpeech": "verb",
-  "synonyms": "cancel",
+  "synonyms": "erase, remove",
   "id": "24c9445e-b9c2-51a9-afe1-b0a8aea7480f",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Remove or make invisible.",
+   "example": "Please delete my name from your list.",
+   "partOfSpeech": "verb",
+   "synonyms": "cancel"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "powerful",
@@ -7828,14 +8763,25 @@ window.catalog=[
  },
  {
   "term": "iron",
-  "englishMeaning": "Extremely robust.",
-  "example": "An iron constitution.",
-  "partOfSpeech": "adjective",
-  "synonyms": "cast-iron",
+  "englishMeaning": "A strong metallic element widely used in construction and manufacturing steel.",
+  "example": "The gate was made of iron.",
+  "partOfSpeech": "noun",
+  "synonyms": "",
   "id": "244f028c-97f0-50a3-9902-6b748eb49331",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Demir",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Demir"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Extremely robust.",
+   "example": "An iron constitution.",
+   "partOfSpeech": "adjective",
+   "synonyms": "cast-iron",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "miscellaneous",
@@ -7861,14 +8807,21 @@ window.catalog=[
  },
  {
   "term": "clearly",
-  "englishMeaning": "Without doubt or question.",
-  "example": "They were clearly lost.",
+  "englishMeaning": "In a way that is easy to understand, see or hear.",
+  "example": "She explained the problem clearly.",
   "partOfSpeech": "adverb",
-  "synonyms": "",
+  "synonyms": "plainly, distinctly",
   "id": "947cd62d-94f2-5679-95de-d56a7ec77966",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Without doubt or question.",
+   "example": "They were clearly lost.",
+   "partOfSpeech": "adverb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "associate",
@@ -7905,14 +8858,21 @@ window.catalog=[
  },
  {
   "term": "exactly",
-  "englishMeaning": "Indicating exactness or preciseness.",
-  "example": "He was doing precisely (or exactly) what she had told him to do.",
+  "englishMeaning": "With complete accuracy or without any difference from what is stated.",
+  "example": "The meeting lasted exactly one hour.",
   "partOfSpeech": "adverb",
-  "synonyms": "precisely, just",
+  "synonyms": "precisely",
   "id": "11ebf63a-ef67-5fbd-a312-50dd5d13f765",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Indicating exactness or preciseness.",
+   "example": "He was doing precisely (or exactly) what she had told him to do.",
+   "partOfSpeech": "adverb",
+   "synonyms": "precisely, just"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "eligible",
@@ -7960,14 +8920,21 @@ window.catalog=[
  },
  {
   "term": "wire",
-  "englishMeaning": "Provide with electrical circuits.",
-  "example": "Wire the addition to the house.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "A thin strand of metal used to carry electricity or fasten things.",
+  "example": "An electrical wire connects the switch to the light.",
+  "partOfSpeech": "noun",
+  "synonyms": "conductor, strand",
   "id": "18526f24-d54d-5b82-a9fb-1361f5d1d929",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Provide with electrical circuits.",
+   "example": "Wire the addition to the house.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "rural",
@@ -7993,14 +8960,25 @@ window.catalog=[
  },
  {
   "term": "acid",
-  "englishMeaning": "Harsh or corrosive in tone.",
-  "example": "A barrage of acid comments.",
-  "partOfSpeech": "adjective",
-  "synonyms": "acerb, acerbic, acrid",
+  "englishMeaning": "A substance that can donate hydrogen ions or react with a base to form a salt.",
+  "example": "Lemon juice contains citric acid.",
+  "partOfSpeech": "noun",
+  "synonyms": "",
   "id": "ca2c3ff6-588f-5021-869c-4355aede0656",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Asit",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Asit"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Harsh or corrosive in tone.",
+   "example": "A barrage of acid comments.",
+   "partOfSpeech": "adjective",
+   "synonyms": "acerb, acerbic, acrid",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "compatible",
@@ -8048,14 +9026,21 @@ window.catalog=[
  },
  {
   "term": "wear",
-  "englishMeaning": "Impairment resulting from long use.",
-  "example": "The tires showed uneven wear.",
-  "partOfSpeech": "noun",
-  "synonyms": "",
+  "englishMeaning": "To have clothing, accessories or equipment on your body.",
+  "example": "Workers must wear protective helmets on site.",
+  "partOfSpeech": "verb",
+  "synonyms": "have on, put on",
   "id": "6fae206a-6ecd-5791-8fee-6eaa2173df51",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Impairment resulting from long use.",
+   "example": "The tires showed uneven wear.",
+   "partOfSpeech": "noun",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "ultimate",
@@ -8103,14 +9088,21 @@ window.catalog=[
  },
  {
   "term": "drink",
-  "englishMeaning": "Take in liquids.",
-  "example": "The patient must drink several liters each day.",
+  "englishMeaning": "To take a liquid into the mouth and swallow it.",
+  "example": "Drink plenty of water during exercise.",
   "partOfSpeech": "verb",
-  "synonyms": "imbibe",
+  "synonyms": "sip, consume",
   "id": "d2b3f8cc-3813-5bd1-b926-8f091e29619e",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Take in liquids.",
+   "example": "The patient must drink several liters each day.",
+   "partOfSpeech": "verb",
+   "synonyms": "imbibe"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "permanent",
@@ -8158,36 +9150,57 @@ window.catalog=[
  },
  {
   "term": "guess",
-  "englishMeaning": "Expect, believe, or suppose.",
-  "example": "I guess she is angry at me for standing her up.",
+  "englishMeaning": "To suggest an answer without having enough information to be certain.",
+  "example": "Can you guess how much it costs?",
   "partOfSpeech": "verb",
-  "synonyms": "think, opine, suppose",
+  "synonyms": "estimate, speculate",
   "id": "4f2780c5-21d4-509d-a355-3280f9d09e95",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Expect, believe, or suppose.",
+   "example": "I guess she is angry at me for standing her up.",
+   "partOfSpeech": "verb",
+   "synonyms": "think, opine, suppose"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "prevention",
-  "englishMeaning": "The act of preventing.",
-  "example": "Money was allocated to study the cause and prevention of influenza.",
+  "englishMeaning": "Action taken to stop a harmful or unwanted event from occurring.",
+  "example": "Regular maintenance is essential for accident prevention.",
   "partOfSpeech": "noun",
-  "synonyms": "bar",
+  "synonyms": "avoidance, precaution",
   "id": "b8b3bfe7-94fd-566e-9b74-5373820a90a6",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "The act of preventing.",
+   "example": "Money was allocated to study the cause and prevention of influenza.",
+   "partOfSpeech": "noun",
+   "synonyms": "bar"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "instant",
-  "englishMeaning": "Occurring with no delay.",
-  "example": "Instant gratification.",
+  "englishMeaning": "Happening immediately, without a noticeable delay.",
+  "example": "The payment system provides instant confirmation.",
   "partOfSpeech": "adjective",
-  "synonyms": "instantaneous",
+  "synonyms": "immediate",
   "id": "33b4b338-41c6-584d-9e13-d1ea8bc34f62",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Occurring with no delay.",
+   "example": "Instant gratification.",
+   "partOfSpeech": "adjective",
+   "synonyms": "instantaneous"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "ahead",
@@ -8235,14 +9248,21 @@ window.catalog=[
  },
  {
   "term": "daughter",
-  "englishMeaning": "A female human offspring.",
-  "example": "Her daughter cared for her in her old age.",
+  "englishMeaning": "A female child in relation to her parent or parents.",
+  "example": "Their daughter started university this year.",
   "partOfSpeech": "noun",
-  "synonyms": "girl",
+  "synonyms": "female child",
   "id": "d011acdd-e203-551d-9f93-4f55f0eeb260",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "A female human offspring.",
+   "example": "Her daughter cared for her in her old age.",
+   "partOfSpeech": "noun",
+   "synonyms": "girl"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "alpha",
@@ -8257,14 +9277,21 @@ window.catalog=[
  },
  {
   "term": "appeal",
-  "englishMeaning": "Earnest or urgent request.",
-  "example": "An appeal for help.",
+  "englishMeaning": "A serious request for help, support or a particular action.",
+  "example": "The charity launched an appeal for donations.",
   "partOfSpeech": "noun",
-  "synonyms": "entreaty, prayer",
+  "synonyms": "plea, request",
   "id": "35f01bfe-7187-58b5-83d8-03c30f508549",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Earnest or urgent request.",
+   "example": "An appeal for help.",
+   "partOfSpeech": "noun",
+   "synonyms": "entreaty, prayer"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "previously",
@@ -8279,25 +9306,43 @@ window.catalog=[
  },
  {
   "term": "dress",
-  "englishMeaning": "Suitable for formal occasions.",
-  "example": "A full-dress uniform.",
-  "partOfSpeech": "adjective",
-  "synonyms": "full-dress",
+  "englishMeaning": "A garment that covers the body and extends down over the legs.",
+  "example": "She wore a blue dress to the party.",
+  "partOfSpeech": "noun",
+  "synonyms": "gown",
   "id": "af030041-a17a-5fa1-b3df-e0fa261f17e6",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "everyday"
+  "turkishMeaning": "Elbise",
+  "collection": "everyday",
+  "termTranslations": {
+   "tr": "Elbise"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Suitable for formal occasions.",
+   "example": "A full-dress uniform.",
+   "partOfSpeech": "adjective",
+   "synonyms": "full-dress",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "nearby",
-  "englishMeaning": "Close at hand.",
-  "example": "Concentrated his study on the nearby planet Venus.",
-  "partOfSpeech": "adjective",
-  "synonyms": "",
+  "englishMeaning": "At or within a short distance of a particular place.",
+  "example": "There is a pharmacy nearby.",
+  "partOfSpeech": "adverb",
+  "synonyms": "close by",
   "id": "5480c537-dc15-5831-9708-1def7a4389d5",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Close at hand.",
+   "example": "Concentrated his study on the nearby planet Venus.",
+   "partOfSpeech": "adjective",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "hide",
@@ -8312,14 +9357,21 @@ window.catalog=[
  },
  {
   "term": "provision",
-  "englishMeaning": "A stipulated condition.",
-  "example": "He accepted subject to one provision.",
+  "englishMeaning": "The act of supplying something needed, or a condition included in an agreement.",
+  "example": "The provision of clean water is essential.",
   "partOfSpeech": "noun",
-  "synonyms": "proviso",
+  "synonyms": "supply, delivery",
   "id": "2dbba533-eb82-5576-bd12-25c4835414fb",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "A stipulated condition.",
+   "example": "He accepted subject to one provision.",
+   "partOfSpeech": "noun",
+   "synonyms": "proviso"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "outdoors",
@@ -8334,58 +9386,97 @@ window.catalog=[
  },
  {
   "term": "clothes",
-  "englishMeaning": "Clothing in general.",
-  "example": "He always bought his clothes at the same store.",
+  "englishMeaning": "Items worn on the body, such as shirts, trousers and coats.",
+  "example": "Pack warm clothes for the winter trip.",
   "partOfSpeech": "noun",
-  "synonyms": "apparel, wearing apparel, dress",
+  "synonyms": "clothing, garments",
   "id": "8d65cc41-b235-5b0e-bb8b-58f3d4d4b7b9",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Clothing in general.",
+   "example": "He always bought his clothes at the same store.",
+   "partOfSpeech": "noun",
+   "synonyms": "apparel, wearing apparel, dress"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "layer",
-  "englishMeaning": "Make or form a layer.",
-  "example": "Layer the different colored sands.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "A thickness of material that covers a surface or lies between other materials.",
+  "example": "Apply a thin layer of paint to the wall.",
+  "partOfSpeech": "noun",
+  "synonyms": "coating, sheet",
   "id": "db749254-8b45-5865-8ca2-d219353cad7f",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "Make or form a layer.",
+   "example": "Layer the different colored sands.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "removal",
-  "englishMeaning": "The act of removing.",
-  "example": "He had surgery for the removal of a malignancy.",
+  "englishMeaning": "The act or process of taking something away from a place or position.",
+  "example": "The removal of damaged equipment took two hours.",
   "partOfSpeech": "noun",
-  "synonyms": "remotion",
+  "synonyms": "elimination, extraction",
   "id": "4f224cd4-4613-56ac-ab2a-b7f551e97075",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "everyday"
+  "collection": "everyday",
+  "qualityPrevious": {
+   "englishMeaning": "The act of removing.",
+   "example": "He had surgery for the removal of a malignancy.",
+   "partOfSpeech": "noun",
+   "synonyms": "remotion"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "policy",
-  "englishMeaning": "A plan of action adopted by an individual or social group.",
-  "example": "It was a policy of retribution.",
+  "englishMeaning": "A set of principles that guides decisions and actions.",
+  "example": "The company introduced a new privacy policy.",
   "partOfSpeech": "noun",
   "synonyms": "",
   "id": "3f099378-f2a6-53a4-b706-fae6fa2634b3",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir kurumun kararlarına ve uygulamalarına yön veren belirlenmiş ilkeler.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Politika, ilke",
+   "definition": "Bir kurumun kararlarına ve uygulamalarına yön veren belirlenmiş ilkeler.",
+   "previousEnglish": "A plan of action adopted by an individual or social group.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Politika, ilke"
+  }
  },
  {
   "term": "state",
-  "englishMeaning": "Express in words.",
-  "example": "State your opinion.",
-  "partOfSpeech": "verb",
+  "englishMeaning": "The condition of someone or something at a particular time.",
+  "example": "The equipment is in good working state.",
+  "partOfSpeech": "noun",
   "synonyms": "say, tell",
   "id": "9339e792-75a1-5372-97ec-deabf089d3ed",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir kişinin veya şeyin belirli bir andaki hâli.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Durum",
+   "definition": "Bir kişinin veya şeyin belirli bir andaki hâli.",
+   "previousEnglish": "Express in words.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Durum"
+  }
  },
  {
   "term": "international",
@@ -8433,14 +9524,23 @@ window.catalog=[
  },
  {
   "term": "subject",
-  "englishMeaning": "The subject matter of a conversation or discussion.",
-  "example": "He didn't want to discuss that subject.",
+  "englishMeaning": "A topic that is discussed, studied or investigated.",
+  "example": "Climate change is the subject of the report.",
   "partOfSpeech": "noun",
   "synonyms": "topic, theme",
   "id": "9015e84c-837a-56c9-a9d8-b8fa9a44b7f3",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Üzerinde konuşulan, araştırılan veya öğrenilen mesele.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Konu",
+   "definition": "Üzerinde konuşulan, araştırılan veya öğrenilen mesele.",
+   "previousEnglish": "The subject matter of a conversation or discussion.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Konu"
+  }
  },
  {
   "term": "network",
@@ -8488,14 +9588,23 @@ window.catalog=[
  },
  {
   "term": "rate",
-  "englishMeaning": "A magnitude or frequency relative to a time unit.",
-  "example": "The rate of change was faster than expected.",
+  "englishMeaning": "A measure of how much something occurs or changes relative to another quantity.",
+  "example": "The growth rate increased last year.",
   "partOfSpeech": "noun",
   "synonyms": "",
   "id": "ef84cc25-77cd-52dc-b5ca-fd7538a09131",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir miktarın başka bir miktara veya zamana göre değişimini gösteren ölçü.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Oran, hız",
+   "definition": "Bir miktarın başka bir miktara veya zamana göre değişimini gösteren ölçü.",
+   "previousEnglish": "A magnitude or frequency relative to a time unit.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Oran, hız"
+  }
  },
  {
   "term": "level",
@@ -8521,25 +9630,43 @@ window.catalog=[
  },
  {
   "term": "source",
-  "englishMeaning": "The place where something begins, where it springs into being.",
-  "example": "Pittsburgh is the source of the Ohio River.",
+  "englishMeaning": "The origin from which something is obtained.",
+  "example": "The article cites a reliable source.",
   "partOfSpeech": "noun",
   "synonyms": "beginning, origin, root",
   "id": "cc9db597-46a2-5431-b2d7-82caa68a01ad",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir bilginin, maddenin veya enerjinin elde edildiği yer ya da köken.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Kaynak",
+   "definition": "Bir bilginin, maddenin veya enerjinin elde edildiği yer ya da köken.",
+   "previousEnglish": "The place where something begins, where it springs into being.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Kaynak"
+  }
  },
  {
   "term": "process",
-  "englishMeaning": "A particular course of action intended to achieve a result.",
-  "example": "It was a process of trial and error.",
+  "englishMeaning": "A series of actions or changes leading to a result.",
+  "example": "The approval process takes two weeks.",
   "partOfSpeech": "noun",
   "synonyms": "procedure",
   "id": "5a7dce0c-6cda-513e-bd26-4f8daf622c19",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Belirli bir sonuca ulaşmak için gerçekleşen birbirini izleyen aşamalar.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Süreç",
+   "definition": "Belirli bir sonuca ulaşmak için gerçekleşen birbirini izleyen aşamalar.",
+   "previousEnglish": "A particular course of action intended to achieve a result.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Süreç"
+  }
  },
  {
   "term": "science",
@@ -8576,14 +9703,23 @@ window.catalog=[
  },
  {
   "term": "model",
-  "englishMeaning": "A hypothetical description of a complex entity or process.",
-  "example": "The computer program was based on a model of the circulatory and respiratory systems.",
+  "englishMeaning": "A simplified representation used to understand or predict a system.",
+  "example": "The model predicts future demand.",
   "partOfSpeech": "noun",
   "synonyms": "theoretical account, framework",
   "id": "1128fc7f-c5f0-5303-a0d4-03fc0343153a",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir sistemin veya olayın anlaşılması için oluşturulan basitleştirilmiş temsil.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Model",
+   "definition": "Bir sistemin veya olayın anlaşılması için oluşturulan basitleştirilmiş temsil.",
+   "previousEnglish": "A hypothetical description of a complex entity or process.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Model"
+  }
  },
  {
   "term": "industry",
@@ -8620,25 +9756,41 @@ window.catalog=[
  },
  {
   "term": "field",
-  "englishMeaning": "A piece of land cleared of trees and usually enclosed.",
-  "example": "He planted a field of wheat.",
+  "englishMeaning": "A particular area of study or professional activity.",
+  "example": "She works in the field of engineering.",
   "partOfSpeech": "noun",
   "synonyms": "",
   "id": "cb605e61-59a3-54e6-adb3-fbf5cdeb707a",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Belirli bir çalışma, araştırma veya uzmanlık konusu.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Alan",
+   "definition": "Belirli bir çalışma, araştırma veya uzmanlık konusu.",
+   "previousEnglish": "A piece of land cleared of trees and usually enclosed.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Alan"
+  }
  },
  {
   "term": "additional",
-  "englishMeaning": "Further or added.",
-  "example": "Called for additional troops.",
+  "englishMeaning": "Included or provided in addition to what is already present or planned.",
+  "example": "We need additional time to finish the project.",
   "partOfSpeech": "adjective",
-  "synonyms": "extra",
+  "synonyms": "extra, supplementary",
   "id": "a4ff9afb-3fd9-5bc2-b1d5-f0751d1f2a47",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Further or added.",
+   "example": "Called for additional troops.",
+   "partOfSpeech": "adjective",
+   "synonyms": "extra"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "status",
@@ -8774,14 +9926,21 @@ window.catalog=[
  },
  {
   "term": "period",
-  "englishMeaning": "An amount of time.",
-  "example": "Hastened the period of time of his recovery.",
+  "englishMeaning": "A length of time during which something happens or a condition exists.",
+  "example": "The study covered a period of five years.",
   "partOfSpeech": "noun",
-  "synonyms": "time period, period of time",
+  "synonyms": "interval, duration",
   "id": "69d4bd3f-4273-580b-a7eb-6e0d43cce289",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "An amount of time.",
+   "example": "Hastened the period of time of his recovery.",
+   "partOfSpeech": "noun",
+   "synonyms": "time period, period of time"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "average",
@@ -8796,14 +9955,21 @@ window.catalog=[
  },
  {
   "term": "direct",
-  "englishMeaning": "Without deviation.",
-  "example": "Went direct to the office.",
-  "partOfSpeech": "adverb",
-  "synonyms": "directly, straight",
+  "englishMeaning": "Going straight to a destination or goal without intermediate steps.",
+  "example": "We took a direct flight to London.",
+  "partOfSpeech": "adjective",
+  "synonyms": "straight, uninterrupted",
   "id": "b502c7d7-c9f9-53f0-9940-321035e81d2d",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Without deviation.",
+   "example": "Went direct to the office.",
+   "partOfSpeech": "adverb",
+   "synonyms": "directly, straight"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "environment",
@@ -8851,25 +10017,41 @@ window.catalog=[
  },
  {
   "term": "amount",
-  "englishMeaning": "A quantity of money.",
-  "example": "The amount he had in cash was insufficient.",
+  "englishMeaning": "A quantity of something, especially something measured rather than counted.",
+  "example": "Add a small amount of salt to the soup.",
   "partOfSpeech": "noun",
-  "synonyms": "sum, sum of money, amount of money",
+  "synonyms": "quantity",
   "id": "a048b0c7-8e17-58a3-a82d-5e24d8d9e8a2",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "A quantity of money.",
+   "example": "The amount he had in cash was insufficient.",
+   "partOfSpeech": "noun",
+   "synonyms": "sum, sum of money, amount of money"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "risk",
-  "englishMeaning": "Expose to a chance of loss or damage.",
-  "example": "Why risk your life?",
-  "partOfSpeech": "verb",
+  "englishMeaning": "The possibility that something harmful or unwanted may happen.",
+  "example": "Regular maintenance reduces the risk of failure.",
+  "partOfSpeech": "noun",
   "synonyms": "put on the line, lay on the line",
   "id": "7a001ff0-d108-5d9f-ad06-f184fce6a802",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "İstenmeyen bir olayın gerçekleşme veya zarara yol açma olasılığı.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Risk",
+   "definition": "İstenmeyen bir olayın gerçekleşme veya zarara yol açma olasılığı.",
+   "previousEnglish": "Expose to a chance of loss or damage.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Risk"
+  }
  },
  {
   "term": "production",
@@ -8950,14 +10132,25 @@ window.catalog=[
  },
  {
   "term": "summary",
-  "englishMeaning": "Performed speedily and without formality.",
-  "example": "A summary execution.",
-  "partOfSpeech": "adjective",
-  "synonyms": "drumhead",
+  "englishMeaning": "A short account that presents the main points of a longer text or discussion.",
+  "example": "Write a summary of the article.",
+  "partOfSpeech": "noun",
+  "synonyms": "overview, synopsis",
   "id": "f84563e9-e7ef-55fe-88f0-a815fad3d6ee",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Özet",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Özet"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Performed speedily and without formality.",
+   "example": "A summary execution.",
+   "partOfSpeech": "adjective",
+   "synonyms": "drumhead",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "agency",
@@ -8972,14 +10165,21 @@ window.catalog=[
  },
  {
   "term": "activity",
-  "englishMeaning": "Any specific behavior.",
-  "example": "They avoided all recreational activity.",
+  "englishMeaning": "An action or task that someone carries out, often for a particular purpose.",
+  "example": "Swimming is a popular outdoor activity.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "pursuit, action",
   "id": "f58c7ac9-f0c7-5fcd-a7f2-0ebb40a607f8",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Any specific behavior.",
+   "example": "They avoided all recreational activity.",
+   "partOfSpeech": "noun",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "force",
@@ -9082,25 +10282,43 @@ window.catalog=[
  },
  {
   "term": "sample",
-  "englishMeaning": "Take a sample of.",
-  "example": "Sample the regional dishes.",
-  "partOfSpeech": "verb",
-  "synonyms": "try, try out, taste",
+  "englishMeaning": "A small part or selection used to represent or examine a larger group or material.",
+  "example": "The researchers collected a water sample.",
+  "partOfSpeech": "noun",
+  "synonyms": "specimen",
   "id": "c9eaa6db-0645-51dd-90e7-cf376260205b",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Örnek, numune",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Örnek, numune"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Take a sample of.",
+   "example": "Sample the regional dishes.",
+   "partOfSpeech": "verb",
+   "synonyms": "try, try out, taste",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "structure",
-  "englishMeaning": "Give a structure to.",
-  "example": "I need to structure my days.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "The arrangement of parts that form a whole, such as a building, organization or system.",
+  "example": "The report explains the structure of the organization.",
+  "partOfSpeech": "noun",
+  "synonyms": "framework, arrangement",
   "id": "2677e45a-b489-5038-a1ff-69f239d02d40",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Give a structure to.",
+   "example": "I need to structure my days.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "degree",
@@ -9137,14 +10355,25 @@ window.catalog=[
  },
  {
   "term": "potential",
-  "englishMeaning": "Existing in possibility.",
-  "example": "A potential problem.",
-  "partOfSpeech": "adjective",
-  "synonyms": "possible",
+  "englishMeaning": "The capacity to develop, improve or achieve something in the future.",
+  "example": "The new technology has great potential.",
+  "partOfSpeech": "noun",
+  "synonyms": "capacity, possibility",
   "id": "583402b4-07b3-5a33-af22-81460cadde88",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Potansiyel",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Potansiyel"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Existing in possibility.",
+   "example": "A potential problem.",
+   "partOfSpeech": "adjective",
+   "synonyms": "possible",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "foundation",
@@ -9203,14 +10432,21 @@ window.catalog=[
  },
  {
   "term": "distance",
-  "englishMeaning": "Keep at a distance.",
-  "example": "We have to distance ourselves from these events in order to continue living.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "The amount of space between two places, points or objects.",
+  "example": "The distance between the stations is five kilometres.",
+  "partOfSpeech": "noun",
+  "synonyms": "space, separation",
   "id": "a4778bd0-9e5d-5ed8-be81-04a5a8f4592e",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Keep at a distance.",
+   "example": "We have to distance ourselves from these events in order to continue living.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "operation",
@@ -9313,14 +10549,21 @@ window.catalog=[
  },
  {
   "term": "defined",
-  "englishMeaning": "Clearly characterized or delimited.",
-  "example": "Lost in a maze of words both defined and undefined.",
+  "englishMeaning": "Clearly described or limited in meaning, scope or boundaries.",
+  "example": "Each team member has a defined role.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "specified, established",
   "id": "28e628f8-4faa-537c-a388-49e9c74ed2aa",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Clearly characterized or delimited.",
+   "example": "Lost in a maze of words both defined and undefined.",
+   "partOfSpeech": "adjective",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "external",
@@ -9335,14 +10578,21 @@ window.catalog=[
  },
  {
   "term": "surface",
-  "englishMeaning": "On the surface.",
-  "example": "Surface materials of the moon.",
-  "partOfSpeech": "adjective",
-  "synonyms": "",
+  "englishMeaning": "The outer or upper layer of an object or material.",
+  "example": "Wipe the surface of the table with a cloth.",
+  "partOfSpeech": "noun",
+  "synonyms": "exterior, top",
   "id": "3f14fa1e-78f3-5c66-929b-ecf921811e5e",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "On the surface.",
+   "example": "Surface materials of the moon.",
+   "partOfSpeech": "adjective",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "traditional",
@@ -9456,25 +10706,47 @@ window.catalog=[
  },
  {
   "term": "phase",
-  "englishMeaning": "Arrange in phases or stages.",
-  "example": "Phase a withdrawal.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "A distinct stage in a process, project or period of development.",
+  "example": "The project entered its final phase.",
+  "partOfSpeech": "noun",
+  "synonyms": "stage, period",
   "id": "e8960193-0260-5263-ae93-2d484ce21f47",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Aşama",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Aşama"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Arrange in phases or stages.",
+   "example": "Phase a withdrawal.",
+   "partOfSpeech": "verb",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "component",
-  "englishMeaning": "An abstract part of something.",
-  "example": "Jealousy was a component of his character.",
+  "englishMeaning": "An individual part that contributes to the operation or structure of a larger system.",
+  "example": "The sensor is an essential component of the device.",
   "partOfSpeech": "noun",
-  "synonyms": "constituent, element, factor",
+  "synonyms": "element, part",
   "id": "f50e9481-f86e-52a2-baf1-1642f3110fa4",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bileşen",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Bileşen"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "An abstract part of something.",
+   "example": "Jealousy was a component of his character.",
+   "partOfSpeech": "noun",
+   "synonyms": "constituent, element, factor",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "argument",
@@ -9500,14 +10772,21 @@ window.catalog=[
  },
  {
   "term": "joint",
-  "englishMeaning": "United or combined.",
-  "example": "A joint session of Congress.",
+  "englishMeaning": "Shared or carried out together by two or more people or organizations.",
+  "example": "The universities launched a joint research project.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "shared, collaborative",
   "id": "f32c0a4c-f475-5512-8d95-1b22ae6cb83c",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "United or combined.",
+   "example": "A joint session of Congress.",
+   "partOfSpeech": "adjective",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "universal",
@@ -9522,14 +10801,21 @@ window.catalog=[
  },
  {
   "term": "recovery",
-  "englishMeaning": "Return to an original state.",
-  "example": "The recovery of the forest after the fire was surprisingly rapid.",
+  "englishMeaning": "The process of returning to a normal or healthy condition after a difficulty, illness or loss.",
+  "example": "The patient made a steady recovery after surgery.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "improvement, restoration",
   "id": "24913352-2194-5a85-bee5-788f930dd9c6",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Return to an original state.",
+   "example": "The recovery of the forest after the fire was surprisingly rapid.",
+   "partOfSpeech": "noun",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "procedure",
@@ -9544,14 +10830,21 @@ window.catalog=[
  },
  {
   "term": "comparison",
-  "englishMeaning": "The act of examining resemblances.",
-  "example": "They made a comparison of noise levels.",
+  "englishMeaning": "The examination of two or more things to identify their similarities and differences.",
+  "example": "The report includes a comparison of the two methods.",
   "partOfSpeech": "noun",
-  "synonyms": "comparing",
+  "synonyms": "contrast, evaluation",
   "id": "e6af9092-203b-5f24-9ff0-94dd02f1967f",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "The act of examining resemblances.",
+   "example": "They made a comparison of noise levels.",
+   "partOfSpeech": "noun",
+   "synonyms": "comparing"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "sequence",
@@ -9577,14 +10870,25 @@ window.catalog=[
  },
  {
   "term": "chart",
-  "englishMeaning": "Make a chart of.",
-  "example": "Chart the territory.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "A visual representation of information, quantities or relationships.",
+  "example": "The chart shows changes in temperature over time.",
+  "partOfSpeech": "noun",
+  "synonyms": "diagram, graph",
   "id": "5797f682-1164-5f28-b67b-93961cf5e87d",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Grafik, çizelge",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Grafik, çizelge"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Make a chart of.",
+   "example": "Chart the territory.",
+   "partOfSpeech": "verb",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "equal",
@@ -9610,25 +10914,43 @@ window.catalog=[
  },
  {
   "term": "pattern",
-  "englishMeaning": "A perceptual structure.",
-  "example": "A visual pattern must include not only objects but the spaces between them.",
+  "englishMeaning": "A repeated arrangement of shapes, events or behaviours.",
+  "example": "The data reveals a clear pattern of seasonal demand.",
   "partOfSpeech": "noun",
-  "synonyms": "form, shape",
+  "synonyms": "design, arrangement",
   "id": "912ddca9-b0c2-5a13-8bc8-d65874f5af46",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "A perceptual structure.",
+   "example": "A visual pattern must include not only objects but the spaces between them.",
+   "partOfSpeech": "noun",
+   "synonyms": "form, shape"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "signal",
-  "englishMeaning": "Notably out of the ordinary.",
-  "example": "The year saw one signal triumph for the Labour party.",
-  "partOfSpeech": "adjective",
-  "synonyms": "",
+  "englishMeaning": "A sound, movement or electronic transmission that conveys information.",
+  "example": "The device sends a signal to the receiver.",
+  "partOfSpeech": "noun",
+  "synonyms": "indication",
   "id": "a81ef914-e930-5fbf-a6d1-1fb2258bd84c",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Sinyal, işaret",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Sinyal, işaret"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Notably out of the ordinary.",
+   "example": "The year saw one signal triumph for the Labour party.",
+   "partOfSpeech": "adjective",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "priority",
@@ -9676,14 +10998,25 @@ window.catalog=[
  },
  {
   "term": "negative",
-  "englishMeaning": "A reply of denial.",
-  "example": "He answered in the negative.",
-  "partOfSpeech": "noun",
-  "synonyms": "",
+  "englishMeaning": "Expressing rejection, opposition or an unfavorable result.",
+  "example": "The experiment produced a negative result.",
+  "partOfSpeech": "adjective",
+  "synonyms": "unfavorable",
   "id": "bd8ecbdd-9c63-5081-b542-01ecb8546fee",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Olumsuz",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Olumsuz"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "A reply of denial.",
+   "example": "He answered in the negative.",
+   "partOfSpeech": "noun",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "frequency",
@@ -9720,14 +11053,23 @@ window.catalog=[
  },
  {
   "term": "accuracy",
-  "englishMeaning": "The quality of being near to the true value.",
-  "example": "He was beginning to doubt the accuracy of his compass.",
+  "englishMeaning": "How closely a measurement or result matches the true value.",
+  "example": "The experiment improved measurement accuracy.",
   "partOfSpeech": "noun",
   "synonyms": "truth",
   "id": "998e9c77-40c0-5934-88b4-8c3b5fb31064",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir ölçümün veya sonucun gerçek ya da kabul edilen değere yakınlığı.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Doğruluk",
+   "definition": "Bir ölçümün veya sonucun gerçek ya da kabul edilen değere yakınlığı.",
+   "previousEnglish": "The quality of being near to the true value.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Doğruluk"
+  }
  },
  {
   "term": "practical",
@@ -9742,25 +11084,39 @@ window.catalog=[
  },
  {
   "term": "principal",
-  "englishMeaning": "Most important element.",
-  "example": "The principal rivers of America.",
+  "englishMeaning": "Most important or influential among several things.",
+  "example": "Cost was the principal reason for the decision.",
   "partOfSpeech": "adjective",
-  "synonyms": "chief, main, primary",
+  "synonyms": "main, primary",
   "id": "4d61e27c-1158-525c-82f3-42f2cd88c306",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Most important element.",
+   "example": "The principal rivers of America.",
+   "partOfSpeech": "adjective",
+   "synonyms": "chief, main, primary"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "contemporary",
-  "englishMeaning": "Characteristic of the present.",
-  "example": "Contemporary trends in design.",
+  "englishMeaning": "Belonging to the present time or the same period as something else.",
+  "example": "The museum displays contemporary art.",
   "partOfSpeech": "adjective",
-  "synonyms": "modern-day",
+  "synonyms": "modern, current",
   "id": "1dbe3f23-ce31-5eec-8cf1-164251a4d587",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Characteristic of the present.",
+   "example": "Contemporary trends in design.",
+   "partOfSpeech": "adjective",
+   "synonyms": "modern-day"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "influence",
@@ -9797,69 +11153,115 @@ window.catalog=[
  },
  {
   "term": "instance",
-  "englishMeaning": "An occurrence of something.",
-  "example": "Another instance occurred yesterday.",
+  "englishMeaning": "A particular example or occurrence of something.",
+  "example": "This is an instance of successful cooperation.",
   "partOfSpeech": "noun",
-  "synonyms": "case, example",
+  "synonyms": "example, occurrence",
   "id": "5902b093-9983-553e-a8d4-2f677c9f8f41",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "An occurrence of something.",
+   "example": "Another instance occurred yesterday.",
+   "partOfSpeech": "noun",
+   "synonyms": "case, example"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "competitive",
-  "englishMeaning": "Involving competition or competitiveness.",
-  "example": "To improve one's competitive position.",
+  "englishMeaning": "Able to compete successfully or involving a contest between rivals.",
+  "example": "The company offers competitive prices.",
   "partOfSpeech": "adjective",
-  "synonyms": "competitory",
+  "synonyms": "rivalrous",
   "id": "3a7fcbff-3f98-5aa0-93d1-6fe4c2026e4d",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Involving competition or competitiveness.",
+   "example": "To improve one's competitive position.",
+   "partOfSpeech": "adjective",
+   "synonyms": "competitory"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "climate",
-  "englishMeaning": "The weather in some location averaged over some long period of time.",
-  "example": "The dank climate of southern Wales.",
+  "englishMeaning": "The typical weather conditions of a region over a long period of time.",
+  "example": "The Mediterranean region has a warm, dry climate in summer.",
   "partOfSpeech": "noun",
   "synonyms": "clime",
   "id": "c6a76e2d-b8dd-5a06-8b0b-113fb0e9c4e5",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir bölgede uzun yıllar boyunca gözlemlenen genel hava koşulları.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "İklim",
+   "definition": "Bir bölgede uzun yıllar boyunca gözlemlenen genel hava koşulları.",
+   "previousEnglish": "The weather in some location averaged over some long period of time.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "İklim"
+  }
  },
  {
   "term": "extent",
-  "englishMeaning": "The point or degree to which something extends.",
-  "example": "The extent of the damage.",
+  "englishMeaning": "The degree or size to which something exists or occurs.",
+  "example": "The report describes the extent of the damage.",
   "partOfSpeech": "noun",
   "synonyms": "",
   "id": "81648c52-bfeb-5698-9aef-a69201f89c0f",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir olayın veya özelliğin ne kadar geniş ya da büyük olduğunu gösteren ölçü.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Boyut, derece",
+   "definition": "Bir olayın veya özelliğin ne kadar geniş ya da büyük olduğunu gösteren ölçü.",
+   "previousEnglish": "The point or degree to which something extends.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Boyut, derece"
+  }
  },
  {
   "term": "export",
-  "englishMeaning": "Sell or transfer abroad.",
-  "example": "We export less than we import and have a negative trade balance.",
+  "englishMeaning": "To sell or send goods or services to another country.",
+  "example": "The company exports machinery to Europe.",
   "partOfSpeech": "verb",
-  "synonyms": "",
+  "synonyms": "sell abroad",
   "id": "5b40d559-a524-55a0-8692-196e20f5f3b5",
-  "source": "WordNet 3.0",
+  "source": "Lexirill",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Sell or transfer abroad.",
+   "example": "We export less than we import and have a negative trade balance.",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "conflict",
-  "englishMeaning": "Be in conflict.",
-  "example": "The two proposals conflict!",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "A serious disagreement or struggle between people, groups or competing ideas.",
+  "example": "The two teams resolved their conflict through discussion.",
+  "partOfSpeech": "noun",
+  "synonyms": "dispute, disagreement",
   "id": "c2360f68-faba-5d61-90f9-eb111f95e646",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Be in conflict.",
+   "example": "The two proposals conflict!",
+   "partOfSpeech": "verb",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "concern",
@@ -9896,25 +11298,45 @@ window.catalog=[
  },
  {
   "term": "fiscal",
-  "englishMeaning": "Involving financial matters.",
-  "example": "Fiscal responsibility.",
+  "englishMeaning": "Relating to government revenue, taxation, spending or public finances.",
+  "example": "The government introduced a new fiscal policy.",
   "partOfSpeech": "adjective",
-  "synonyms": "financial",
+  "synonyms": "budgetary",
   "id": "712789a1-6596-55ca-90a6-b5d70cff5bc0",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Mali",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Mali"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Involving financial matters.",
+   "example": "Fiscal responsibility.",
+   "partOfSpeech": "adjective",
+   "synonyms": "financial",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "scope",
-  "englishMeaning": "An area in which something acts or operates or has power or control:.",
-  "example": "Within the scope of an investigation.",
+  "englishMeaning": "The range of topics or activities covered by something.",
+  "example": "The study is limited in scope.",
   "partOfSpeech": "noun",
   "synonyms": "range, reach, orbit",
   "id": "afc37773-ed71-5154-87a0-a42a3e6a44d3",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir çalışmanın veya faaliyetin içerdiği konuların ve sınırların bütünü.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Kapsam",
+   "definition": "Bir çalışmanın veya faaliyetin içerdiği konuların ve sınırların bütünü.",
+   "previousEnglish": "An area in which something acts or operates or has power or control:.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Kapsam"
+  }
  },
  {
   "term": "efficient",
@@ -9929,47 +11351,87 @@ window.catalog=[
  },
  {
   "term": "commitment",
-  "englishMeaning": "The trait of sincere and steadfast fixity of purpose.",
-  "example": "A man of energy and commitment.",
+  "englishMeaning": "A promise or firm dedication to a responsibility or goal.",
+  "example": "The project requires long-term commitment.",
   "partOfSpeech": "noun",
   "synonyms": "committedness",
   "id": "742678e8-3618-57e6-8f12-ced2f0c76579",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir sorumluluğu yerine getirme veya bir hedefe bağlı kalma kararlılığı.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Bağlılık, taahhüt",
+   "definition": "Bir sorumluluğu yerine getirme veya bir hedefe bağlı kalma kararlılığı.",
+   "previousEnglish": "The trait of sincere and steadfast fixity of purpose.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Bağlılık, taahhüt"
+  }
  },
  {
   "term": "constant",
-  "englishMeaning": "Unvarying in nature.",
-  "example": "Maintained a constant temperature.",
+  "englishMeaning": "Remaining unchanged in value, level or condition over a period of time.",
+  "example": "The temperature remained constant throughout the experiment.",
   "partOfSpeech": "adjective",
-  "synonyms": "changeless, invariant, unvarying",
+  "synonyms": "stable, fixed",
   "id": "cf5fe630-7c87-5f05-96ac-d495c14d22a9",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Sabit",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Sabit"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Unvarying in nature.",
+   "example": "Maintained a constant temperature.",
+   "partOfSpeech": "adjective",
+   "synonyms": "changeless, invariant, unvarying",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "recognition",
-  "englishMeaning": "The state or quality of being recognized or acknowledged.",
-  "example": "The partners were delighted with the recognition of their work.",
+  "englishMeaning": "The act of identifying something or acknowledging its value.",
+  "example": "Her work received international recognition.",
   "partOfSpeech": "noun",
   "synonyms": "acknowledgment, acknowledgement",
   "id": "07d7a13a-76d5-55cf-a1b2-f83c7c17e2b3",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir şeyi tanıma veya bir başarının değerini kabul etme eylemi.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Tanıma, takdir",
+   "definition": "Bir şeyi tanıma veya bir başarının değerini kabul etme eylemi.",
+   "previousEnglish": "The state or quality of being recognized or acknowledged.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Tanıma, takdir"
+  }
  },
  {
   "term": "inspection",
-  "englishMeaning": "A formal or official examination.",
-  "example": "We had to wait for the inspection before we could use the elevator.",
+  "englishMeaning": "A careful examination of something to check its condition, quality or compliance with requirements.",
+  "example": "The equipment passed its safety inspection.",
   "partOfSpeech": "noun",
-  "synonyms": "review",
+  "synonyms": "examination, assessment",
   "id": "bd9c938e-ff93-5433-bebd-136ece8e6973",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Denetim",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Denetim"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "A formal or official examination.",
+   "example": "We had to wait for the inspection before we could use the elevator.",
+   "partOfSpeech": "noun",
+   "synonyms": "review",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "continuous",
@@ -9984,14 +11446,25 @@ window.catalog=[
  },
  {
   "term": "initiative",
-  "englishMeaning": "Serving to set in motion.",
-  "example": "The initiative phase in the negotiations.",
-  "partOfSpeech": "adjective",
-  "synonyms": "inaugural, initiatory, first",
+  "englishMeaning": "A new action or plan intended to solve a problem or improve a situation.",
+  "example": "The university launched an initiative to support students.",
+  "partOfSpeech": "noun",
+  "synonyms": "program, undertaking",
   "id": "3951f2f9-542e-56c4-a82d-188e54ed2e56",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Girişim",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Girişim"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Serving to set in motion.",
+   "example": "The initiative phase in the negotiations.",
+   "partOfSpeech": "adjective",
+   "synonyms": "inaugural, initiatory, first",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "extensive",
@@ -10039,25 +11512,43 @@ window.catalog=[
  },
  {
   "term": "resistance",
-  "englishMeaning": "The action of opposing something that you disapprove or disagree with.",
-  "example": "He encountered a general feeling of resistance from many citizens.",
+  "englishMeaning": "The ability or action of opposing a force or change.",
+  "example": "The material has high resistance to heat.",
   "partOfSpeech": "noun",
   "synonyms": "opposition",
   "id": "358b77ef-8bb5-50f5-83a9-6d2763862e1d",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir kuvvete, değişime veya etkiye karşı koyma özelliği.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Direnç",
+   "definition": "Bir kuvvete, değişime veya etkiye karşı koyma özelliği.",
+   "previousEnglish": "The action of opposing something that you disapprove or disagree with.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Direnç"
+  }
  },
  {
   "term": "transition",
-  "englishMeaning": "Cause to convert or undergo a transition.",
-  "example": "The company had to transition the old practices to modern technology.",
-  "partOfSpeech": "verb",
+  "englishMeaning": "The process of changing from one state or stage to another.",
+  "example": "The transition to renewable energy takes time.",
+  "partOfSpeech": "noun",
   "synonyms": "",
   "id": "f59b0c3f-3e3c-5dce-a6f5-072659ee4a10",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir durumdan, aşamadan veya sistemden başka birine geçme süreci.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Geçiş",
+   "definition": "Bir durumdan, aşamadan veya sistemden başka birine geçme süreci.",
+   "previousEnglish": "Cause to convert or undergo a transition.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Geçiş"
+  }
  },
  {
   "term": "numerous",
@@ -10105,25 +11596,41 @@ window.catalog=[
  },
  {
   "term": "cooperation",
-  "englishMeaning": "Joint operation or action.",
-  "example": "Their cooperation with us was essential for the success of our mission.",
+  "englishMeaning": "The process of working together to achieve a shared goal.",
+  "example": "The project requires cooperation between departments.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "collaboration, teamwork",
   "id": "b2d75f3a-0536-5b75-aef5-a3295313f796",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Joint operation or action.",
+   "example": "Their cooperation with us was essential for the success of our mission.",
+   "partOfSpeech": "noun",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "acquisition",
-  "englishMeaning": "The act of contracting or assuming or acquiring possession of something.",
-  "example": "The acquisition of wealth.",
+  "englishMeaning": "The process of obtaining knowledge, skills or assets.",
+  "example": "Language acquisition requires regular practice.",
   "partOfSpeech": "noun",
   "synonyms": "",
   "id": "1dd14bf1-7a9b-5837-bf35-28148545b6a9",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Bir bilgi, beceri veya varlığın elde edilmesi süreci.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Edinim",
+   "definition": "Bir bilgi, beceri veya varlığın elde edilmesi süreci.",
+   "previousEnglish": "The act of contracting or assuming or acquiring possession of something.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Edinim"
+  }
  },
  {
   "term": "rapid",
@@ -10138,25 +11645,43 @@ window.catalog=[
  },
  {
   "term": "diversity",
-  "englishMeaning": "Noticeable heterogeneity.",
-  "example": "A diversity of possibilities.",
+  "englishMeaning": "The presence of a variety of different people, ideas or types within a group.",
+  "example": "The university values cultural diversity.",
   "partOfSpeech": "noun",
-  "synonyms": "diverseness, multifariousness, variety",
+  "synonyms": "variety, range",
   "id": "3bdce561-5997-58b5-b26c-1ca019dc08e8",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Noticeable heterogeneity.",
+   "example": "A diversity of possibilities.",
+   "partOfSpeech": "noun",
+   "synonyms": "diverseness, multifariousness, variety"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "concrete",
-  "englishMeaning": "Cover with cement.",
-  "example": "Concrete the walls.",
-  "partOfSpeech": "verb",
-  "synonyms": "",
+  "englishMeaning": "Specific and clearly defined rather than abstract or based only on ideas.",
+  "example": "The report provides concrete evidence of improvement.",
+  "partOfSpeech": "adjective",
+  "synonyms": "tangible, specific",
   "id": "633fc17e-7778-5086-b05e-dece7cfb6e10",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Somut",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Somut"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Cover with cement.",
+   "example": "Concrete the walls.",
+   "partOfSpeech": "verb",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "molecular",
@@ -10171,14 +11696,25 @@ window.catalog=[
  },
  {
   "term": "statistical",
-  "englishMeaning": "Of or relating to statistics.",
-  "example": "Statistical population.",
+  "englishMeaning": "Relating to the collection, analysis or interpretation of numerical data.",
+  "example": "The researchers used statistical methods to analyze the results.",
   "partOfSpeech": "adjective",
   "synonyms": "",
   "id": "3cbd536c-988b-55f2-93b4-0ffe3105e08d",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "İstatistiksel",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "İstatistiksel"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Of or relating to statistics.",
+   "example": "Statistical population.",
+   "partOfSpeech": "adjective",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "parallel",
@@ -10215,14 +11751,21 @@ window.catalog=[
  },
  {
   "term": "collaborative",
-  "englishMeaning": "Accomplished by collaboration.",
-  "example": "Collaborative research.",
+  "englishMeaning": "Involving people working together toward a shared result.",
+  "example": "The study was a collaborative effort between two universities.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "joint, cooperative",
   "id": "8f2ab0c1-ac43-556f-abd0-af5bd40ef74c",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Accomplished by collaboration.",
+   "example": "Collaborative research.",
+   "partOfSpeech": "adjective",
+   "synonyms": ""
+  },
+  "qualityRevision": 1
  },
  {
   "term": "comparative",
@@ -10369,25 +11912,45 @@ window.catalog=[
  },
  {
   "term": "significance",
-  "englishMeaning": "The quality of being significant.",
-  "example": "Do not underestimate the significance of nuclear power.",
+  "englishMeaning": "The importance or meaning of something in a particular context.",
+  "example": "The researchers discussed the significance of their findings.",
   "partOfSpeech": "noun",
-  "synonyms": "",
+  "synonyms": "importance, relevance",
   "id": "22c29bf2-05db-5297-b66b-f86956ab5ec4",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Önem",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Önem"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "The quality of being significant.",
+   "example": "Do not underestimate the significance of nuclear power.",
+   "partOfSpeech": "noun",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "hypothetical",
-  "englishMeaning": "Based primarily on surmise rather than adequate evidence.",
-  "example": "Hypothetical situation.",
+  "englishMeaning": "Based on an imagined situation rather than an established fact.",
+  "example": "Consider a hypothetical failure of the system.",
   "partOfSpeech": "adjective",
   "synonyms": "conjectural, divinatory, hypothetic",
   "id": "e3af2f31-7a3d-5118-b0a6-b3eb73467667",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Gerçekleştiği doğrulanmamış, düşünmek veya incelemek için varsayılan.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Varsayımsal",
+   "definition": "Gerçekleştiği doğrulanmamış, düşünmek veya incelemek için varsayılan.",
+   "previousEnglish": "Based primarily on surmise rather than adequate evidence.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Varsayımsal"
+  }
  },
  {
   "term": "technological",
@@ -10435,14 +11998,21 @@ window.catalog=[
  },
  {
   "term": "communicate",
-  "englishMeaning": "Transmit information.",
-  "example": "Please communicate this message to all employees.",
+  "englishMeaning": "To share information, thoughts or feelings with others through speech, writing or other methods.",
+  "example": "Engineers must communicate technical information clearly.",
   "partOfSpeech": "verb",
-  "synonyms": "pass on, pass, pass along",
+  "synonyms": "convey, express",
   "id": "1c7273f0-3973-58c2-a744-8bf9498c076a",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "Transmit information.",
+   "example": "Please communicate this message to all employees.",
+   "partOfSpeech": "verb",
+   "synonyms": "pass on, pass, pass along"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "tendency",
@@ -10457,14 +12027,25 @@ window.catalog=[
  },
  {
   "term": "collaboration",
-  "englishMeaning": "Act of working jointly.",
-  "example": "They worked either in collaboration or independently.",
+  "englishMeaning": "The process of working with others to achieve a shared goal or produce a joint result.",
+  "example": "Collaboration between departments improved the project.",
   "partOfSpeech": "noun",
-  "synonyms": "coaction",
+  "synonyms": "cooperation, teamwork",
   "id": "0ad7c457-abaf-5c4a-a8c1-958fd5ec3a49",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "İş birliği",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "İş birliği"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Act of working jointly.",
+   "example": "They worked either in collaboration or independently.",
+   "partOfSpeech": "noun",
+   "synonyms": "coaction",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "detection",
@@ -10534,14 +12115,25 @@ window.catalog=[
  },
  {
   "term": "optimization",
-  "englishMeaning": "The act of rendering optimal.",
-  "example": "The simultaneous optimization of growth and profitability.",
+  "englishMeaning": "The process of improving a system or method to achieve the best possible result under given constraints.",
+  "example": "Optimization reduced the energy consumption of the system.",
   "partOfSpeech": "noun",
-  "synonyms": "optimisation",
+  "synonyms": "improvement",
   "id": "6f6a40e2-91a2-5ad5-937d-7d2dd0c59610",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Eniyileme",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Eniyileme"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "The act of rendering optimal.",
+   "example": "The simultaneous optimization of growth and profitability.",
+   "partOfSpeech": "noun",
+   "synonyms": "optimisation",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "existence",
@@ -10556,25 +12148,45 @@ window.catalog=[
  },
  {
   "term": "progressive",
-  "englishMeaning": "Favoring or promoting progress.",
-  "example": "Progressive schools.",
+  "englishMeaning": "Developing or changing gradually through a series of stages.",
+  "example": "The treatment led to a progressive improvement in mobility.",
   "partOfSpeech": "adjective",
-  "synonyms": "",
+  "synonyms": "gradual",
   "id": "70c88776-42c7-50f3-90e9-2df776377cd0",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Aşamalı, ilerleyici",
+  "collection": "academic",
+  "termTranslations": {
+   "tr": "Aşamalı, ilerleyici"
+  },
+  "editorialRevision": 1,
+  "previousEditorialFields": {
+   "englishMeaning": "Favoring or promoting progress.",
+   "example": "Progressive schools.",
+   "partOfSpeech": "adjective",
+   "synonyms": "",
+   "turkishMeaning": ""
+  }
  },
  {
   "term": "precision",
-  "englishMeaning": "The quality of being reproducible in amount or performance.",
-  "example": "Note the meticulous precision of his measurements.",
+  "englishMeaning": "The degree to which repeated measurements agree with one another.",
+  "example": "The instrument provides high precision.",
   "partOfSpeech": "noun",
   "synonyms": "preciseness",
   "id": "f9d1a2c4-d41c-5728-8fb9-0c567f9632dc",
   "source": "WordNet 3.0",
-  "turkishMeaning": "",
-  "collection": "academic"
+  "turkishMeaning": "Tekrarlanan ölçümlerin birbirine ne kadar yakın olduğunu ifade eden özellik.",
+  "collection": "academic",
+  "turkishEditorial": {
+   "term": "Kesinlik, hassasiyet",
+   "definition": "Tekrarlanan ölçümlerin birbirine ne kadar yakın olduğunu ifade eden özellik.",
+   "previousEnglish": "The quality of being reproducible in amount or performance.",
+   "previousTurkish": ""
+  },
+  "termTranslations": {
+   "tr": "Kesinlik, hassasiyet"
+  }
  },
  {
   "term": "dimension",
@@ -10600,14 +12212,21 @@ window.catalog=[
  },
  {
   "term": "discipline",
-  "englishMeaning": "A branch of knowledge.",
-  "example": "In what discipline is his doctorate?",
+  "englishMeaning": "A particular field of study or a system of training and self-control.",
+  "example": "Computer engineering is a technical discipline.",
   "partOfSpeech": "noun",
-  "synonyms": "subject, subject area, subject field",
+  "synonyms": "field, subject",
   "id": "b522bb6e-0bda-532b-a983-96f106eefc36",
   "source": "WordNet 3.0",
   "turkishMeaning": "",
-  "collection": "academic"
+  "collection": "academic",
+  "qualityPrevious": {
+   "englishMeaning": "A branch of knowledge.",
+   "example": "In what discipline is his doctorate?",
+   "partOfSpeech": "noun",
+   "synonyms": "subject, subject area, subject field"
+  },
+  "qualityRevision": 1
  },
  {
   "term": "organizational",
