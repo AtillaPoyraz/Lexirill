@@ -1,6 +1,6 @@
-# Lexirill 1.0.0
+# Lexirill 1.1.0
 
-[![CI](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml)
+[![CI](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml)
 
 [Sürüm geçmişi](CHANGELOG.md) · [v1.0.0 sürüm notları](docs/RELEASE_NOTES_1.0.0.md) · [Topluluk kuralları](CODE_OF_CONDUCT.md)
 
