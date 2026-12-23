@@ -12,6 +12,11 @@ enum SharedStorage {
 }
 struct ProjectedWord: Codable {
     let id, term, definition, example, synonyms, phonetic, partOfSpeech: String
+    var directTranslation: String? = nil
+    var displayTerm: String {
+        guard let t = directTranslation, !t.isBlank, t != term else { return term }
+        return term + " · " + t
+    }
     static let preview = ProjectedWord(id: "preview", term: "feasible", definition: "Possible and practical to carry out.", example: "The plan was feasible within the budget.", synonyms: "possible", phonetic: "", partOfSpeech: "adjective")
 }
 struct Snapshot: Codable {

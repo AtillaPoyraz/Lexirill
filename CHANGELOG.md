@@ -1,23 +1,37 @@
 # Changelog
 
-Notable changes to Lexirill are documented here. Source versions follow semantic versioning where practical.
+All notable changes to Lexirill will be documented here.
 
-## [Unreleased]
-
-- Improved App Store and Android closed-beta onboarding links in the documentation and project website.
-- Separated end-user installation from developer build instructions.
-
-## [1.0.0]
-
-Initial public source version. The iOS app is available on the App Store; Android is in closed testing.
+## [1.1.0] - 2026-12-23
 
 ### Added
+- Direct word translations in supported target languages.
+- Stable, non-repeating vocabulary rotation.
+- Additional automated regression tests.
 
-- 1,000 offline English vocabulary cards (600 everyday and 400 academic).
-- Personal vocabulary, bookmarks, favorites and optional online dictionary lookup.
-- Pronunciation, supported on-device translations and spaced review.
-- iOS Home Screen and Lock Screen widgets; resizable Android Home Screen widget.
-- Local storage, JSON backup and restore, and browser preview.
-- Automated shared-code tests and native build workflows.
+### Improved
+- English Only, Translation Only and Both display modes.
+- Vocabulary definitions, translations and example sentences.
+- Vocabulary card readability.
+- Consistent translation visibility across iOS and Android widgets.
 
-[Unreleased]: https://github.com/AtillaPoyraz/Lexirill/commits/main/
+### Fixed
+- Incorrect or unnatural translations in selected vocabulary entries.
+- Migration of outdated cached Turkish translations.
+- Repeated word selection within the vocabulary rotation cycle.
+
+### Technical
+- Preserved existing user vocabulary, history and manual translations.
+- Updated Android Gradle Plugin to 8.13.2.
+- Updated Gradle to 8.13.
+- iOS build 9 and Android version code 10.
+
+## [1.0.0] - Initial Release
+
+- Initial open-source release of Lexirill.
+- 1,000 everyday and academic vocabulary cards.
+- iOS and Android support.
+- Home screen widgets.
+- iOS lock screen widgets.
+- Vocabulary review and personal word library.
+- Free and ad-free learning experience.

@@ -383,3 +383,6 @@ details p {
   margin-top: 8px;
 }
 h1 img {vertical-align: -6px;}
+
+.hero .direct-term { color: #cbed85; font-weight: 600; font-size: 1.2em; margin: 12px 0; }
+.hero .translated-definition { color: #bfd0ce; margin-top: 10px; }
