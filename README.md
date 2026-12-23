@@ -6,7 +6,7 @@
 
 Save an English word while you read. See it again on your phone’s widget. When you have a minute, try recalling the meaning before you reveal the answer.
 
-**[Try five cards online](https://atillapoyraz.github.io/Lexirill/)** · [Build for iPhone](docs/DEVELOPMENT.md#iphone) · [Build for Android](docs/DEVELOPMENT.md#android) · [Türkçe kurulum](README.tr.md)
+**[Try five cards online](https://atillapoyraz.github.io/Lexirill/)** · [Download for iPhone](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) · [Join Android beta](https://atillapoyraz.github.io/Lexirill/beta.html?lang=en) · [Türkçe](README.tr.md)
 
 [![Download on the App Store](https://img.shields.io/badge/App%20Store-Download-103238?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) [![Join Android closed beta](https://img.shields.io/badge/Android-Closed%20Beta-166853?style=for-the-badge&logo=android&logoColor=white)](https://atillapoyraz.github.io/Lexirill/beta.html?lang=en)
 
@@ -45,10 +45,15 @@ Widget intervals range from 5 minutes to 24 hours. Your operating system control
 
 ## Installation
 
-Version 1.0.0 is available here as source code. Keep the shared `web/` directory alongside both mobile projects.
+- **iPhone (iOS 18+):** [Install from the App Store](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr).
+- **Android (Android 8+):** [Join the closed beta](https://atillapoyraz.github.io/Lexirill/beta.html?lang=en) and follow both enrollment steps. An up-to-date Android System WebView is required.
 
-- [iPhone setup](docs/DEVELOPMENT.md#iphone) requires iOS 18+ and Xcode 16+.
-- [Android setup](docs/DEVELOPMENT.md#android) requires Android 8+ and an up-to-date Android System WebView.
+### Build from source
+
+Version 1.0.0 is also available as source code. Keep the shared `web/` directory alongside both mobile projects.
+
+- [iPhone developer setup](docs/DEVELOPMENT.md#iphone) requires Xcode 16+.
+- [Android developer setup](docs/DEVELOPMENT.md#android) requires Android Studio and the documented SDK tools.
 - [Run the local browser preview](docs/DEVELOPMENT.md#try-it-in-a-browser) to explore the full catalog. Widgets and device translation require a mobile build.
 
 ## Roadmap
