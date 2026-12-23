@@ -1,5 +1,9 @@
 # Lexirill 1.0.0 kurulumu
 
+[![App Store’dan indir](https://img.shields.io/badge/App%20Store-%C4%B0ndir-103238?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) [![Android kapalı testine katıl](https://img.shields.io/badge/Android-Kapal%C4%B1%20Test-166853?style=for-the-badge&logo=android&logoColor=white)](https://play.google.com/apps/testing/com.atillapoyraz.lexirill)
+
+iOS sürümü App Store’da yayında. Android sürümü kapalı test aşamasında; katılım için test erişimi gerekebilir.
+
 ## iPhone
 
 1. Ana klasörü olduğu gibi tut. Mac’te ios/Lexirill.xcodeproj dosyasını Xcode 16 veya üstünde aç.
