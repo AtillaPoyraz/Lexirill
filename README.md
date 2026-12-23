@@ -2,9 +2,9 @@
 
 # Lexirill
 
-[![CI](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml)
+[![CI](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml)
 
-![Platforms — iOS and Android](https://img.shields.io/badge/iOS%20%2B%20Android-103238) [![Code license — MIT](https://img.shields.io/badge/Code-MIT-166853)](LICENSE) ![Source version 1.0.0](https://img.shields.io/badge/Source-v1.0.0-103238) ![Free and ad-free](https://img.shields.io/badge/Free%20%C2%B7%20No%20ads-D2F59A)
+![Platforms — iOS and Android](https://img.shields.io/badge/iOS%20%2B%20Android-103238) [![Code license — MIT](https://img.shields.io/badge/Code-MIT-166853)](LICENSE) ![Source version 1.1.0](https://img.shields.io/badge/Source-v1.1.0-103238) ![Free and ad-free](https://img.shields.io/badge/Free%20%C2%B7%20No%20ads-D2F59A)
 
 Save an English word while you read. See it again on your phone’s widget. When you have a minute, try recalling the meaning before you reveal the answer.
 
