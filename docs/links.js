@@ -1,12 +1,12 @@
 // Add public, verified URLs only when the corresponding listing is live.
 const listings = {
-  apple: "",
+  apple: "https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr",
   google: "",
 };
 for (const [key, label, allowed] of [
   [
     "apple",
-    "App Store",
+    "Download on the App Store",
     /^https:\/\/apps\.apple\.com\/(?:[a-z]{2}\/)?app\/(?:[^/?]+\/)?id\d+(?:[/?].*)?$/,
   ],
   [
