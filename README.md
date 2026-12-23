@@ -6,6 +6,10 @@
 
 ![Platforms — iOS and Android](https://img.shields.io/badge/iOS%20%2B%20Android-103238) [![Code license — MIT](https://img.shields.io/badge/Code-MIT-166853)](LICENSE) ![Source version 1.1.0](https://img.shields.io/badge/Source-v1.1.0-103238) ![Free and ad-free](https://img.shields.io/badge/Free%20%C2%B7%20No%20ads-D2F59A)
 
+**Learn words. Not subscriptions.**
+
+Free, open-source vocabulary learning for iOS and Android. No ads, no subscriptions, no premium vocabulary paywall.
+
 Save an English word while you read. See it again on your phone’s widget. When you have a minute, try recalling the meaning before you reveal the answer.
 
 **[Try five cards online](https://atillapoyraz.github.io/Lexirill/)** · [Download for iPhone](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) · [Join Android beta](https://atillapoyraz.github.io/Lexirill/beta.html?lang=en) · [Türkçe](README.tr.md)
@@ -13,6 +17,25 @@ Save an English word while you read. See it again on your phone’s widget. When
 [![Download on the App Store](https://img.shields.io/badge/App%20Store-Download-103238?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) [![Join Android closed beta](https://img.shields.io/badge/Android-Closed%20Beta-166853?style=for-the-badge&logo=android&logoColor=white)](https://atillapoyraz.github.io/Lexirill/beta.html?lang=en)
 
 Available on the App Store for iOS. Android is currently in closed testing. Follow the two-step beta guide to join the Google Group and enroll on Google Play.
+
+## What's new in v1.1.0
+
+- Direct word translations.
+- Improved vocabulary rotation with fewer repetitions.
+- Refined definitions and example sentences.
+- Improved language display modes and widget consistency.
+
+See the [Changelog](CHANGELOG.md) for details.
+
+## Why Lexirill?
+
+| Learning experience | Lexirill |
+| --- | --- |
+| Built-in vocabulary | 1,000 everyday and academic words |
+| Subscription or advertising | None |
+| Account required | No |
+| Personal vocabulary and review | Included |
+| Source code | Open source (MIT application code) |
 
 ## A look inside
 
@@ -52,7 +75,7 @@ Widget intervals range from 5 minutes to 24 hours. Your operating system control
 
 ### Build from source
 
-Version 1.0.0 is also available as source code. Keep the shared `web/` directory alongside both mobile projects.
+[Version 1.1.0](https://github.com/AtillaPoyraz/Lexirill/releases/tag/v1.1.0) is available as source code. Keep the shared `web/` directory alongside both mobile projects.
 
 - [iPhone developer setup](docs/DEVELOPMENT.md#iphone) requires Xcode 16+.
 - [Android developer setup](docs/DEVELOPMENT.md#android) requires Android Studio and the documented SDK tools.
@@ -60,7 +83,14 @@ Version 1.0.0 is also available as source code. Keep the shared `web/` directory
 
 ## Roadmap
 
-Ideas under consideration include dark mode, custom collections, learning statistics, more widget themes, community word packs and adjustable review intervals. [Suggest a feature](https://github.com/AtillaPoyraz/Lexirill/issues/new/choose) and tell us how you would use it.
+Planned priorities (not release commitments):
+
+- [ ] Editorial review of all 1,000 built-in words.
+- [ ] CEFR A1–C2 vocabulary levels and IPA pronunciation notation.
+- [ ] Expanded vocabulary and exam-focused collections.
+- [ ] More widget themes, learning statistics and community word packs.
+
+ [Suggest a feature](https://github.com/AtillaPoyraz/Lexirill/issues/new/choose) and tell us how you would use it.
 
 ## Help and feedback
 
@@ -68,7 +98,7 @@ Read the [support guide](https://atillapoyraz.github.io/Lexirill/support.html) o
 
 ## Version history
 
-[Changelog](CHANGELOG.md) · [v1.0.0 source release notes](docs/RELEASE_NOTES_1.0.0.md)
+[Latest release](https://github.com/AtillaPoyraz/Lexirill/releases/tag/v1.1.0) · [Changelog](CHANGELOG.md) · [v1.0.0 source release notes](docs/RELEASE_NOTES_1.0.0.md)
 
 ## Contributing
 
@@ -95,12 +125,3 @@ I built Lexirill while preparing for IELTS. I wanted to see the words I kept for
 If Lexirill helps you learn, a coffee helps me test widgets on more devices. You can also star the project, report a bug or improve a definition. Lexirill is free to use with or without a contribution.
 
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/atillapoyraz)
-
-## What's new in v1.1.0
-
-- Direct word translations.
-- Improved vocabulary rotation with fewer repetitions.
-- Refined definitions and example sentences.
-- Improved language display modes and widget consistency.
-
-See the [Changelog](CHANGELOG.md) for details.
