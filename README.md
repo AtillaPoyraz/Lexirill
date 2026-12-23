@@ -2,6 +2,8 @@
 
 # Lexirill
 
+[![CI](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml)
+
 ![Platforms — iOS and Android](https://img.shields.io/badge/iOS%20%2B%20Android-103238) [![Code license — MIT](https://img.shields.io/badge/Code-MIT-166853)](LICENSE) ![Source version 1.0.0](https://img.shields.io/badge/Source-v1.0.0-103238) ![Free and ad-free](https://img.shields.io/badge/Free%20%C2%B7%20No%20ads-D2F59A)
 
 Save an English word while you read. See it again on your phone’s widget. When you have a minute, try recalling the meaning before you reveal the answer.
@@ -64,11 +66,15 @@ Ideas under consideration include dark mode, custom collections, learning statis
 
 Read the [support guide](https://atillapoyraz.github.io/Lexirill/support.html) or email [lexirill.app@gmail.com](mailto:lexirill.app@gmail.com) for help or privacy questions.
 
+## Version history
+
+[Changelog](CHANGELOG.md) · [v1.0.0 source release notes](docs/RELEASE_NOTES_1.0.0.md)
+
 ## Contributing
 
 Found an awkward definition? Send the word, your suggested meaning and an original example. For a widget issue, include your device, OS version and what you expected to see.
 
-[Contribution guide](CONTRIBUTING.md) · [Build and test](docs/DEVELOPMENT.md) · [Device checklist](ios/Tests/Device.md)
+[Contribution guide](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Build and test](docs/DEVELOPMENT.md) · [Device checklist](ios/Tests/Device.md)
 
 ## Privacy
 
