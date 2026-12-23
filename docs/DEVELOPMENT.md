@@ -2,6 +2,8 @@
 
 [Overview](../README.md) · [Türkçe kurulum](../README.tr.md)
 
+For normal installation, [download on the App Store](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) or [join the Android closed beta](https://atillapoyraz.github.io/Lexirill/beta.html?lang=en). The instructions below are for developers building from source.
+
 ## Build
 
 Keep the repository intact. Both projects package the same **web/** directory. Its HTML, CSS and JavaScript implement the screens, review model, catalog, translation cache and widget data. Native code handles storage, pronunciation, translation, file sharing and widget rendering. No server, npm install or API key is required.
