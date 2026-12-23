@@ -1,5 +1,9 @@
 # Lexirill 1.0.0
 
+[![CI](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml)
+
+[Sürüm geçmişi](CHANGELOG.md) · [v1.0.0 sürüm notları](docs/RELEASE_NOTES_1.0.0.md) · [Topluluk kuralları](CODE_OF_CONDUCT.md)
+
 [![App Store’dan indir](https://img.shields.io/badge/App%20Store-%C4%B0ndir-103238?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) [![Android kapalı testine katıl](https://img.shields.io/badge/Android-Kapal%C4%B1%20Test-166853?style=for-the-badge&logo=android&logoColor=white)](https://atillapoyraz.github.io/Lexirill/beta.html?lang=tr)
 
 iOS sürümü App Store’da yayında. Android sürümü kapalı test aşamasında. İki adımlı rehberden Google grubuna ve ardından Google Play testine katılabilirsin.
