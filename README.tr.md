@@ -1,12 +1,44 @@
+![Lexirill](docs/cover.svg)
+
 # Lexirill 1.1.0
 
 [![CI](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/AtillaPoyraz/Lexirill/actions/workflows/ci.yml)
 
-[Sürüm geçmişi](CHANGELOG.md) · [v1.0.0 sürüm notları](docs/RELEASE_NOTES_1.0.0.md) · [Topluluk kuralları](CODE_OF_CONDUCT.md)
+**Kelime öğren, abonelik değil.**
+
+Ücretsiz, reklamsız ve açık kaynak İngilizce kelime öğrenme uygulaması. Abonelik veya hesap zorunluluğu yok.
+
+[English](README.md) · [Çevrimiçi dene](https://atillapoyraz.github.io/Lexirill/) · [Son sürüm](https://github.com/AtillaPoyraz/Lexirill/releases/tag/v1.1.0) · [Sürüm geçmişi](CHANGELOG.md) · [v1.0.0 sürüm notları](docs/RELEASE_NOTES_1.0.0.md) · [Topluluk kuralları](CODE_OF_CONDUCT.md)
 
 [![App Store’dan indir](https://img.shields.io/badge/App%20Store-%C4%B0ndir-103238?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) [![Android kapalı testine katıl](https://img.shields.io/badge/Android-Kapal%C4%B1%20Test-166853?style=for-the-badge&logo=android&logoColor=white)](https://atillapoyraz.github.io/Lexirill/beta.html?lang=tr)
 
 iOS sürümü App Store’da yayında. Android sürümü kapalı test aşamasında. İki adımlı rehberden Google grubuna ve ardından Google Play testine katılabilirsin.
+
+## v1.1.0 Yenilikleri
+
+- Doğrudan kelime çevirileri.
+- Tekrarları azaltan geliştirilmiş kelime sıralaması.
+- İyileştirilmiş kelime tanımları ve örnek cümleler.
+- Geliştirilmiş dil gösterim modları ve widget uyumluluğu.
+
+Ayrıntılar için [sürüm geçmişine](CHANGELOG.md) bakabilirsiniz.
+
+## Neden Lexirill?
+
+| Özellik | Lexirill |
+| --- | --- |
+| Hazır kelime havuzu | 600 günlük + 400 akademik kelime |
+| Reklam ve abonelik | Yok |
+| Kişisel kelime listesi ve tekrar | Dahil |
+| Ana ekran widget | iOS ve Android |
+| Kilit ekranı widget | iOS |
+| Kaynak kod | MIT lisanslı uygulama kodu |
+
+## Uygulamadan görüntüler
+
+| Bugün | Kilit ekranı | Kütüphane | Tekrar | Ayarlar |
+| --- | --- | --- | --- | --- |
+| ![Bugün](docs/screenshots/today.webp) | ![Kilit ekranı](docs/screenshots/lockscreen.webp) | ![Kütüphane](docs/screenshots/library.webp) | ![Tekrar](docs/screenshots/review.webp) | ![Ayarlar](docs/screenshots/settings.webp) |
 
 ## Uygulamayı yükle
 
@@ -49,11 +81,17 @@ Bir kahve ısmarlamak istersen desteğin widget’ları daha fazla cihazda test 
 
 [![Bana bir kahve ısmarla](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/atillapoyraz)
 
-## v1.1.0 Yenilikleri
+## Yol haritası
 
-- Doğrudan kelime çevirileri.
-- Tekrarları azaltan geliştirilmiş kelime sıralaması.
-- İyileştirilmiş kelime tanımları ve örnek cümleler.
-- Geliştirilmiş dil gösterim modları ve widget uyumluluğu.
+- [ ] 1.000 kelimenin tamamının editoryal incelemesi.
+- [ ] CEFR A1–C2 seviyeleri ve IPA fonetik telaffuz.
+- [ ] Genişletilmiş kelime havuzu ve sınav odaklı koleksiyonlar.
+- [ ] Yeni widget temaları ve öğrenme istatistikleri.
 
-Ayrıntılar için [sürüm geçmişine](CHANGELOG.md) bakabilirsiniz.
+Bunlar geliştirme hedefleridir, kesin sürüm taahhüdü değildir.
+
+## Katkıda bulun ve lisans
+
+[Katkı rehberi](CONTRIBUTING.md) · [Hata bildir veya öneri sun](https://github.com/AtillaPoyraz/Lexirill/issues/new/choose) · [Gizlilik](PRIVACY.md) · [Güvenlik](SECURITY.md)
+
+Uygulama kodu [MIT](LICENSE) lisanslıdır. WordNet kaynaklı içerikler [ayrı lisansa](web/WordNet-LICENSE.txt) tabidir.
