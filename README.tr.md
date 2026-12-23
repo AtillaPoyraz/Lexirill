@@ -1,17 +1,24 @@
-# Lexirill 1.0.0 kurulumu
+# Lexirill 1.0.0
 
 [![App Store’dan indir](https://img.shields.io/badge/App%20Store-%C4%B0ndir-103238?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) [![Android kapalı testine katıl](https://img.shields.io/badge/Android-Kapal%C4%B1%20Test-166853?style=for-the-badge&logo=android&logoColor=white)](https://atillapoyraz.github.io/Lexirill/beta.html?lang=tr)
 
 iOS sürümü App Store’da yayında. Android sürümü kapalı test aşamasında. İki adımlı rehberden Google grubuna ve ardından Google Play testine katılabilirsin.
 
-## iPhone
+## Uygulamayı yükle
+
+- **iPhone (iOS 18+):** [App Store’dan indir](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr).
+- **Android (Android 8+):** [Kapalı test rehberini aç](https://atillapoyraz.github.io/Lexirill/beta.html?lang=tr) ve iki katılım adımını tamamla.
+
+## Kaynak koddan kurulum (geliştiriciler için)
+
+### iPhone
 
 1. Ana klasörü olduğu gibi tut. Mac’te ios/Lexirill.xcodeproj dosyasını Xcode 16 veya üstünde aç.
 2. Lexirill ve LexirillWidget için Signing & Capabilities altında takımını seç. Her iki hedefte App Groups altında `group.com.atillapoyraz.lexirill` seçili olmalı. Farklı bir grup kullanırsan iki Info.plist dosyasındaki LexirillAppGroup alanını ve iki entitlements dosyasını da güncelle.
 3. Lexirill şemasını ve iOS 18 veya üzeri iPhone’unu seçip Run’a bas. Bir kez açtıktan sonra kilit ekranına Word ve Example bileşenlerini yan yana ekle.
 4. Ses kontrolü için Settings → Data & audio → Test pronunciation seçeneğini kullan.
 
-## Android
+### Android
 
 Android Studio’da android klasörünü aç. JDK 17, Android SDK 36 ve Build Tools 35.0.0 ile Run’a bas. Terminalden derlemek için proje kökünden aşağıdaki komutu çalıştır.
 
