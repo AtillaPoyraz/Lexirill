@@ -8,9 +8,9 @@ Save an English word while you read. See it again on your phone’s widget. When
 
 **[Try five cards online](https://atillapoyraz.github.io/Lexirill/)** · [Build for iPhone](docs/DEVELOPMENT.md#iphone) · [Build for Android](docs/DEVELOPMENT.md#android) · [Türkçe kurulum](README.tr.md)
 
-[![Download on the App Store](https://img.shields.io/badge/App%20Store-Download-103238?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) [![Join Android closed beta](https://img.shields.io/badge/Android-Closed%20Beta-166853?style=for-the-badge&logo=android&logoColor=white)](https://play.google.com/apps/testing/com.atillapoyraz.lexirill)
+[![Download on the App Store](https://img.shields.io/badge/App%20Store-Download-103238?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) [![Join Android closed beta](https://img.shields.io/badge/Android-Closed%20Beta-166853?style=for-the-badge&logo=android&logoColor=white)](https://atillapoyraz.github.io/Lexirill/beta.html?lang=en)
 
-Available on the App Store for iOS. Android is currently in closed testing; tester access may be required.
+Available on the App Store for iOS. Android is currently in closed testing. Follow the two-step beta guide to join the Google Group and enroll on Google Play.
 
 ## A look inside
 
