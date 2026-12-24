@@ -12,6 +12,8 @@
 
 [![App Store’dan indir](https://img.shields.io/badge/App%20Store-%C4%B0ndir-103238?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) [![Android kapalı testine katıl](https://img.shields.io/badge/Android-Kapal%C4%B1%20Test-166853?style=for-the-badge&logo=android&logoColor=white)](https://atillapoyraz.github.io/Lexirill/beta.html?lang=tr)
 
+<a href="https://www.producthunt.com/products/lexirill?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-lexirill" target="_blank" rel="noopener noreferrer"><img alt="Lexirill - Learn English with free, open-source vocabulary widgets | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1380426&amp;theme=light&amp;t=1798105968275"></a>
+
 iOS sürümü App Store’da yayında. Android sürümü kapalı test aşamasında. İki adımlı rehberden Google grubuna ve ardından Google Play testine katılabilirsin.
 
 ## v1.1.0 Yenilikleri
