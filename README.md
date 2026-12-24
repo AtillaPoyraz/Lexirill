@@ -16,6 +16,8 @@ Save an English word while you read. See it again on your phone’s widget. When
 
 [![Download on the App Store](https://img.shields.io/badge/App%20Store-Download-103238?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) [![Join Android closed beta](https://img.shields.io/badge/Android-Closed%20Beta-166853?style=for-the-badge&logo=android&logoColor=white)](https://atillapoyraz.github.io/Lexirill/beta.html?lang=en)
 
+<a href="https://www.producthunt.com/products/lexirill?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-lexirill" target="_blank" rel="noopener noreferrer"><img alt="Lexirill - Learn English with free, open-source vocabulary widgets | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1380426&amp;theme=light&amp;t=1798105968275"></a>
+
 Available on the App Store for iOS. Android is currently in closed testing. Follow the two-step beta guide to join the Google Group and enroll on Google Play.
 
 ## What's new in v1.1.0
